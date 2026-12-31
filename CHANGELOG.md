@@ -1,6 +1,11 @@
 # Changelog
 
 All notable changes to this project will be documented in this file.
+## [0.3.2] - 2026-12-31
+
+### 🚀 Features
+
+- *(data)* Add Uzbekistan, extend holiday data to 2032, pick up upstream corrections for existing years in about 40 countries
 ## [0.3.1] - 2026-11-13
 
 ### 📚 Documentation
