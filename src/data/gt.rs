@@ -1895,5 +1895,64 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Guatemala",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 25)?,
+                "Maundy Thursday",
+                "Maundy Thursday",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 3, 27)?, "Holy Saturday", "Holy Saturday"),
+            (from_ymd_res(2032, 3, 28)?, "Easter Sunday", "Easter Sunday"),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "International Workers' Day",
+                "International Workers' Day",
+            ),
+            (from_ymd_res(2032, 6, 30)?, "Army Day", "Army Day"),
+            (
+                from_ymd_res(2032, 9, 15)?,
+                "Independence Day",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 20)?,
+                "Revolution Day",
+                "Revolution Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 1)?,
+                "All Saints' Day",
+                "All Saints' Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 24)?,
+                "Christmas Eve",
+                "Christmas Eve",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 31)?,
+                "New Year's Eve",
+                "New Year's Eve",
+            ),
+        ],
+        &mut map,
+        Country::GT,
+        "Guatemala",
+    );
+
     Ok(map)
 }

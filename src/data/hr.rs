@@ -1987,5 +1987,65 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Croatia",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Nova Godina", "New Year's Day"),
+            (
+                from_ymd_res(2032, 1, 6)?,
+                "Bogojavljenje, Sveta tri kralja",
+                "Epiphany",
+            ),
+            (
+                from_ymd_res(2032, 3, 28)?,
+                "Uskrs i uskrsni ponedjeljak",
+                "Easter Sunday",
+            ),
+            (
+                from_ymd_res(2032, 3, 29)?,
+                "Uskrs i uskrsni ponedjeljak",
+                "Easter Monday",
+            ),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Međunarodni praznik rada",
+                "International Workers' Day",
+            ),
+            (from_ymd_res(2032, 5, 27)?, "Tijelovo", "Corpus Christi"),
+            (from_ymd_res(2032, 5, 30)?, "Dan državnosti", "National Day"),
+            (
+                from_ymd_res(2032, 6, 22)?,
+                "Dan antifašističke borbe",
+                "Anti-Fascist Struggle Day",
+            ),
+            (
+                from_ymd_res(2032, 8, 5)?,
+                "Dan pobjede i domovinske zahvalnosti i Dan hrvatskih branitelja",
+                "Victory and Homeland Thanksgiving Day and the Day of Croatian defenders",
+            ),
+            (from_ymd_res(2032, 8, 15)?, "Velika Gospa", "Assumption Day"),
+            (
+                from_ymd_res(2032, 11, 1)?,
+                "Dan svih svetih",
+                "All Saints' Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 18)?,
+                "Dan sjećanja na žrtve Domovinskog rata",
+                "Remembrance Day",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Božić", "Christmas Day"),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Prvi dan po Božiću, Sveti Stjepan, Štefanje, Stipanje",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::HR,
+        "Croatia",
+    );
+
     Ok(map)
 }

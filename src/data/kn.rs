@@ -1639,5 +1639,56 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Saint Kitts and Nevis",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (from_ymd_res(2032, 1, 2)?, "Carnival Day", "Carnival Day"),
+            (
+                from_ymd_res(2032, 1, 28)?,
+                "Buckley's Uprising Day",
+                "Buckley's Uprising Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (from_ymd_res(2032, 5, 3)?, "Labour Day", "Labour Day"),
+            (from_ymd_res(2032, 5, 17)?, "Whit Monday", "Whit Monday"),
+            (
+                from_ymd_res(2032, 8, 2)?,
+                "Emancipation Day",
+                "Emancipation Day",
+            ),
+            (from_ymd_res(2032, 8, 3)?, "Culturama Day", "Culturama Day"),
+            (
+                from_ymd_res(2032, 9, 16)?,
+                "National Heroes' Day",
+                "National Heroes' Day",
+            ),
+            (
+                from_ymd_res(2032, 9, 19)?,
+                "Independence Day",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Boxing Day",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::KN,
+        "Saint Kitts and Nevis",
+    );
+
     Ok(map)
 }

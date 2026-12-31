@@ -1059,6 +1059,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Revolution of the King and the People",
             ),
             (from_ymd_res(2026, 8, 21)?, "Eid Al Chabab", "Youth Day"),
+            (from_ymd_res(2026, 10, 31)?, "Aid Al Wahda", "Unity Day"),
             (
                 from_ymd_res(2026, 11, 6)?,
                 "Eid Al Massira Al Khadra",
@@ -1103,6 +1104,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Revolution of the King and the People",
             ),
             (from_ymd_res(2027, 8, 21)?, "Eid Al Chabab", "Youth Day"),
+            (from_ymd_res(2027, 10, 31)?, "Aid Al Wahda", "Unity Day"),
             (
                 from_ymd_res(2027, 11, 6)?,
                 "Eid Al Massira Al Khadra",
@@ -1147,6 +1149,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Revolution of the King and the People",
             ),
             (from_ymd_res(2028, 8, 21)?, "Eid Al Chabab", "Youth Day"),
+            (from_ymd_res(2028, 10, 31)?, "Aid Al Wahda", "Unity Day"),
             (
                 from_ymd_res(2028, 11, 6)?,
                 "Eid Al Massira Al Khadra",
@@ -1191,6 +1194,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Revolution of the King and the People",
             ),
             (from_ymd_res(2029, 8, 21)?, "Eid Al Chabab", "Youth Day"),
+            (from_ymd_res(2029, 10, 31)?, "Aid Al Wahda", "Unity Day"),
             (
                 from_ymd_res(2029, 11, 6)?,
                 "Eid Al Massira Al Khadra",
@@ -1235,6 +1239,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Revolution of the King and the People",
             ),
             (from_ymd_res(2030, 8, 21)?, "Eid Al Chabab", "Youth Day"),
+            (from_ymd_res(2030, 10, 31)?, "Aid Al Wahda", "Unity Day"),
             (
                 from_ymd_res(2030, 11, 6)?,
                 "Eid Al Massira Al Khadra",
@@ -1279,6 +1284,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Revolution of the King and the People",
             ),
             (from_ymd_res(2031, 8, 21)?, "Eid Al Chabab", "Youth Day"),
+            (from_ymd_res(2031, 10, 31)?, "Aid Al Wahda", "Unity Day"),
             (
                 from_ymd_res(2031, 11, 6)?,
                 "Eid Al Massira Al Khadra",
@@ -1286,6 +1292,51 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             ),
             (
                 from_ymd_res(2031, 11, 18)?,
+                "Eid Al Istiqulal",
+                "Independence Day",
+            ),
+        ],
+        &mut map,
+        Country::MA,
+        "Morocco",
+    );
+
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Ras l' âm", "New Year's Day"),
+            (
+                from_ymd_res(2032, 1, 11)?,
+                "Takdim watikat al-istiqlal",
+                "Proclamation of Independence",
+            ),
+            (
+                from_ymd_res(2032, 1, 14)?,
+                "Id Yennayer",
+                "Amazigh New Year",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "Eid Ash-Shughl", "Labour Day"),
+            (from_ymd_res(2032, 7, 30)?, "Eid Al-Ârch", "Enthronement"),
+            (
+                from_ymd_res(2032, 8, 14)?,
+                "Oued Ed-Dahab Day",
+                "Zikra Oued Ed-Dahab",
+            ),
+            (
+                from_ymd_res(2032, 8, 20)?,
+                "Thawrat al malik wa shâab",
+                "Revolution of the King and the People",
+            ),
+            (from_ymd_res(2032, 8, 21)?, "Eid Al Chabab", "Youth Day"),
+            (from_ymd_res(2032, 10, 31)?, "Aid Al Wahda", "Unity Day"),
+            (
+                from_ymd_res(2032, 11, 6)?,
+                "Eid Al Massira Al Khadra",
+                "Green March",
+            ),
+            (
+                from_ymd_res(2032, 11, 18)?,
                 "Eid Al Istiqulal",
                 "Independence Day",
             ),

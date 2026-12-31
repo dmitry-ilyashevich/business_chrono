@@ -1703,5 +1703,58 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Palau",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (from_ymd_res(2032, 3, 15)?, "Youth Day", "Youth Day"),
+            (
+                from_ymd_res(2032, 5, 5)?,
+                "Senior Citizens Day",
+                "Senior Citizens Day",
+            ),
+            (
+                from_ymd_res(2032, 6, 1)?,
+                "President's Day",
+                "President's Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 9)?,
+                "Constitution Day",
+                "Constitution Day",
+            ),
+            (from_ymd_res(2032, 9, 6)?, "Labour Day", "Labour Day"),
+            (
+                from_ymd_res(2032, 10, 1)?,
+                "Independence Day",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 24)?,
+                "United Nations Day",
+                "United Nations Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 25)?,
+                "Thanksgiving Day",
+                "Thanksgiving Day",
+            ),
+            (from_ymd_res(2032, 11, 26)?, "Family Day", "Family Day"),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+        ],
+        &mut map,
+        Country::PW,
+        "Palau",
+    );
+
     Ok(map)
 }

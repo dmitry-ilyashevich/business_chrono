@@ -1991,5 +1991,67 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Haiti",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Jour de l'an", "New Year's Day"),
+            (from_ymd_res(2032, 1, 2)?, "Jour des Aieux", "Ancestry Day"),
+            (from_ymd_res(2032, 1, 6)?, "Le Jour des Rois", "Epiphany"),
+            (from_ymd_res(2032, 2, 9)?, "Carnaval", "Carnival"),
+            (from_ymd_res(2032, 2, 10)?, "Carnaval", "Carnival"),
+            (
+                from_ymd_res(2032, 2, 11)?,
+                "Mercredi Des Cendres",
+                "Ash Wednesday",
+            ),
+            (from_ymd_res(2032, 3, 25)?, "Jeudi saint", "Maundy Thursday"),
+            (from_ymd_res(2032, 3, 26)?, "Vendredi saint", "Good Friday"),
+            (from_ymd_res(2032, 3, 28)?, "Pâques", "Easter Sunday"),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Fête du Travail / Fête des Travailleurs",
+                "Labour and Agriculture Day",
+            ),
+            (from_ymd_res(2032, 5, 6)?, "Ascension", "Ascension Day"),
+            (
+                from_ymd_res(2032, 5, 18)?,
+                "Jour du Drapeau et de l'Université",
+                "Flag and Universities Day",
+            ),
+            (from_ymd_res(2032, 5, 27)?, "Fête-Dieu", "Corpus Christi"),
+            (
+                from_ymd_res(2032, 8, 15)?,
+                "L'Assomption de Marie",
+                "Assumption of Mary",
+            ),
+            (
+                from_ymd_res(2032, 10, 17)?,
+                "Anniversaire de la mort de Dessalines",
+                "Dessalines Day",
+            ),
+            (from_ymd_res(2032, 11, 1)?, "La Toussaint", "All Saints Day"),
+            (
+                from_ymd_res(2032, 11, 2)?,
+                "Jour des Morts",
+                "All Souls' Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 18)?,
+                "Vertières",
+                "Battle of Vertières Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 5)?,
+                "Découverte d'Haïti",
+                "Discovery Day",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Noël", "Christmas Day"),
+        ],
+        &mut map,
+        Country::HT,
+        "Haiti",
+    );
+
     Ok(map)
 }

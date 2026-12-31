@@ -2240,5 +2240,75 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Latvia",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "Jaungada diena",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 26)?,
+                "Lielā Piektdiena",
+                "Good Friday",
+            ),
+            (
+                from_ymd_res(2032, 3, 28)?,
+                "Pirmās Lieldienas",
+                "Easter Sunday",
+            ),
+            (
+                from_ymd_res(2032, 3, 29)?,
+                "Otrās Lieldienas",
+                "Easter Monday",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "Darba svētki", "Labour Day"),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Latvijas Republikas Satversmes sapulces sasaukšanas diena",
+                "Day of the Convocation of the Constitutional Assembly of the Republic of Latvia",
+            ),
+            (
+                from_ymd_res(2032, 5, 4)?,
+                "Latvijas Republikas Neatkarības atjaunošanas diena",
+                "Day of the Restoration of Independence of the Republic of Latvia",
+            ),
+            (from_ymd_res(2032, 5, 9)?, "Mātes diena", "Mother's Day"),
+            (from_ymd_res(2032, 5, 16)?, "Vasarsvētki", "Pentecost"),
+            (from_ymd_res(2032, 6, 23)?, "Līgo diena", "Līgo Day"),
+            (from_ymd_res(2032, 6, 24)?, "Jāņu diena", "Jāņi Day"),
+            (
+                from_ymd_res(2032, 11, 18)?,
+                "Latvijas Republikas Proklamēšanas diena",
+                "Day of the Proclamation of the Republic of Latvia",
+            ),
+            (
+                from_ymd_res(2032, 12, 24)?,
+                "Ziemassvētku vakars",
+                "Christmas Eve",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Pirmie Ziemassvētki",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Otrie Ziemassvētki",
+                "Second day of Christmas",
+            ),
+            (
+                from_ymd_res(2032, 12, 31)?,
+                "Vecgada diena",
+                "New Year's Eve",
+            ),
+        ],
+        &mut map,
+        Country::LV,
+        "Latvia",
+    );
+
     Ok(map)
 }

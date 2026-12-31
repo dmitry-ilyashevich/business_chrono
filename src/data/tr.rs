@@ -1713,5 +1713,38 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Türkiye",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Yılbaşı", "New Year's Day"),
+            (
+                from_ymd_res(2032, 4, 23)?,
+                "Ulusal Egemenlik ve Çocuk Bayramı",
+                "National Independence & Children's Day",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "İşçi Bayramı", "Labour Day"),
+            (
+                from_ymd_res(2032, 5, 19)?,
+                "Atatürk'ü Anma, Gençlik ve Spor Bayramı",
+                "Atatürk Commemoration & Youth Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 15)?,
+                "Demokrasi ve Millî Birlik Günü",
+                "Democracy and National Unity Day",
+            ),
+            (from_ymd_res(2032, 8, 30)?, "Zafer Bayramı", "Victory Day"),
+            (
+                from_ymd_res(2032, 10, 29)?,
+                "Cumhuriyet Bayramı",
+                "Republic Day",
+            ),
+        ],
+        &mut map,
+        Country::TR,
+        "Türkiye",
+    );
+
     Ok(map)
 }

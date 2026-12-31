@@ -1927,5 +1927,65 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Vanuatu",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 2, 21)?,
+                "Father Walter Lini Day",
+                "Father Walter Lini Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 5)?,
+                "Custom Chief's Day",
+                "Custom Chief's Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (from_ymd_res(2032, 5, 1)?, "Labour Day", "Labour Day"),
+            (from_ymd_res(2032, 5, 6)?, "Ascension Day", "Ascension Day"),
+            (
+                from_ymd_res(2032, 7, 24)?,
+                "Children's Day",
+                "Children's Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 30)?,
+                "Independence Day",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 8, 15)?,
+                "Assumption Day",
+                "Assumption Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 5)?,
+                "Constitution Day",
+                "Constitution Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 29)?,
+                "National Unity Day",
+                "National Unity Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (from_ymd_res(2032, 12, 26)?, "Family Day", "Family Day"),
+        ],
+        &mut map,
+        Country::VU,
+        "Vanuatu",
+    );
+
     Ok(map)
 }

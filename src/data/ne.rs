@@ -1063,5 +1063,38 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Niger",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (from_ymd_res(2032, 4, 24)?, "Concord Day", "Concord Day"),
+            (from_ymd_res(2032, 5, 1)?, "Labour Day", "Labour Day"),
+            (
+                from_ymd_res(2032, 8, 3)?,
+                "Nigerien Independence Day",
+                "Nigerien Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 18)?,
+                "Nigerien Republic Day",
+                "Nigerien Republic Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+        ],
+        &mut map,
+        Country::NE,
+        "Niger",
+    );
+
     Ok(map)
 }

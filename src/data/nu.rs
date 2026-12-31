@@ -1511,5 +1511,52 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Niue",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 1, 2)?,
+                "Takai Commission Holiday",
+                "Takai Commission Holiday",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (
+                from_ymd_res(2032, 6, 7)?,
+                "King's Official Birthday",
+                "King's Official Birthday",
+            ),
+            (
+                from_ymd_res(2032, 10, 19)?,
+                "Constitution Day",
+                "Constitution Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 25)?,
+                "Peniamina Gospel Day",
+                "Peniamina Gospel Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Boxing Day",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::NU,
+        "Niue",
+    );
+
     Ok(map)
 }

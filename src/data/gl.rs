@@ -1571,5 +1571,55 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Greenland",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Ukiortaaq", "New Year's Day"),
+            (
+                from_ymd_res(2032, 3, 25)?,
+                "Sisamanngortoq illernartoq",
+                "Maundy Thursday",
+            ),
+            (
+                from_ymd_res(2032, 3, 26)?,
+                "Tallimanngorneq tannaartoq",
+                "Good Friday",
+            ),
+            (
+                from_ymd_res(2032, 3, 28)?,
+                "Poorskip ullua",
+                "Easter Sunday",
+            ),
+            (
+                from_ymd_res(2032, 3, 29)?,
+                "Poorskip-aappaa",
+                "Easter Monday",
+            ),
+            (
+                from_ymd_res(2032, 4, 23)?,
+                "Tussiarfik",
+                "General Prayer Day",
+            ),
+            (from_ymd_res(2032, 5, 6)?, "Qilaliarfik", "Ascension Day"),
+            (from_ymd_res(2032, 5, 16)?, "Piinsi", "Pentecost"),
+            (from_ymd_res(2032, 5, 17)?, "Piinsip-aappaa", "Whit Monday"),
+            (from_ymd_res(2032, 6, 21)?, "Ullortuneq", "Ullortuneq"),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Juullip ullua",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Juullip-aappaa",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::GL,
+        "Greenland",
+    );
+
     Ok(map)
 }

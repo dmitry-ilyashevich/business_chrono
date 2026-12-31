@@ -1999,5 +1999,71 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Brazil",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "Confraternização Universal",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 26)?,
+                "Sexta-feira Santa",
+                "Good Friday",
+            ),
+            (
+                from_ymd_res(2032, 3, 28)?,
+                "Domingo de Páscoa",
+                "Easter Sunday",
+            ),
+            (
+                from_ymd_res(2032, 4, 21)?,
+                "Dia de Tiradentes",
+                "Tiradentes",
+            ),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Dia do Trabalhador",
+                "Labour Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 27)?,
+                "Corpus Christi",
+                "Corpus Christi",
+            ),
+            (
+                from_ymd_res(2032, 9, 7)?,
+                "Dia da Independência",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 12)?,
+                "Nossa Senhora Aparecida",
+                "Our Lady of Aparecida",
+            ),
+            (
+                from_ymd_res(2032, 11, 2)?,
+                "Dia de Finados",
+                "All Souls' Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 15)?,
+                "Proclamação da República",
+                "Republic Proclamation Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 20)?,
+                "Dia da Consciência Negra",
+                "Black Awareness Day",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Natal", "Christmas Day"),
+        ],
+        &mut map,
+        Country::BR,
+        "Brazil",
+    );
+
     Ok(map)
 }

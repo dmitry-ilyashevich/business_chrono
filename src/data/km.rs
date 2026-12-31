@@ -737,5 +737,28 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Comoros",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 18)?,
+                "Cheikh Al Maarouf Day",
+                "Cheikh Al Maarouf Day",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "Labour Day", "Labour Day"),
+            (from_ymd_res(2032, 7, 6)?, "National Day", "National Day"),
+            (from_ymd_res(2032, 11, 12)?, "Maore Day", "Maore Day"),
+        ],
+        &mut map,
+        Country::KM,
+        "Comoros",
+    );
+
     Ok(map)
 }

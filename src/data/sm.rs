@@ -2695,5 +2695,89 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "San Marino",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (from_ymd_res(2032, 1, 6)?, "Epiphany", "Epiphany"),
+            (
+                from_ymd_res(2032, 2, 5)?,
+                "Feast of Saint Agatha",
+                "Feast of Saint Agatha",
+            ),
+            (
+                from_ymd_res(2032, 3, 25)?,
+                "Anniversary of the Arengo",
+                "Anniversary of the Arengo",
+            ),
+            (from_ymd_res(2032, 3, 28)?, "Easter Sunday", "Easter Sunday"),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (from_ymd_res(2032, 5, 1)?, "Labour Day", "Labour Day"),
+            (
+                from_ymd_res(2032, 5, 27)?,
+                "Corpus Christi",
+                "Corpus Christi",
+            ),
+            (
+                from_ymd_res(2032, 7, 28)?,
+                "Liberation from Fascism",
+                "Liberation from Fascism",
+            ),
+            (
+                from_ymd_res(2032, 8, 15)?,
+                "Ferragosto (Assumption)",
+                "Ferragosto (Assumption)",
+            ),
+            (
+                from_ymd_res(2032, 9, 3)?,
+                "The Feast of San Marino and the Republic",
+                "The Feast of San Marino and the Republic",
+            ),
+            (
+                from_ymd_res(2032, 11, 1)?,
+                "All Saints' Day",
+                "All Saints' Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 2)?,
+                "Commemoration of all those who died at war",
+                "Commemoration of all those who died at war",
+            ),
+            (
+                from_ymd_res(2032, 12, 8)?,
+                "Immaculate Conception",
+                "Immaculate Conception",
+            ),
+            (
+                from_ymd_res(2032, 12, 24)?,
+                "Christmas Eve",
+                "Christmas Eve",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "St. Stephen's Day",
+                "St. Stephen's Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 31)?,
+                "New Year's Eve",
+                "New Year's Eve",
+            ),
+        ],
+        &mut map,
+        Country::SM,
+        "San Marino",
+    );
+
     Ok(map)
 }

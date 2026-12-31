@@ -1758,5 +1758,63 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Zambia",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 8)?,
+                "International Women's Day",
+                "International Women's Day",
+            ),
+            (from_ymd_res(2032, 3, 12)?, "Youth Day", "Youth Day"),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (
+                from_ymd_res(2032, 3, 27)?,
+                "Easter Saturday",
+                "Holy Saturday",
+            ),
+            (from_ymd_res(2032, 3, 28)?, "Easter Sunday", "Easter Sunday"),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (
+                from_ymd_res(2032, 4, 28)?,
+                "Kenneth Kaunda's Birthday",
+                "Kenneth Kaunda's Birthday",
+            ),
+            (from_ymd_res(2032, 5, 3)?, "Labour Day", "Labour Day"),
+            (
+                from_ymd_res(2032, 5, 25)?,
+                "Africa Freedom Day",
+                "African Freedom Day",
+            ),
+            (from_ymd_res(2032, 7, 5)?, "Heroes' Day", "Heroes' Day"),
+            (from_ymd_res(2032, 7, 6)?, "Unity Day", "Unity Day"),
+            (from_ymd_res(2032, 8, 2)?, "Farmers' Day", "Farmers' Day"),
+            (
+                from_ymd_res(2032, 10, 18)?,
+                "National Day of Prayer",
+                "National Day of Prayer",
+            ),
+            (
+                from_ymd_res(2032, 10, 25)?,
+                "Independence Day",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 27)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+        ],
+        &mut map,
+        Country::ZM,
+        "Zambia",
+    );
+
     Ok(map)
 }

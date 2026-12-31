@@ -2834,5 +2834,93 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Philippines",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Bagong Taon", "New Year's Day"),
+            (
+                from_ymd_res(2032, 2, 11)?,
+                "Chinese New Year",
+                "Chinese New Year",
+            ),
+            (
+                from_ymd_res(2032, 3, 25)?,
+                "Huwebes Santo",
+                "Maundy Thursday",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Biyernes Santo", "Good Friday"),
+            (
+                from_ymd_res(2032, 3, 27)?,
+                "Sabado de Gloria",
+                "Holy Saturday",
+            ),
+            (
+                from_ymd_res(2032, 4, 9)?,
+                "Araw ng Kagitingan",
+                "Day of Valor",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "Araw ng Paggawa", "Labour Day"),
+            (
+                from_ymd_res(2032, 6, 12)?,
+                "Araw ng Kalayaan",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 8, 21)?,
+                "Araw ng Kamatayan ni Senador Benigno Simeon \"Ninoy\" Aquino Jr.",
+                "Ninoy Aquino Day",
+            ),
+            (
+                from_ymd_res(2032, 8, 30)?,
+                "Araw ng mga Bayani",
+                "National Heroes Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 31)?,
+                "All Saints' Day Eve",
+                "All Saints' Day Eve",
+            ),
+            (
+                from_ymd_res(2032, 11, 1)?,
+                "Araw ng mga Santo",
+                "All Saints' Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 30)?,
+                "Araw ni Gat Andres Bonifacio",
+                "Bonifacio Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 8)?,
+                "Kapistahan ng Immaculada Concepcion",
+                "Feast of the Immaculate Conception of Mary",
+            ),
+            (
+                from_ymd_res(2032, 12, 24)?,
+                "Christmas Eve",
+                "Christmas Eve",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Araw ng Pasko",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 30)?,
+                "Araw ng Kamatayan ni Dr. Jose Rizal",
+                "Rizal Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 31)?,
+                "Huling Araw ng Taon",
+                "Last Day of The Year",
+            ),
+        ],
+        &mut map,
+        Country::PH,
+        "Philippines",
+    );
+
     Ok(map)
 }

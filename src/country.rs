@@ -579,6 +579,9 @@ pub enum Country {
     /// Uruguay
     UY,
 
+    /// Uzbekistan
+    UZ,
+
     /// Vatican City
     VA,
 
@@ -620,7 +623,7 @@ pub enum Country {
 }
 
 impl Country {
-    pub const ALL: [Country; 204] = [
+    pub const ALL: [Country; 205] = [
         Country::AD,
         Country::AG,
         Country::AI,
@@ -812,6 +815,7 @@ impl Country {
         Country::UG,
         Country::US,
         Country::UY,
+        Country::UZ,
         Country::VA,
         Country::VC,
         Country::VE,
@@ -1020,6 +1024,7 @@ impl Country {
             Country::UG => "UG",
             Country::US => "US",
             Country::UY => "UY",
+            Country::UZ => "UZ",
             Country::VA => "VA",
             Country::VC => "VC",
             Country::VE => "VE",
@@ -1229,6 +1234,7 @@ impl Country {
             Country::UG => "Uganda",
             Country::US => "United States",
             Country::UY => "Uruguay",
+            Country::UZ => "Uzbekistan",
             Country::VA => "Vatican City",
             Country::VC => "Saint Vincent and the Grenadines",
             Country::VE => "Venezuela",
@@ -1467,6 +1473,7 @@ impl FromStr for Country {
             "UG" => Ok(Country::UG),
             "US" => Ok(Country::US),
             "UY" => Ok(Country::UY),
+            "UZ" => Ok(Country::UZ),
             "VA" => Ok(Country::VA),
             "VC" => Ok(Country::VC),
             "VE" => Ok(Country::VE),

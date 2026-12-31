@@ -1639,5 +1639,56 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Zimbabwe",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 2, 21)?,
+                "Robert Mugabe National Youth Day",
+                "Robert Mugabe National Youth Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (
+                from_ymd_res(2032, 3, 27)?,
+                "Easter Saturday",
+                "Holy Saturday",
+            ),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (
+                from_ymd_res(2032, 4, 18)?,
+                "Independence Day",
+                "Independence Day",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "Worker's Day", "Worker's Day"),
+            (from_ymd_res(2032, 5, 25)?, "Africa Day", "Africa Day"),
+            (from_ymd_res(2032, 8, 9)?, "Heroes' Day", "Heroes' Day"),
+            (
+                from_ymd_res(2032, 8, 10)?,
+                "Defence Forces Day",
+                "Defence Forces Day",
+            ),
+            (from_ymd_res(2032, 12, 22)?, "Unity Day", "Unity Day"),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Boxing Day",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::ZW,
+        "Zimbabwe",
+    );
+
     Ok(map)
 }

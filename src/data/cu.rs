@@ -1511,5 +1511,52 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Cuba",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "Triunfo de la Revolución",
+                "Triumph of the Revolution",
+            ),
+            (
+                from_ymd_res(2032, 1, 2)?,
+                "Día de Victoria de las Fuerzas Armadas",
+                "Victory of Fidel Castro",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Día de los trabajadores",
+                "Labour Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 25)?,
+                "Conmemoración del asalto a Moncada",
+                "Day before the Commemoration of the Assault of the Moncada garrison",
+            ),
+            (
+                from_ymd_res(2032, 7, 26)?,
+                "Día de la Rebeldía Nacional",
+                "Commemoration of the Assault of the Moncada garrison",
+            ),
+            (
+                from_ymd_res(2032, 7, 27)?,
+                "Conmemoración del asalto a Moncada",
+                "Day after the Commemoration of the Assault of the Moncada garrison",
+            ),
+            (
+                from_ymd_res(2032, 10, 10)?,
+                "Día de la Independencia",
+                "Independence Day",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Navidad", "Christmas Day"),
+        ],
+        &mut map,
+        Country::CU,
+        "Cuba",
+    );
+
     Ok(map)
 }

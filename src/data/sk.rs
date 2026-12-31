@@ -2391,5 +2391,72 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Slovakia",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "Deň vzniku Slovenskej republiky",
+                "Day of the Establishment of the Slovak Republic",
+            ),
+            (from_ymd_res(2032, 1, 6)?, "Zjavenie Pána", "Epiphany"),
+            (
+                from_ymd_res(2032, 3, 26)?,
+                "Veľkonočný piatok",
+                "Good Friday",
+            ),
+            (
+                from_ymd_res(2032, 3, 29)?,
+                "Veľkonočný pondelok",
+                "Easter Monday",
+            ),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Sviatok práce",
+                "International Workers' Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 8)?,
+                "Deň víťazstva nad fašizmom",
+                "Day of victory over fascism",
+            ),
+            (
+                from_ymd_res(2032, 7, 5)?,
+                "Sviatok svätého Cyrila a svätého Metoda",
+                "St. Cyril and Methodius Day",
+            ),
+            (
+                from_ymd_res(2032, 8, 29)?,
+                "Výročie Slovenského národného povstania",
+                "Slovak National Uprising anniversary",
+            ),
+            (
+                from_ymd_res(2032, 9, 15)?,
+                "Sedembolestná Panna Mária",
+                "Day of Our Lady of the Seven Sorrows",
+            ),
+            (
+                from_ymd_res(2032, 11, 1)?,
+                "Sviatok Všetkých svätých",
+                "All Saints’ Day",
+            ),
+            (from_ymd_res(2032, 12, 24)?, "Štedrý deň", "Christmas Eve"),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Prvý sviatok vianočný",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Druhý sviatok vianočný",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::SK,
+        "Slovakia",
+    );
+
     Ok(map)
 }

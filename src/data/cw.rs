@@ -1457,5 +1457,49 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Curaçao",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Nieuwjaarsdag", "New Year's Day"),
+            (
+                from_ymd_res(2032, 2, 9)?,
+                "Carnaval Maandag",
+                "Carnival Monday",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Goede Vrijdag", "Good Friday"),
+            (from_ymd_res(2032, 3, 28)?, "Pasen", "Easter Sunday"),
+            (from_ymd_res(2032, 3, 29)?, "Pasenmaandag", "Easter Monday"),
+            (from_ymd_res(2032, 4, 27)?, "Koningsdag", "King's Day"),
+            (from_ymd_res(2032, 5, 1)?, "Labour Day", "Labour Day"),
+            (from_ymd_res(2032, 5, 6)?, "Hemelvaartsdag", "Ascension Day"),
+            (from_ymd_res(2032, 5, 16)?, "Pinksteren", "Pentecost"),
+            (
+                from_ymd_res(2032, 7, 2)?,
+                "Curaçao Nationale Vlag en Volkslied Dag",
+                "Curaçao National Flag and Anthem Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 10)?,
+                "Dag van Curaçao",
+                "Curaçao Day",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Kerstmis", "Christmas Day"),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Tweede kerstdag",
+                "St. Stephen's Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 31)?,
+                "Oudejaarsavond",
+                "New Year's Eve",
+            ),
+        ],
+        &mut map,
+        Country::CW,
+        "Curaçao",
+    );
+
     Ok(map)
 }

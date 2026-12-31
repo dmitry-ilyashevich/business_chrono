@@ -1553,5 +1553,58 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Ukraine",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Новий Рік", "New Year's Day"),
+            (
+                from_ymd_res(2032, 3, 8)?,
+                "Міжнародний жіночий день",
+                "International Women's Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "День праці",
+                "International Workers' Day",
+            ),
+            (from_ymd_res(2032, 5, 2)?, "Великдень", "Easter Sunday"),
+            (
+                from_ymd_res(2032, 5, 8)?,
+                "День перемоги над нацизмом у Другій світовій війні",
+                "Victory day over Nazism in World War II",
+            ),
+            (from_ymd_res(2032, 6, 20)?, "Трійця", "Pentecost"),
+            (
+                from_ymd_res(2032, 6, 28)?,
+                "День Конституції",
+                "Constitution Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 15)?,
+                "День Української Державності",
+                "Statehood Day",
+            ),
+            (
+                from_ymd_res(2032, 8, 24)?,
+                "День Незалежності",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 1)?,
+                "День захисників і захисниць України",
+                "Defender of Ukraine Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Різдво Христове",
+                "Christmas Day",
+            ),
+        ],
+        &mut map,
+        Country::UA,
+        "Ukraine",
+    );
+
     Ok(map)
 }

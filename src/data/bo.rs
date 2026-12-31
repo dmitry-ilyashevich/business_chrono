@@ -1735,5 +1735,59 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Bolivia",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Año Nuevo", "New Year's Day"),
+            (
+                from_ymd_res(2032, 2, 2)?,
+                "Fiesta de la Virgen de Candelaria",
+                "Feast of the Virgin of Candelaria",
+            ),
+            (
+                from_ymd_res(2032, 2, 9)?,
+                "Feriado por Carnaval",
+                "Carnival",
+            ),
+            (
+                from_ymd_res(2032, 2, 10)?,
+                "Feriado por Carnaval",
+                "Carnival",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Viernes Santo", "Good Friday"),
+            (from_ymd_res(2032, 5, 1)?, "Dia del trabajo", "Labour Day"),
+            (
+                from_ymd_res(2032, 5, 27)?,
+                "Corpus Christi",
+                "Corpus Christi",
+            ),
+            (
+                from_ymd_res(2032, 6, 21)?,
+                "Año Nuevo Andino",
+                "Andean New Year",
+            ),
+            (
+                from_ymd_res(2032, 8, 2)?,
+                "Día de la Revolución Agraria",
+                "Agrarian Reform Day",
+            ),
+            (
+                from_ymd_res(2032, 8, 6)?,
+                "Dia de la Patria",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 2)?,
+                "Todos Santos",
+                "All Saints' Day",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Navidad", "Christmas Day"),
+        ],
+        &mut map,
+        Country::BO,
+        "Bolivia",
+    );
+
     Ok(map)
 }

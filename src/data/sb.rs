@@ -1255,5 +1255,44 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Solomon Islands",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 3, 27)?, "Holy Saturday", "Holy Saturday"),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (from_ymd_res(2032, 5, 17)?, "Whit Monday", "Whit Monday"),
+            (
+                from_ymd_res(2032, 6, 11)?,
+                "King's Birthday",
+                "King's Birthday",
+            ),
+            (
+                from_ymd_res(2032, 7, 7)?,
+                "Independence Day",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "National Day of Thanksgiving",
+                "National Day of Thanksgiving",
+            ),
+        ],
+        &mut map,
+        Country::SB,
+        "Solomon Islands",
+    );
+
     Ok(map)
 }

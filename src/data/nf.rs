@@ -1607,5 +1607,55 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Norfolk Island",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (from_ymd_res(2032, 1, 26)?, "Australia Day", "Australia Day"),
+            (
+                from_ymd_res(2032, 3, 6)?,
+                "Norfolk Island Foundation Day",
+                "Norfolk Island Foundation Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (from_ymd_res(2032, 4, 25)?, "Anzac Day", "Anzac Day"),
+            (from_ymd_res(2032, 6, 8)?, "Bounty Day", "Bounty Day"),
+            (
+                from_ymd_res(2032, 6, 14)?,
+                "King's Birthday",
+                "King's Birthday",
+            ),
+            (
+                from_ymd_res(2032, 10, 11)?,
+                "KNorfolk Island Agricultural Show",
+                "Norfolk Island Agricultural Show",
+            ),
+            (
+                from_ymd_res(2032, 11, 24)?,
+                "Thanksgiving Day",
+                "Thanksgiving Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Boxing Day",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::NF,
+        "Norfolk Island",
+    );
+
     Ok(map)
 }

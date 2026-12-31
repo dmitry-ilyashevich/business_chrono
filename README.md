@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/dmitry-ilyashevich/business_chrono/actions/workflows/ci.yml/badge.svg)](https://github.com/dmitry-ilyashevich/business_chrono/actions/workflows/ci.yml)
 
-Rust library with embedded public-holiday data for 204 countries, generated from the [nagerholidays.com](https://nagerholidays.com/) API. The embedded data covers years 2000 through generation year + 5 (currently 2000..=2031); the range can be changed by regenerating the data (see below).
+Rust library with embedded public-holiday data for 205 countries, generated from the [nagerholidays.com](https://nagerholidays.com/) API. The embedded data covers years 2000 through generation year + 5 (currently 2000..=2032); the range can be changed by regenerating the data (see below).
 
 ## Installation
 
@@ -15,7 +15,7 @@ The API works with `chrono::NaiveDate`, so you need `chrono` as a direct depende
 
 ```toml
 [dependencies]
-business_chrono = "0.3.1"
+business_chrono = "0.3.2"
 chrono = "0.4"
 ```
 
@@ -84,7 +84,7 @@ Only nationwide public holidays are included (regional and Bank/School/Observanc
 
 ## Countries
 
-`Country` is an enum of all 204 supported ISO 3166-1 alpha-2 codes, with a few helpers:
+`Country` is an enum of all 205 supported ISO 3166-1 alpha-2 codes, with a few helpers:
 
 ```rust
 use business_chrono::Country;
@@ -95,7 +95,7 @@ ua.name();                                // "Ukraine"
 ua.to_string();                           // "UA" (Display)
 ua.weekend();                             // &[Weekday::Sat, Weekday::Sun]
 
-Country::ALL;                             // [Country; 204] - every supported country
+Country::ALL;                             // [Country; 205] - every supported country
 ```
 
 ## Features
@@ -103,7 +103,7 @@ Country::ALL;                             // [Country; 204] - every supported co
 Each country is behind a cargo feature named after its lowercase ISO code (`ua`, `us`, `de`, ...). The default `all` feature enables every country; to compile only what you need:
 
 ```toml
-business_chrono = { version = "0.3.1", default-features = false, features = ["ua", "pl"] }
+business_chrono = { version = "0.3.2", default-features = false, features = ["ua", "pl"] }
 ```
 
 Using a country whose feature is disabled returns `Error::UnsupportedCountry`, and the error message names the feature to enable.

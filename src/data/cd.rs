@@ -1703,5 +1703,58 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "DR Congo",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (from_ymd_res(2032, 1, 4)?, "Martyrs Day", "Martyrs Day"),
+            (
+                from_ymd_res(2032, 1, 16)?,
+                "Laurent-Désiré Kabila Assassination",
+                "Laurent-Désiré Kabila Assassination",
+            ),
+            (
+                from_ymd_res(2032, 1, 17)?,
+                "Patrice Lumumba Assassination",
+                "Patrice Lumumba Assassination",
+            ),
+            (
+                from_ymd_res(2032, 4, 6)?,
+                "Kimbangu's Day",
+                "Kimbangu's Day",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "Labour Day", "Labour Day"),
+            (
+                from_ymd_res(2032, 5, 17)?,
+                "Liberation Day",
+                "Liberation Day",
+            ),
+            (
+                from_ymd_res(2032, 6, 30)?,
+                "Independence Day",
+                "Independence Day",
+            ),
+            (from_ymd_res(2032, 8, 1)?, "Parents' Day", "Parents' Day"),
+            (
+                from_ymd_res(2032, 8, 2)?,
+                "Congolese Genocide Day",
+                "Congolese Genocide Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+        ],
+        &mut map,
+        Country::CD,
+        "DR Congo",
+    );
+
     Ok(map)
 }

@@ -1927,5 +1927,65 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Malta",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "L-Ewwel tas-Sena",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 2, 10)?,
+                "In-Nawfraġju ta’ San Pawl",
+                "Feast of St. Paul's Shipwreck",
+            ),
+            (
+                from_ymd_res(2032, 3, 19)?,
+                "San Ġużepp",
+                "Feast of St. Joseph",
+            ),
+            (
+                from_ymd_res(2032, 3, 26)?,
+                "Il-Ġimgħa l-Kbira",
+                "Good Friday",
+            ),
+            (from_ymd_res(2032, 3, 31)?, "Jum il-Ħelsien", "Freedom Day"),
+            (from_ymd_res(2032, 5, 1)?, "Jum il-Ħaddiem", "Worker's Day"),
+            (from_ymd_res(2032, 6, 7)?, "Sette Giugno", "Sette Giugno"),
+            (
+                from_ymd_res(2032, 6, 29)?,
+                "L-Imnarja",
+                "Feast of St.Peter and St.Paul",
+            ),
+            (from_ymd_res(2032, 8, 15)?, "Santa Marija", "Assumption Day"),
+            (
+                from_ymd_res(2032, 9, 8)?,
+                "Il-Vittorja",
+                "Feast of Our Lady of Victories",
+            ),
+            (
+                from_ymd_res(2032, 9, 21)?,
+                "L-Indipendenza",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 8)?,
+                "L-Immakulata Kunċizzjoni",
+                "Feast of the Immaculate Conception",
+            ),
+            (
+                from_ymd_res(2032, 12, 13)?,
+                "Jum ir-Repubblika",
+                "Republic Day",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Il-Milied", "Christmas Day"),
+        ],
+        &mut map,
+        Country::MT,
+        "Malta",
+    );
+
     Ok(map)
 }

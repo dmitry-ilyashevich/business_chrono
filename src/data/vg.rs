@@ -2078,5 +2078,73 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "British Virgin Islands",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 8)?,
+                "Lavity Stoutt's Birthday",
+                "Lavity Stoutt's Birthday",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (from_ymd_res(2032, 5, 17)?, "Whit Monday", "Whit Monday"),
+            (
+                from_ymd_res(2032, 6, 11)?,
+                "Sovereign's Birthday",
+                "Sovereign's Birthday",
+            ),
+            (
+                from_ymd_res(2032, 7, 1)?,
+                "Virgin Islands Day",
+                "Virgin Islands Day",
+            ),
+            (
+                from_ymd_res(2032, 8, 2)?,
+                "Emancipation Monday",
+                "Emancipation Monday",
+            ),
+            (
+                from_ymd_res(2032, 8, 3)?,
+                "Emancipation Tuesday",
+                "Emancipation Tuesday",
+            ),
+            (
+                from_ymd_res(2032, 8, 4)?,
+                "Emancipation Wednesday",
+                "Emancipation Wednesday",
+            ),
+            (
+                from_ymd_res(2032, 10, 18)?,
+                "Heroes and Foreparents Day",
+                "Heroes and Foreparents Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 22)?,
+                "The 1949 Great March and Restoration Day",
+                "The 1949 Great March and Restoration Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 27)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 27)?,
+                "Boxing Day",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::VG,
+        "British Virgin Islands",
+    );
+
     Ok(map)
 }

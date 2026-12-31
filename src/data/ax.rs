@@ -29,12 +29,12 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             ),
             (from_ymd_res(2000, 6, 11)?, "Pingstdagen", "Pentecost"),
             (
-                from_ymd_res(2000, 6, 16)?,
+                from_ymd_res(2000, 6, 23)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
-                from_ymd_res(2000, 6, 17)?,
+                from_ymd_res(2000, 6, 24)?,
                 "Midsommardagen",
                 "Midsummer Day",
             ),
@@ -83,12 +83,12 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Autonomy Day",
             ),
             (
-                from_ymd_res(2001, 6, 15)?,
+                from_ymd_res(2001, 6, 22)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
-                from_ymd_res(2001, 6, 16)?,
+                from_ymd_res(2001, 6, 23)?,
                 "Midsommardagen",
                 "Midsummer Day",
             ),
@@ -137,14 +137,14 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Autonomy Day",
             ),
             (
-                from_ymd_res(2002, 6, 15)?,
-                "Midsommardagen",
-                "Midsummer Day",
-            ),
-            (
                 from_ymd_res(2002, 6, 21)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
+            ),
+            (
+                from_ymd_res(2002, 6, 22)?,
+                "Midsommardagen",
+                "Midsummer Day",
             ),
             (
                 from_ymd_res(2002, 11, 2)?,
@@ -193,7 +193,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (
                 from_ymd_res(2003, 6, 20)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
                 from_ymd_res(2003, 6, 21)?,
@@ -245,12 +245,12 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Autonomy Day",
             ),
             (
-                from_ymd_res(2004, 6, 18)?,
+                from_ymd_res(2004, 6, 25)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
-                from_ymd_res(2004, 6, 19)?,
+                from_ymd_res(2004, 6, 26)?,
                 "Midsommardagen",
                 "Midsummer Day",
             ),
@@ -299,12 +299,12 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Autonomy Day",
             ),
             (
-                from_ymd_res(2005, 6, 17)?,
+                from_ymd_res(2005, 6, 24)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
-                from_ymd_res(2005, 6, 18)?,
+                from_ymd_res(2005, 6, 25)?,
                 "Midsommardagen",
                 "Midsummer Day",
             ),
@@ -353,12 +353,12 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Autonomy Day",
             ),
             (
-                from_ymd_res(2006, 6, 16)?,
+                from_ymd_res(2006, 6, 23)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
-                from_ymd_res(2006, 6, 17)?,
+                from_ymd_res(2006, 6, 24)?,
                 "Midsommardagen",
                 "Midsummer Day",
             ),
@@ -407,12 +407,12 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Autonomy Day",
             ),
             (
-                from_ymd_res(2007, 6, 15)?,
+                from_ymd_res(2007, 6, 22)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
-                from_ymd_res(2007, 6, 16)?,
+                from_ymd_res(2007, 6, 23)?,
                 "Midsommardagen",
                 "Midsummer Day",
             ),
@@ -463,7 +463,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (
                 from_ymd_res(2008, 6, 20)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
                 from_ymd_res(2008, 6, 21)?,
@@ -517,7 +517,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (
                 from_ymd_res(2009, 6, 19)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
                 from_ymd_res(2009, 6, 20)?,
@@ -525,7 +525,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Midsummer Day",
             ),
             (
-                from_ymd_res(2009, 11, 7)?,
+                from_ymd_res(2009, 10, 31)?,
                 "Alla helgons dag",
                 "All Saints Day",
             ),
@@ -569,12 +569,12 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Autonomy Day",
             ),
             (
-                from_ymd_res(2010, 6, 18)?,
+                from_ymd_res(2010, 6, 25)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
-                from_ymd_res(2010, 6, 19)?,
+                from_ymd_res(2010, 6, 26)?,
                 "Midsommardagen",
                 "Midsummer Day",
             ),
@@ -623,12 +623,12 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             ),
             (from_ymd_res(2011, 6, 12)?, "Pingstdagen", "Pentecost"),
             (
-                from_ymd_res(2011, 6, 17)?,
+                from_ymd_res(2011, 6, 24)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
-                from_ymd_res(2011, 6, 18)?,
+                from_ymd_res(2011, 6, 25)?,
                 "Midsommardagen",
                 "Midsummer Day",
             ),
@@ -677,12 +677,12 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Autonomy Day",
             ),
             (
-                from_ymd_res(2012, 6, 15)?,
+                from_ymd_res(2012, 6, 22)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
-                from_ymd_res(2012, 6, 16)?,
+                from_ymd_res(2012, 6, 23)?,
                 "Midsommardagen",
                 "Midsummer Day",
             ),
@@ -731,14 +731,14 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Autonomy Day",
             ),
             (
-                from_ymd_res(2013, 6, 15)?,
-                "Midsommardagen",
-                "Midsummer Day",
-            ),
-            (
                 from_ymd_res(2013, 6, 21)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
+            ),
+            (
+                from_ymd_res(2013, 6, 22)?,
+                "Midsommardagen",
+                "Midsummer Day",
             ),
             (
                 from_ymd_res(2013, 11, 2)?,
@@ -787,7 +787,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (
                 from_ymd_res(2014, 6, 20)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
                 from_ymd_res(2014, 6, 21)?,
@@ -841,7 +841,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (
                 from_ymd_res(2015, 6, 19)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
                 from_ymd_res(2015, 6, 20)?,
@@ -849,7 +849,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Midsummer Day",
             ),
             (
-                from_ymd_res(2015, 11, 7)?,
+                from_ymd_res(2015, 10, 31)?,
                 "Alla helgons dag",
                 "All Saints Day",
             ),
@@ -893,12 +893,12 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Autonomy Day",
             ),
             (
-                from_ymd_res(2016, 6, 17)?,
+                from_ymd_res(2016, 6, 24)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
-                from_ymd_res(2016, 6, 18)?,
+                from_ymd_res(2016, 6, 25)?,
                 "Midsommardagen",
                 "Midsummer Day",
             ),
@@ -947,12 +947,12 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Autonomy Day",
             ),
             (
-                from_ymd_res(2017, 6, 16)?,
+                from_ymd_res(2017, 6, 23)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
-                from_ymd_res(2017, 6, 17)?,
+                from_ymd_res(2017, 6, 24)?,
                 "Midsommardagen",
                 "Midsummer Day",
             ),
@@ -1001,12 +1001,12 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Autonomy Day",
             ),
             (
-                from_ymd_res(2018, 6, 15)?,
+                from_ymd_res(2018, 6, 22)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
-                from_ymd_res(2018, 6, 16)?,
+                from_ymd_res(2018, 6, 23)?,
                 "Midsommardagen",
                 "Midsummer Day",
             ),
@@ -1055,14 +1055,14 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             ),
             (from_ymd_res(2019, 6, 9)?, "Pingstdagen", "Pentecost"),
             (
-                from_ymd_res(2019, 6, 15)?,
-                "Midsommardagen",
-                "Midsummer Day",
-            ),
-            (
                 from_ymd_res(2019, 6, 21)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
+            ),
+            (
+                from_ymd_res(2019, 6, 22)?,
+                "Midsommardagen",
+                "Midsummer Day",
             ),
             (
                 from_ymd_res(2019, 11, 2)?,
@@ -1111,7 +1111,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (
                 from_ymd_res(2020, 6, 19)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
                 from_ymd_res(2020, 6, 20)?,
@@ -1119,7 +1119,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Midsummer Day",
             ),
             (
-                from_ymd_res(2020, 11, 7)?,
+                from_ymd_res(2020, 10, 31)?,
                 "Alla helgons dag",
                 "All Saints Day",
             ),
@@ -1163,12 +1163,12 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Autonomy Day",
             ),
             (
-                from_ymd_res(2021, 6, 18)?,
+                from_ymd_res(2021, 6, 25)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
-                from_ymd_res(2021, 6, 19)?,
+                from_ymd_res(2021, 6, 26)?,
                 "Midsommardagen",
                 "Midsummer Day",
             ),
@@ -1217,12 +1217,12 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Autonomy Day",
             ),
             (
-                from_ymd_res(2022, 6, 17)?,
+                from_ymd_res(2022, 6, 24)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
-                from_ymd_res(2022, 6, 18)?,
+                from_ymd_res(2022, 6, 25)?,
                 "Midsommardagen",
                 "Midsummer Day",
             ),
@@ -1271,12 +1271,12 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Autonomy Day",
             ),
             (
-                from_ymd_res(2023, 6, 16)?,
+                from_ymd_res(2023, 6, 23)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
-                from_ymd_res(2023, 6, 17)?,
+                from_ymd_res(2023, 6, 24)?,
                 "Midsommardagen",
                 "Midsummer Day",
             ),
@@ -1325,14 +1325,14 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Autonomy Day",
             ),
             (
-                from_ymd_res(2024, 6, 15)?,
-                "Midsommardagen",
-                "Midsummer Day",
-            ),
-            (
                 from_ymd_res(2024, 6, 21)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
+            ),
+            (
+                from_ymd_res(2024, 6, 22)?,
+                "Midsommardagen",
+                "Midsummer Day",
             ),
             (
                 from_ymd_res(2024, 11, 2)?,
@@ -1381,7 +1381,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (
                 from_ymd_res(2025, 6, 20)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
                 from_ymd_res(2025, 6, 21)?,
@@ -1435,7 +1435,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (
                 from_ymd_res(2026, 6, 19)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
                 from_ymd_res(2026, 6, 20)?,
@@ -1443,7 +1443,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Midsummer Day",
             ),
             (
-                from_ymd_res(2026, 11, 7)?,
+                from_ymd_res(2026, 10, 31)?,
                 "Alla helgons dag",
                 "All Saints Day",
             ),
@@ -1487,12 +1487,12 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Autonomy Day",
             ),
             (
-                from_ymd_res(2027, 6, 18)?,
+                from_ymd_res(2027, 6, 25)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
-                from_ymd_res(2027, 6, 19)?,
+                from_ymd_res(2027, 6, 26)?,
                 "Midsommardagen",
                 "Midsummer Day",
             ),
@@ -1541,12 +1541,12 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Autonomy Day",
             ),
             (
-                from_ymd_res(2028, 6, 16)?,
+                from_ymd_res(2028, 6, 23)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
-                from_ymd_res(2028, 6, 17)?,
+                from_ymd_res(2028, 6, 24)?,
                 "Midsommardagen",
                 "Midsummer Day",
             ),
@@ -1595,12 +1595,12 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Autonomy Day",
             ),
             (
-                from_ymd_res(2029, 6, 15)?,
+                from_ymd_res(2029, 6, 22)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
-                from_ymd_res(2029, 6, 16)?,
+                from_ymd_res(2029, 6, 23)?,
                 "Midsommardagen",
                 "Midsummer Day",
             ),
@@ -1649,14 +1649,14 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             ),
             (from_ymd_res(2030, 6, 9)?, "Pingstdagen", "Pentecost"),
             (
-                from_ymd_res(2030, 6, 15)?,
-                "Midsommardagen",
-                "Midsummer Day",
-            ),
-            (
                 from_ymd_res(2030, 6, 21)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
+            ),
+            (
+                from_ymd_res(2030, 6, 22)?,
+                "Midsommardagen",
+                "Midsummer Day",
             ),
             (
                 from_ymd_res(2030, 11, 2)?,
@@ -1705,7 +1705,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (
                 from_ymd_res(2031, 6, 20)?,
                 "Midsommarafton",
-                "Midsummer Evey",
+                "Midsummer Eve",
             ),
             (
                 from_ymd_res(2031, 6, 21)?,
@@ -1726,6 +1726,60 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2031, 12, 25)?, "Juldagen", "Christmas Day"),
             (
                 from_ymd_res(2031, 12, 26)?,
+                "Annandag jul",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::AX,
+        "Åland Islands",
+    );
+
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Nyårsdagen", "New Year's Day"),
+            (from_ymd_res(2032, 1, 6)?, "Trettondagen", "Epiphany"),
+            (from_ymd_res(2032, 3, 26)?, "Långfredag", "Good Friday"),
+            (from_ymd_res(2032, 3, 28)?, "Påskdagen", "Easter Sunday"),
+            (from_ymd_res(2032, 3, 29)?, "Annandag påsk", "Easter Monday"),
+            (from_ymd_res(2032, 5, 1)?, "Första maj", "May Day"),
+            (
+                from_ymd_res(2032, 5, 6)?,
+                "Kristi himmelsfärdsdagn",
+                "Ascension Day",
+            ),
+            (from_ymd_res(2032, 5, 16)?, "Pingstdagen", "Pentecost"),
+            (
+                from_ymd_res(2032, 6, 9)?,
+                "Självstyrelsedagen",
+                "Autonomy Day",
+            ),
+            (
+                from_ymd_res(2032, 6, 25)?,
+                "Midsommarafton",
+                "Midsummer Eve",
+            ),
+            (
+                from_ymd_res(2032, 6, 26)?,
+                "Midsommardagen",
+                "Midsummer Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 6)?,
+                "Alla helgons dag",
+                "All Saints Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 6)?,
+                "Självständighetsdagen",
+                "Independence Day",
+            ),
+            (from_ymd_res(2032, 12, 24)?, "Julafton", "Christmas Eve"),
+            (from_ymd_res(2032, 12, 25)?, "Juldagen", "Christmas Day"),
+            (
+                from_ymd_res(2032, 12, 26)?,
                 "Annandag jul",
                 "St. Stephen's Day",
             ),

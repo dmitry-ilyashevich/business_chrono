@@ -839,5 +839,31 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Vietnam",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "Tết dương lịch",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 4, 30)?,
+                "Ngày Giải phóng miền Nam, thống nhất đất nước",
+                "Reunification Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Ngày Quốc tế lao động",
+                "Labour Day",
+            ),
+            (from_ymd_res(2032, 9, 2)?, "Quốc khánh", "National Day"),
+        ],
+        &mut map,
+        Country::VN,
+        "Vietnam",
+    );
+
     Ok(map)
 }

@@ -1575,5 +1575,54 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Cook Islands",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 1, 2)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (from_ymd_res(2032, 4, 25)?, "Anzac Day", "Anzac Day"),
+            (
+                from_ymd_res(2032, 6, 7)?,
+                "King's Birthday",
+                "King's Birthday",
+            ),
+            (
+                from_ymd_res(2032, 7, 2)?,
+                "Ra o te Ui Ariki",
+                "Ra o te Ui Ariki",
+            ),
+            (
+                from_ymd_res(2032, 8, 4)?,
+                "Constitution Day",
+                "Constitution Day",
+            ),
+            (from_ymd_res(2032, 10, 26)?, "Gospel Day", "Gospel Day"),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Boxing Day",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::CK,
+        "Cook Islands",
+    );
+
     Ok(map)
 }

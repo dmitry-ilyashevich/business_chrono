@@ -1300,5 +1300,49 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Ireland",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Lá Caille", "New Year's Day"),
+            (
+                from_ymd_res(2032, 2, 2)?,
+                "Lá Fhéile Bríde",
+                "Saint Brigid's Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 17)?,
+                "Lá Fhéile Pádraig",
+                "Saint Patrick's Day",
+            ),
+            (from_ymd_res(2032, 3, 29)?, "Luan Cásca", "Easter Monday"),
+            (from_ymd_res(2032, 5, 3)?, "Lá Bealtaine", "May Day"),
+            (
+                from_ymd_res(2032, 6, 7)?,
+                "Lá Saoire i mí an Mheithimh",
+                "June Holiday",
+            ),
+            (
+                from_ymd_res(2032, 8, 2)?,
+                "Lá Saoire i mí Lúnasa",
+                "August Holiday",
+            ),
+            (
+                from_ymd_res(2032, 10, 25)?,
+                "Lá Saoire i mí Dheireadh Fómhair",
+                "October Holiday",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Lá Nollag", "Christmas Day"),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Lá Fhéile Stiofáin",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::IE,
+        "Ireland",
+    );
+
     Ok(map)
 }

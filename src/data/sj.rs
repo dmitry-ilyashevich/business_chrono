@@ -1651,5 +1651,59 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Svalbard and Jan Mayen",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "Første nyttårsdag",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 25)?,
+                "Skjærtorsdag",
+                "Maundy Thursday",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Langfredag", "Good Friday"),
+            (
+                from_ymd_res(2032, 3, 28)?,
+                "Første påskedag",
+                "Easter Sunday",
+            ),
+            (
+                from_ymd_res(2032, 3, 29)?,
+                "Andre påskedag",
+                "Easter Monday",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "Første mai", "May Day"),
+            (
+                from_ymd_res(2032, 5, 6)?,
+                "Kristi himmelfartsdag",
+                "Ascension Day",
+            ),
+            (from_ymd_res(2032, 5, 16)?, "Første pinsedag", "Pentecost"),
+            (
+                from_ymd_res(2032, 5, 17)?,
+                "Syttende mai",
+                "Constitution Day",
+            ),
+            (from_ymd_res(2032, 5, 17)?, "Andre pinsedag", "Whit Monday"),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Første juledag",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Andre juledag",
+                "Second day of Christmas",
+            ),
+        ],
+        &mut map,
+        Country::SJ,
+        "Svalbard and Jan Mayen",
+    );
+
     Ok(map)
 }

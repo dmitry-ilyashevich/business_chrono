@@ -1447,5 +1447,50 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Tuvalu",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Tausaga Fou", "New Year's Day"),
+            (
+                from_ymd_res(2032, 3, 8)?,
+                "Commonwealth Day",
+                "Commonwealth Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (
+                from_ymd_res(2032, 5, 10)?,
+                "Te Aso o te Tala Lei",
+                "Gospel Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 10)?,
+                "King's Official Birthday",
+                "King's Official Birthday",
+            ),
+            (
+                from_ymd_res(2032, 8, 2)?,
+                "Aso Tamaliki",
+                "National Children's Day",
+            ),
+            (from_ymd_res(2032, 10, 1)?, "Tuvalu Day", "Tuvalu Day"),
+            (
+                from_ymd_res(2032, 10, 2)?,
+                "Tuvalu Day Holiday",
+                "Tuvalu Day Holiday",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Kilisimasi", "Christmas Day"),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Boxing Day",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::TV,
+        "Tuvalu",
+    );
+
     Ok(map)
 }

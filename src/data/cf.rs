@@ -1607,5 +1607,55 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Central African Republic",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 29)?,
+                "Barthelemy Boganda Day",
+                "Barthelemy Boganda Day",
+            ),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (from_ymd_res(2032, 5, 1)?, "Labour Day", "Labour Day"),
+            (from_ymd_res(2032, 5, 6)?, "Ascension Day", "Ascension Day"),
+            (from_ymd_res(2032, 5, 17)?, "Whit Monday", "Whit Monday"),
+            (
+                from_ymd_res(2032, 6, 30)?,
+                "General Prayer Day",
+                "General Prayer Day",
+            ),
+            (
+                from_ymd_res(2032, 8, 13)?,
+                "Independence Day",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 8, 15)?,
+                "Assumption Day",
+                "Assumption Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 1)?,
+                "All Saints Day",
+                "All Saints Day",
+            ),
+            (from_ymd_res(2032, 12, 1)?, "National Day", "National Day"),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+        ],
+        &mut map,
+        Country::CF,
+        "Central African Republic",
+    );
+
     Ok(map)
 }

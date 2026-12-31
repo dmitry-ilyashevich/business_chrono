@@ -1715,5 +1715,59 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Sweden",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Nyårsdagen", "New Year's Day"),
+            (from_ymd_res(2032, 1, 6)?, "Trettondedag jul", "Epiphany"),
+            (from_ymd_res(2032, 3, 26)?, "Långfredagen", "Good Friday"),
+            (from_ymd_res(2032, 3, 28)?, "Påskdagen", "Easter Sunday"),
+            (from_ymd_res(2032, 3, 29)?, "Annandag påsk", "Easter Monday"),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Första maj",
+                "International Workers' Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 6)?,
+                "Kristi himmelsfärdsdag",
+                "Ascension Day",
+            ),
+            (from_ymd_res(2032, 5, 16)?, "Pingstdagen", "Pentecost"),
+            (
+                from_ymd_res(2032, 6, 6)?,
+                "Sveriges nationaldag",
+                "National Day of Sweden",
+            ),
+            (
+                from_ymd_res(2032, 6, 25)?,
+                "Midsommarafton",
+                "Midsummer Eve",
+            ),
+            (
+                from_ymd_res(2032, 6, 26)?,
+                "Midsommardagen",
+                "Midsummer Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 6)?,
+                "Alla helgons dag",
+                "All Saints' Day",
+            ),
+            (from_ymd_res(2032, 12, 24)?, "Julafton", "Christmas Eve"),
+            (from_ymd_res(2032, 12, 25)?, "Juldagen", "Christmas Day"),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Annandag jul",
+                "St. Stephen's Day",
+            ),
+            (from_ymd_res(2032, 12, 31)?, "Nyårsafton", "New Year's Eve"),
+        ],
+        &mut map,
+        Country::SE,
+        "Sweden",
+    );
+
     Ok(map)
 }

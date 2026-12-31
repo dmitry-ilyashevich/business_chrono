@@ -1927,5 +1927,65 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Lithuania",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "Naujieji metai",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 2, 16)?,
+                "Lietuvos valstybės atkūrimo diena",
+                "The Day of Restoration of the State of Lithuania",
+            ),
+            (
+                from_ymd_res(2032, 3, 11)?,
+                "Lietuvos nepriklausomybės atkūrimo diena",
+                "Day of Restoration of Independence of Lithuania",
+            ),
+            (from_ymd_res(2032, 3, 28)?, "Velykos", "Easter Sunday"),
+            (
+                from_ymd_res(2032, 3, 29)?,
+                "Antroji Velykų diena",
+                "Easter Monday",
+            ),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Tarptautinė darbo diena",
+                "International Working Day",
+            ),
+            (
+                from_ymd_res(2032, 6, 24)?,
+                "Joninės, Rasos",
+                "St. John's Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 6)?,
+                "Valstybės diena",
+                "Statehood Day",
+            ),
+            (from_ymd_res(2032, 8, 15)?, "Žolinė", "Assumption Day"),
+            (
+                from_ymd_res(2032, 11, 1)?,
+                "Visų šventųjų diena",
+                "All Saints' Day",
+            ),
+            (from_ymd_res(2032, 11, 2)?, "Vėlinės", "All Souls' Day"),
+            (from_ymd_res(2032, 12, 24)?, "Šv. Kūčios", "Christmas Eve"),
+            (from_ymd_res(2032, 12, 25)?, "Šv. Kalėdos", "Christmas Day"),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Šv. Kalėdos",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::LT,
+        "Lithuania",
+    );
+
     Ok(map)
 }

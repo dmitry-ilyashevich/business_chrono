@@ -2087,5 +2087,70 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Liberia",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 2, 11)?,
+                "Armed Forces Day",
+                "Armed Forces Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 10)?,
+                "National Decoration Day",
+                "National Decoration Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 15)?,
+                "Joseph Jenkins Roberts Birthday",
+                "Joseph Jenkins Roberts Birthday",
+            ),
+            (
+                from_ymd_res(2032, 4, 9)?,
+                "Fast and Prayer Day",
+                "Fast and Prayer Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 14)?,
+                "National Unification Day",
+                "National Unification Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 26)?,
+                "Independence Day",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 8, 24)?,
+                "National Flag Day",
+                "National Flag Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 4)?,
+                "Thanksgiving Day",
+                "Thanksgiving Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 29)?,
+                "William V. S. Tubman's Birthday",
+                "William V. S. Tubman's Birthday",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+        ],
+        &mut map,
+        Country::LR,
+        "Liberia",
+    );
+
     Ok(map)
 }

@@ -3047,5 +3047,100 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Cambodia",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "ទិវាបុណ្យចូលឆ្នាំសកល", "New Year's Day"),
+            (
+                from_ymd_res(2032, 1, 7)?,
+                "ទិវាជ័យជម្នះលើរបបប្រល័យពូជសាសន៍",
+                "Victory over Genocide Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 8)?,
+                "ទិវានារីអន្តរជាតិ",
+                "International Women's Day",
+            ),
+            (
+                from_ymd_res(2032, 4, 14)?,
+                "ពិធីបុណ្យចូលឆ្នាំថ្មី ប្រពៃណីជាតិ",
+                "Khmer New Year",
+            ),
+            (
+                from_ymd_res(2032, 4, 15)?,
+                "ពិធីបុណ្យចូលឆ្នាំថ្មី ប្រពៃណីជាតិ",
+                "Khmer New Year",
+            ),
+            (
+                from_ymd_res(2032, 4, 16)?,
+                "ពិធីបុណ្យចូលឆ្នាំថ្មី ប្រពៃណីជាតិ",
+                "Khmer New Year",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "ទិវាពលកម្មអន្តរជាតិ", "Labour Day"),
+            (
+                from_ymd_res(2032, 5, 14)?,
+                "ព្រះរាជពិធីបុណ្យចម្រើនព្រះជន្ម ព្រះករុណា នរោត្តម សីហមុនី",
+                "King Sihamoni's Birthday",
+            ),
+            (
+                from_ymd_res(2032, 5, 28)?,
+                "ព្រះរាជពិធីច្រត់ព្រះនង្គ័ល",
+                "Royal Ploughing Ceremony",
+            ),
+            (
+                from_ymd_res(2032, 6, 18)?,
+                "ព្រះរាជពិធីបុណ្យចម្រើនព្រះជន្ម សម្តេចព្រះមហាក្សត្រី នរោត្តម មុនិនាថ សីហនុ",
+                "Queen Mother's Birthday",
+            ),
+            (
+                from_ymd_res(2032, 9, 24)?,
+                "ទិវាប្រកាសរដ្ឋធម្មនុញ្ញ",
+                "Constitution Day",
+            ),
+            (from_ymd_res(2032, 10, 3)?, "ពិធីបុណ្យភ្ផុំបិណ្ឌ", "Pchum Ben"),
+            (from_ymd_res(2032, 10, 4)?, "ពិធីបុណ្យភ្ផុំបិណ្ឌ", "Pchum Ben"),
+            (from_ymd_res(2032, 10, 5)?, "ពិធីបុណ្យភ្ផុំបិណ្ឌ", "Pchum Ben"),
+            (
+                from_ymd_res(2032, 10, 15)?,
+                "ព្រះរាជពិធីគោរពព្រះវិញ្ញាណក្ខន្ធព្រះករុណាព្រះបាទសម្ដេចព្រះ នរោត្ដម សីហនុ",
+                "Commemoration Day of the King's Father",
+            ),
+            (
+                from_ymd_res(2032, 10, 29)?,
+                "ព្រះរាជពិធីគ្រងព្រះបរមរាជសម្បត្តិរបស់ព្រះករុណាព្រះបាទសម្ដេចព្រះបរមនាថ នរោត្ដម សីហមុនី",
+                "Coronation Day of King Sihamoni",
+            ),
+            (
+                from_ymd_res(2032, 11, 9)?,
+                "ទិវាបុណ្យឯករាជ្យជាតិ",
+                "National Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 16)?,
+                "ពិធីបុណ្យអុំទូក បណ្ដែតប្រទីប អកអំបុក និងសំពះព្រះខែ",
+                "Water Festival",
+            ),
+            (
+                from_ymd_res(2032, 11, 17)?,
+                "ពិធីបុណ្យអុំទូក បណ្ដែតប្រទីប អកអំបុក និងសំពះព្រះខែ",
+                "Water Festival",
+            ),
+            (
+                from_ymd_res(2032, 11, 18)?,
+                "ពិធីបុណ្យអុំទូក បណ្ដែតប្រទីប អកអំបុក និងសំពះព្រះខែ",
+                "Water Festival",
+            ),
+            (
+                from_ymd_res(2032, 12, 29)?,
+                "ទិវាសន្តិភាពនៅកម្ពុជា",
+                "Cambodia Peace Day",
+            ),
+        ],
+        &mut map,
+        Country::KH,
+        "Cambodia",
+    );
+
     Ok(map)
 }

@@ -1319,5 +1319,46 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Congo",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Jour de l'An", "New Year's Day"),
+            (
+                from_ymd_res(2032, 3, 28)?,
+                "Dimanche de Pâques",
+                "Easter Sunday",
+            ),
+            (
+                from_ymd_res(2032, 3, 29)?,
+                "Lundi de Pâques",
+                "Easter Monday",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "Fête du Travail", "Labour Day"),
+            (from_ymd_res(2032, 5, 6)?, "Ascension", "Ascension Day"),
+            (
+                from_ymd_res(2032, 5, 17)?,
+                "Lundi de Pentecôte",
+                "Whit Monday",
+            ),
+            (
+                from_ymd_res(2032, 6, 10)?,
+                "Fête de la Réconciliation",
+                "Reconciliation Day",
+            ),
+            (from_ymd_res(2032, 8, 15)?, "Fête Nationale", "National Day"),
+            (from_ymd_res(2032, 11, 1)?, "Toussaint", "All Saints' Day"),
+            (
+                from_ymd_res(2032, 11, 28)?,
+                "Jour de la République",
+                "Republic Day",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Noël", "Christmas Day"),
+        ],
+        &mut map,
+        Country::CG,
+        "Congo",
+    );
+
     Ok(map)
 }

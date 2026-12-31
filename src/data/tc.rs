@@ -1991,5 +1991,67 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Turks and Caicos Islands",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 8)?,
+                "Commonwealth Day",
+                "Commonwealth Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (
+                from_ymd_res(2032, 5, 31)?,
+                "JAGS McCartney Day",
+                "JAGS McCartney Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 31)?,
+                "King's Birthday",
+                "King's Birthday",
+            ),
+            (
+                from_ymd_res(2032, 8, 1)?,
+                "Emancipation Day",
+                "Emancipation Day",
+            ),
+            (
+                from_ymd_res(2032, 8, 30)?,
+                "Constitution Day",
+                "Constitution Day",
+            ),
+            (
+                from_ymd_res(2032, 9, 24)?,
+                "National Youth Day",
+                "National Youth Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 11)?,
+                "National Heritage Day",
+                "National Heritage Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Boxing Day",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::TC,
+        "Turks and Caicos Islands",
+    );
+
     Ok(map)
 }

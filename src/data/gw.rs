@@ -1831,5 +1831,62 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Guinea-Bissau",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 1, 20)?,
+                "National Heroes' Day",
+                "National Heroes' Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 8)?,
+                "International Women's Day",
+                "International Women's Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 3, 28)?, "Easter Sunday", "Easter Sunday"),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "International Workers' Day",
+                "Labour Day",
+            ),
+            (
+                from_ymd_res(2032, 9, 24)?,
+                "Independence Day",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 2)?,
+                "All Souls' Day",
+                "All Souls' Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 24)?,
+                "Christmas Eve",
+                "Christmas Eve",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 31)?,
+                "New Year's Eve",
+                "New Year's Evey",
+            ),
+        ],
+        &mut map,
+        Country::GW,
+        "Guinea-Bissau",
+    );
+
     Ok(map)
 }

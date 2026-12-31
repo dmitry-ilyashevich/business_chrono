@@ -2599,5 +2599,86 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Vatican City",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "Maria Santissima Madre di Dio",
+                "Solemnity of Mary, Mother of God",
+            ),
+            (
+                from_ymd_res(2032, 1, 6)?,
+                "Epifania del Signore",
+                "Epiphany",
+            ),
+            (
+                from_ymd_res(2032, 2, 11)?,
+                "Anniversario della istituzione dello Stato della Città del Vaticano",
+                "Anniversary of the foundation of Vatican City",
+            ),
+            (
+                from_ymd_res(2032, 3, 13)?,
+                "Anniversario dell'Elezione del Santo Padre",
+                "Anniversary of the election of Pope Francis",
+            ),
+            (
+                from_ymd_res(2032, 3, 19)?,
+                "San Giuseppe",
+                "Saint Joseph's Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 29)?,
+                "Lunedì dell'Angelo",
+                "Easter Monday",
+            ),
+            (
+                from_ymd_res(2032, 4, 23)?,
+                "Onomastico del Santo Padre",
+                "Saint George",
+            ),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "San Giuseppe lavoratore",
+                "Saint Joseph the Worker",
+            ),
+            (
+                from_ymd_res(2032, 6, 29)?,
+                "Santi Pietro e Paolo",
+                "Saint Peter and Saint Paul",
+            ),
+            (
+                from_ymd_res(2032, 8, 15)?,
+                "Assunzione di Maria in Cielo",
+                "Assumption Day",
+            ),
+            (
+                from_ymd_res(2032, 9, 8)?,
+                "Festa della natività della madonna",
+                "Nativity of Mary",
+            ),
+            (
+                from_ymd_res(2032, 11, 1)?,
+                "Tutti i Santi, Ognissanti",
+                "All Saints Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 8)?,
+                "Immacolata Concezione",
+                "Immaculate Conception",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Natale", "Christmas Day"),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Santo Stefano",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::VA,
+        "Vatican City",
+    );
+
     Ok(map)
 }

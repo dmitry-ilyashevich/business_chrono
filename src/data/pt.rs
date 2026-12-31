@@ -2123,5 +2123,72 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Portugal",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Ano Novo", "New Year's Day"),
+            (
+                from_ymd_res(2032, 3, 26)?,
+                "Sexta-feira Santa",
+                "Good Friday",
+            ),
+            (
+                from_ymd_res(2032, 3, 28)?,
+                "Domingo de Páscoa",
+                "Easter Sunday",
+            ),
+            (
+                from_ymd_res(2032, 4, 25)?,
+                "Dia da Liberdade",
+                "Freedom Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Dia do Trabalhador",
+                "Labour Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 27)?,
+                "Corpo de Deus",
+                "Corpus Christi",
+            ),
+            (
+                from_ymd_res(2032, 6, 10)?,
+                "Dia de Portugal, de Camões e das Comunidades Portuguesas",
+                "National Day",
+            ),
+            (
+                from_ymd_res(2032, 8, 15)?,
+                "Assunção de Nossa Senhora",
+                "Assumption Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 5)?,
+                "Implantação da República",
+                "Republic Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 1)?,
+                "Dia de Todos-os-Santos",
+                "All Saints Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 1)?,
+                "Restauração da Independência",
+                "Restoration of Independence",
+            ),
+            (
+                from_ymd_res(2032, 12, 8)?,
+                "Imaculada Conceição",
+                "Immaculate Conception",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Natal", "Christmas Day"),
+        ],
+        &mut map,
+        Country::PT,
+        "Portugal",
+    );
+
     Ok(map)
 }

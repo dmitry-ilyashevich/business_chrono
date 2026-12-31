@@ -1351,5 +1351,47 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "French Polynesia",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Jour de l'An", "New Year's Day"),
+            (
+                from_ymd_res(2032, 3, 5)?,
+                "Arrivée de l'Evangile",
+                "Missionary Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Vendredi Saint", "Good Friday"),
+            (from_ymd_res(2032, 3, 28)?, "Pâques", "Easter Sunday"),
+            (
+                from_ymd_res(2032, 3, 29)?,
+                "Lundi de Pâques",
+                "Easter Monday",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "Fête du Travail", "Labour Day"),
+            (from_ymd_res(2032, 5, 6)?, "Ascension", "Ascension Day"),
+            (
+                from_ymd_res(2032, 5, 8)?,
+                "Fête de la Victoire",
+                "Victory Day",
+            ),
+            (from_ymd_res(2032, 5, 16)?, "Pentecôte", "Pentecost"),
+            (
+                from_ymd_res(2032, 5, 17)?,
+                "Lundi de Pentecôte",
+                "Whit Monday",
+            ),
+            (from_ymd_res(2032, 7, 14)?, "National Day", "National Day"),
+            (from_ymd_res(2032, 8, 15)?, "Assomption", "Assumption Day"),
+            (from_ymd_res(2032, 11, 1)?, "Toussaint", "All Saints' Day"),
+            (from_ymd_res(2032, 11, 11)?, "Armistice", "Armistice Day"),
+            (from_ymd_res(2032, 11, 20)?, "Matari'i", "Matari'i"),
+            (from_ymd_res(2032, 12, 25)?, "Noël", "Christmas Day"),
+        ],
+        &mut map,
+        Country::PF,
+        "French Polynesia",
+    );
+
     Ok(map)
 }

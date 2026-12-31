@@ -1663,5 +1663,58 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Costa Rica",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Año Nuevo", "New Year's Day"),
+            (
+                from_ymd_res(2032, 3, 25)?,
+                "Jueves Santo",
+                "Maundy Thursday",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Viernes Santo", "Good Friday"),
+            (
+                from_ymd_res(2032, 4, 11)?,
+                "Día de Juan Santamaría",
+                "Juan Santamaría Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Día Internacional del Trabajo",
+                "Labour Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 25)?,
+                "Anexión del Partido de Nicoya a Costa Rica",
+                "Annexation of the Party of Nicoya to Costa Rica",
+            ),
+            (
+                from_ymd_res(2032, 8, 2)?,
+                "Fiesta de Nuestra Señora de los Ángeles",
+                "Feast of Our Lady of the Angels",
+            ),
+            (
+                from_ymd_res(2032, 8, 15)?,
+                "Día de la Madre",
+                "Mother's Day",
+            ),
+            (
+                from_ymd_res(2032, 9, 15)?,
+                "Día de la Independencia",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 1)?,
+                "Día de la Abolición del Ejército",
+                "Army Abolition Day",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Navidad", "Christmas Day"),
+        ],
+        &mut map,
+        Country::CR,
+        "Costa Rica",
+    );
+
     Ok(map)
 }

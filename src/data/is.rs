@@ -1947,5 +1947,67 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Iceland",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Nýársdagur", "New Year's Day"),
+            (from_ymd_res(2032, 3, 25)?, "Skírdagur", "Maundy Thursday"),
+            (
+                from_ymd_res(2032, 3, 26)?,
+                "Föstudagurinn langi",
+                "Good Friday",
+            ),
+            (from_ymd_res(2032, 3, 28)?, "Páskadagur", "Easter Sunday"),
+            (
+                from_ymd_res(2032, 3, 29)?,
+                "Annar í páskum",
+                "Easter Monday",
+            ),
+            (
+                from_ymd_res(2032, 4, 22)?,
+                "Sumardagurinn fyrsti",
+                "First Day of Summer",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "Verkalýðsdagurinn", "May Day"),
+            (
+                from_ymd_res(2032, 5, 6)?,
+                "Uppstigningardagur",
+                "Ascension Day",
+            ),
+            (from_ymd_res(2032, 5, 16)?, "Hvítasunnudagur", "Pentecost"),
+            (
+                from_ymd_res(2032, 5, 17)?,
+                "Annar í hvítasunnu",
+                "Whit Monday",
+            ),
+            (
+                from_ymd_res(2032, 6, 17)?,
+                "Þjóðhátíðardagurinn",
+                "Icelandic National Day",
+            ),
+            (
+                from_ymd_res(2032, 8, 2)?,
+                "Frídagur verslunarmanna",
+                "Commerce Day",
+            ),
+            (from_ymd_res(2032, 12, 24)?, "Aðfangadagur", "Christmas Eve"),
+            (from_ymd_res(2032, 12, 25)?, "Jóladagur", "Christmas Day"),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Annar í jólum",
+                "St. Stephen's Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 31)?,
+                "Gamlársdagur",
+                "New Year's Eve",
+            ),
+        ],
+        &mut map,
+        Country::IS,
+        "Iceland",
+    );
+
     Ok(map)
 }

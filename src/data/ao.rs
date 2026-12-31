@@ -2303,5 +2303,83 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Angola",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "Dia de Ano Novo",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 1, 2)?,
+                "Dia de Ano Novo (Ponte)",
+                "New Year's Day (Ponte)",
+            ),
+            (
+                from_ymd_res(2032, 2, 4)?,
+                "Dia da Libertação",
+                "Liberation Day",
+            ),
+            (from_ymd_res(2032, 2, 9)?, "Carnaval", "Carnival"),
+            (
+                from_ymd_res(2032, 3, 8)?,
+                "Dia Internacional da Mulher",
+                "International Women's Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 22)?,
+                "Dia da Libertação da África Austral (Ponte)",
+                "Day of the Liberation of Southern Africa (Ponte)",
+            ),
+            (
+                from_ymd_res(2032, 3, 23)?,
+                "Dia da Libertação da África Austral",
+                "Day of the Liberation of Southern Africa",
+            ),
+            (
+                from_ymd_res(2032, 3, 26)?,
+                "Sexta Feira Santa",
+                "Good Friday",
+            ),
+            (from_ymd_res(2032, 4, 4)?, "Dia da Paz", "Peace Day"),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Dia do Trabalhador",
+                "Labour Day",
+            ),
+            (
+                from_ymd_res(2032, 9, 17)?,
+                "Dia do Fundador da Nação e do Herói Nacional",
+                "National Heroes' Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 1)?,
+                "Dia de Finados (Ponte)",
+                "All Souls' Day (Ponte)",
+            ),
+            (
+                from_ymd_res(2032, 11, 2)?,
+                "Dia de Finados",
+                "All Souls' Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 11)?,
+                "Dia da Independência",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 12)?,
+                "Dia da Independência (Ponte)",
+                "Independence Day (Ponte)",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Dia de Natal", "Christmas Day"),
+        ],
+        &mut map,
+        Country::AO,
+        "Angola",
+    );
+
     Ok(map)
 }

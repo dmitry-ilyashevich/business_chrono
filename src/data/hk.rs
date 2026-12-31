@@ -84,7 +84,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2001, 4, 16)?, "復活節星期一", "Easter Monday"),
             (from_ymd_res(2001, 4, 30)?, "佛誕", "Buddha's Birthday"),
             (from_ymd_res(2001, 5, 1)?, "勞動節", "Labour Day"),
-            (from_ymd_res(2001, 5, 28)?, "端午節", "Dragon Boat Festival"),
+            (from_ymd_res(2001, 6, 25)?, "端午節", "Dragon Boat Festival"),
             (
                 from_ymd_res(2001, 7, 2)?,
                 "香港特別行政區成立紀念日",
@@ -362,14 +362,14 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Hong Kong Special Administrative Region Establishment Day",
             ),
             (
-                from_ymd_res(2006, 9, 8)?,
-                "中秋節翌日",
-                "Day following the Mid-Autumn Festival",
-            ),
-            (
                 from_ymd_res(2006, 10, 2)?,
                 "中華人民共和國國慶日",
                 "National Day",
+            ),
+            (
+                from_ymd_res(2006, 10, 7)?,
+                "中秋節翌日",
+                "Day following the Mid-Autumn Festival",
             ),
             (
                 from_ymd_res(2006, 10, 30)?,
@@ -665,7 +665,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2012, 4, 9)?, "復活節星期一", "Easter Monday"),
             (from_ymd_res(2012, 4, 28)?, "佛誕", "Buddha's Birthday"),
             (from_ymd_res(2012, 5, 1)?, "勞動節", "Labour Day"),
-            (from_ymd_res(2012, 5, 25)?, "端午節", "Dragon Boat Festival"),
+            (from_ymd_res(2012, 6, 23)?, "端午節", "Dragon Boat Festival"),
             (
                 from_ymd_res(2012, 7, 2)?,
                 "香港特別行政區成立紀念日",
@@ -1093,7 +1093,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2020, 4, 13)?, "復活節星期一", "Easter Monday"),
             (from_ymd_res(2020, 4, 30)?, "佛誕", "Buddha's Birthday"),
             (from_ymd_res(2020, 5, 1)?, "勞動節", "Labour Day"),
-            (from_ymd_res(2020, 5, 27)?, "端午節", "Dragon Boat Festival"),
+            (from_ymd_res(2020, 6, 25)?, "端午節", "Dragon Boat Festival"),
             (
                 from_ymd_res(2020, 7, 1)?,
                 "香港特別行政區成立紀念日",
@@ -1672,8 +1672,8 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Holy Saturday",
             ),
             (from_ymd_res(2031, 4, 14)?, "復活節星期一", "Easter Monday"),
-            (from_ymd_res(2031, 4, 29)?, "佛誕", "Buddha's Birthday"),
             (from_ymd_res(2031, 5, 1)?, "勞動節", "Labour Day"),
+            (from_ymd_res(2031, 5, 28)?, "佛誕", "Buddha's Birthday"),
             (from_ymd_res(2031, 6, 24)?, "端午節", "Dragon Boat Festival"),
             (
                 from_ymd_res(2031, 7, 1)?,
@@ -1697,6 +1697,61 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             ),
             (from_ymd_res(2031, 12, 25)?, "聖誕節", "Christmas Day"),
             (from_ymd_res(2031, 12, 26)?, "聖誕節翌日", "Boxing Day"),
+        ],
+        &mut map,
+        Country::HK,
+        "Hong Kong",
+    );
+
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "元旦新年", "New Year's Day"),
+            (from_ymd_res(2032, 2, 11)?, "農曆年初一", "Lunar New Year"),
+            (
+                from_ymd_res(2032, 2, 12)?,
+                "農曆年初二",
+                "Second day of Lunar New Year",
+            ),
+            (
+                from_ymd_res(2032, 2, 13)?,
+                "農曆年初三",
+                "Third day of Lunar New Year",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "耶穌受難節", "Good Friday"),
+            (
+                from_ymd_res(2032, 3, 27)?,
+                "耶穌受難節翌日",
+                "Holy Saturday",
+            ),
+            (from_ymd_res(2032, 3, 29)?, "復活節星期一", "Easter Monday"),
+            (from_ymd_res(2032, 4, 5)?, "清明節", "Ching Ming Festival"),
+            (from_ymd_res(2032, 5, 1)?, "勞動節", "Labour Day"),
+            (from_ymd_res(2032, 5, 17)?, "佛誕", "Buddha's Birthday"),
+            (from_ymd_res(2032, 6, 12)?, "端午節", "Dragon Boat Festival"),
+            (
+                from_ymd_res(2032, 7, 1)?,
+                "香港特別行政區成立紀念日",
+                "Hong Kong Special Administrative Region Establishment Day",
+            ),
+            (
+                from_ymd_res(2032, 9, 20)?,
+                "中秋節翌日",
+                "Day following the Mid-Autumn Festival",
+            ),
+            (
+                from_ymd_res(2032, 10, 1)?,
+                "中華人民共和國國慶日",
+                "National Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 12)?,
+                "重陽節",
+                "Chung Yeung Festival",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "聖誕節", "Christmas Day"),
+            (from_ymd_res(2032, 12, 27)?, "聖誕節翌日", "Boxing Day"),
         ],
         &mut map,
         Country::HK,

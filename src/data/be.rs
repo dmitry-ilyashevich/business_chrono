@@ -1319,5 +1319,46 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Belgium",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Nieuwjaar", "New Year's Day"),
+            (from_ymd_res(2032, 3, 28)?, "Pasen", "Easter Sunday"),
+            (from_ymd_res(2032, 3, 29)?, "Paasmaandag", "Easter Monday"),
+            (from_ymd_res(2032, 5, 1)?, "Dag van de arbeid", "Labour Day"),
+            (
+                from_ymd_res(2032, 5, 6)?,
+                "Onze Lieve Heer hemel",
+                "Ascension Day",
+            ),
+            (from_ymd_res(2032, 5, 17)?, "Pinkstermaandag", "Whit Monday"),
+            (
+                from_ymd_res(2032, 7, 21)?,
+                "Nationale feestdag",
+                "Belgian National Day",
+            ),
+            (
+                from_ymd_res(2032, 8, 15)?,
+                "Onze Lieve Vrouw hemelvaart",
+                "Assumption Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 1)?,
+                "Allerheiligen",
+                "All Saints' Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 11)?,
+                "Wapenstilstand",
+                "Armistice Day",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Kerstdag", "Christmas Day"),
+        ],
+        &mut map,
+        Country::BE,
+        "Belgium",
+    );
+
     Ok(map)
 }

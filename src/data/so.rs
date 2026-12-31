@@ -711,5 +711,27 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Somalia",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "Labour Day", "Labour Day"),
+            (
+                from_ymd_res(2032, 6, 26)?,
+                "Independence Day",
+                "Independence Day",
+            ),
+            (from_ymd_res(2032, 7, 1)?, "Republic Day", "Republic Day"),
+        ],
+        &mut map,
+        Country::SO,
+        "Somalia",
+    );
+
     Ok(map)
 }

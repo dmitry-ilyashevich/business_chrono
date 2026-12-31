@@ -1415,5 +1415,49 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Armenia",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Ամանոր", "New Year's Day"),
+            (from_ymd_res(2032, 1, 2)?, "Ամանոր", "New Year's Day"),
+            (from_ymd_res(2032, 1, 5)?, "Սուրբ Ծնունդ", "Christmas Day"),
+            (from_ymd_res(2032, 1, 6)?, "Սուրբ Ծնունդ", "Christmas Day"),
+            (from_ymd_res(2032, 1, 28)?, "Բանակի օր", "Army Day"),
+            (from_ymd_res(2032, 3, 8)?, "Կանանց տոն", "Women's Day"),
+            (from_ymd_res(2032, 3, 28)?, "Ամանոր", "Easter Sunday"),
+            (
+                from_ymd_res(2032, 4, 24)?,
+                "Եղեռնի զոհերի հիշատակի օր",
+                "Armenian Genocide Remembrance Day",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "Աշխատանքի օր", "Labour Day"),
+            (
+                from_ymd_res(2032, 5, 9)?,
+                "Հաղթանակի և Խաղաղության տոն",
+                "Victory and Peace Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 28)?,
+                "Հանրապետության օր",
+                "Republic Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 5)?,
+                "Սահմանադրության օր",
+                "Constitution Day",
+            ),
+            (
+                from_ymd_res(2032, 9, 21)?,
+                "Անկախության օր",
+                "Independence Day",
+            ),
+            (from_ymd_res(2032, 12, 31)?, "Ամանոր", "New Year's Eve"),
+        ],
+        &mut map,
+        Country::AM,
+        "Armenia",
+    );
+
     Ok(map)
 }

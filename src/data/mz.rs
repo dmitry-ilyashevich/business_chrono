@@ -1383,5 +1383,48 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Mozambique",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "Dia de Ano Novo",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 2, 3)?,
+                "Dia do Heroi Nacional",
+                "Heroes's Day",
+            ),
+            (from_ymd_res(2032, 4, 7)?, "Dia da Mulher", "Women's Day"),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Dia do Trabalhador",
+                "Worker's Day",
+            ),
+            (
+                from_ymd_res(2032, 6, 25)?,
+                "Dia da Independência",
+                "Independence Day",
+            ),
+            (from_ymd_res(2032, 9, 7)?, "Dia da Victória", "Victory Day"),
+            (
+                from_ymd_res(2032, 9, 25)?,
+                "Dia da Revolução",
+                "Revolution Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 4)?,
+                "Dia da Paz e da Reconcialição",
+                "Day of Peace and Reconciliation",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Natal", "Christmas Day"),
+        ],
+        &mut map,
+        Country::MZ,
+        "Mozambique",
+    );
+
     Ok(map)
 }

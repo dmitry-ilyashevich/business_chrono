@@ -2085,5 +2085,74 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Mali",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 1, 9)?,
+                "Leylatoul Qadr (Roughly Date)",
+                "Leylatoul Qadr (Roughly Date)",
+            ),
+            (
+                from_ymd_res(2032, 1, 13)?,
+                "Korité (Roughly Date)",
+                "Korité (Roughly Date)",
+            ),
+            (
+                from_ymd_res(2032, 1, 20)?,
+                "Armed Forces Day",
+                "Armed Forces Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 21)?,
+                "Tabaski (Roughly Date)",
+                "Tabaski (Roughly Date)",
+            ),
+            (from_ymd_res(2032, 3, 25)?, "Martyrs' Day", "Martyrs' Day"),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (
+                from_ymd_res(2032, 4, 20)?,
+                "Ashura (Roughly Date)",
+                "Ashura (Roughly Date)",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "Workers' Day", "Workers' Day"),
+            (from_ymd_res(2032, 5, 25)?, "Africa Day", "Africa Day"),
+            (
+                from_ymd_res(2032, 6, 20)?,
+                "Mawloud (Roughly Date)",
+                "Mawloud (Roughly Date)",
+            ),
+            (
+                from_ymd_res(2032, 6, 27)?,
+                "Baptism of the Prophet (Roughly Date)",
+                "Baptism of the Prophet (Roughly Date)",
+            ),
+            (
+                from_ymd_res(2032, 9, 22)?,
+                "Independence Day",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 29)?,
+                "Leylatoul Qadr (Roughly Date)",
+                "Leylatoul Qadr (Roughly Date)",
+            ),
+        ],
+        &mut map,
+        Country::ML,
+        "Mali",
+    );
+
     Ok(map)
 }

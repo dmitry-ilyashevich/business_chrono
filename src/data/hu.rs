@@ -1215,6 +1215,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Mindenszentek",
                 "All Saints Day",
             ),
+            (from_ymd_res(2026, 12, 24)?, "Szenteste", "Christmas Eve"),
             (from_ymd_res(2026, 12, 25)?, "Karácsony", "Christmas Day"),
             (
                 from_ymd_res(2026, 12, 26)?,
@@ -1262,6 +1263,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Mindenszentek",
                 "All Saints Day",
             ),
+            (from_ymd_res(2027, 12, 24)?, "Szenteste", "Christmas Eve"),
             (from_ymd_res(2027, 12, 25)?, "Karácsony", "Christmas Day"),
             (
                 from_ymd_res(2027, 12, 26)?,
@@ -1309,6 +1311,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Mindenszentek",
                 "All Saints Day",
             ),
+            (from_ymd_res(2028, 12, 24)?, "Szenteste", "Christmas Eve"),
             (from_ymd_res(2028, 12, 25)?, "Karácsony", "Christmas Day"),
             (
                 from_ymd_res(2028, 12, 26)?,
@@ -1352,6 +1355,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Mindenszentek",
                 "All Saints Day",
             ),
+            (from_ymd_res(2029, 12, 24)?, "Szenteste", "Christmas Eve"),
             (from_ymd_res(2029, 12, 25)?, "Karácsony", "Christmas Day"),
             (
                 from_ymd_res(2029, 12, 26)?,
@@ -1399,6 +1403,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Mindenszentek",
                 "All Saints Day",
             ),
+            (from_ymd_res(2030, 12, 24)?, "Szenteste", "Christmas Eve"),
             (from_ymd_res(2030, 12, 25)?, "Karácsony", "Christmas Day"),
             (
                 from_ymd_res(2030, 12, 26)?,
@@ -1446,9 +1451,58 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Mindenszentek",
                 "All Saints Day",
             ),
+            (from_ymd_res(2031, 12, 24)?, "Szenteste", "Christmas Eve"),
             (from_ymd_res(2031, 12, 25)?, "Karácsony", "Christmas Day"),
             (
                 from_ymd_res(2031, 12, 26)?,
+                "Karácsony másnapja",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::HU,
+        "Hungary",
+    );
+
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Újév", "New Year's Day"),
+            (
+                from_ymd_res(2032, 3, 15)?,
+                "Nemzeti ünnep",
+                "1848 Revolution Memorial Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Nagypéntek", "Good Friday"),
+            (
+                from_ymd_res(2032, 3, 28)?,
+                "Húsvétvasárnap",
+                "Easter Sunday",
+            ),
+            (from_ymd_res(2032, 3, 29)?, "Húsvéthétfő", "Easter Monday"),
+            (from_ymd_res(2032, 5, 1)?, "A munka ünnepe", "Labour day"),
+            (from_ymd_res(2032, 5, 16)?, "Pünkösdvasárnap", "Pentecost"),
+            (from_ymd_res(2032, 5, 17)?, "Pünkösdhétfő", "Whit Monday"),
+            (
+                from_ymd_res(2032, 8, 20)?,
+                "Az államalapítás ünnepe",
+                "State Foundation Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 23)?,
+                "Nemzeti ünnep",
+                "1956 Revolution Memorial Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 1)?,
+                "Mindenszentek",
+                "All Saints Day",
+            ),
+            (from_ymd_res(2032, 12, 24)?, "Szenteste", "Christmas Eve"),
+            (from_ymd_res(2032, 12, 25)?, "Karácsony", "Christmas Day"),
+            (
+                from_ymd_res(2032, 12, 26)?,
                 "Karácsony másnapja",
                 "St. Stephen's Day",
             ),

@@ -1191,5 +1191,42 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "France",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Jour de l'an", "New Year's Day"),
+            (
+                from_ymd_res(2032, 3, 29)?,
+                "Lundi de Pâques",
+                "Easter Monday",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "Fête du Travail", "Labour Day"),
+            (from_ymd_res(2032, 5, 6)?, "Ascension", "Ascension Day"),
+            (
+                from_ymd_res(2032, 5, 8)?,
+                "Victoire 1945",
+                "Victory in Europe Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 17)?,
+                "Lundi de Pentecôte",
+                "Whit Monday",
+            ),
+            (from_ymd_res(2032, 7, 14)?, "Fête nationale", "Bastille Day"),
+            (from_ymd_res(2032, 8, 15)?, "Assomption", "Assumption Day"),
+            (from_ymd_res(2032, 11, 1)?, "Toussaint", "All Saints' Day"),
+            (
+                from_ymd_res(2032, 11, 11)?,
+                "Armistice 1918",
+                "Armistice Day",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Noël", "Christmas Day"),
+        ],
+        &mut map,
+        Country::FR,
+        "France",
+    );
+
     Ok(map)
 }

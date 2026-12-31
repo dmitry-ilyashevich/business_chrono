@@ -1607,5 +1607,55 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Venezuela",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "Día de Año Nuevo",
+                "New Year's Day",
+            ),
+            (from_ymd_res(2032, 2, 9)?, "Carnaval", "Carnival"),
+            (from_ymd_res(2032, 2, 10)?, "Carnaval", "Carnival"),
+            (
+                from_ymd_res(2032, 4, 19)?,
+                "Proclamación de la Independencia",
+                "Beginning of the Independence Movement",
+            ),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Día del Trabajador",
+                "Labour Day",
+            ),
+            (
+                from_ymd_res(2032, 6, 24)?,
+                "Aniversario de la Batalla de Carabobo",
+                "Anniversary of the Battle of Carabobo",
+            ),
+            (
+                from_ymd_res(2032, 7, 5)?,
+                "Cinco de julio",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 24)?,
+                "Natalicio del Libertador Simón Bolívar",
+                "Simón Bolívar's Birthday",
+            ),
+            (
+                from_ymd_res(2032, 10, 12)?,
+                "Día de la Resistencia Indígena",
+                "Day of Indigenous Resistance",
+            ),
+            (from_ymd_res(2032, 12, 24)?, "Nochebuena", "Christmas Eve"),
+            (from_ymd_res(2032, 12, 25)?, "Navidad", "Christmas Day"),
+            (from_ymd_res(2032, 12, 31)?, "Nochevieja", "New Year's Eve"),
+        ],
+        &mut map,
+        Country::VE,
+        "Venezuela",
+    );
+
     Ok(map)
 }

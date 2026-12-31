@@ -1895,5 +1895,64 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Burkina Faso",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 1, 3)?,
+                "Revolution Day",
+                "Revolution Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 8)?,
+                "International Women’s Day",
+                "International Women’s Day",
+            ),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (from_ymd_res(2032, 5, 1)?, "Labour Day", "Labour Day"),
+            (from_ymd_res(2032, 5, 6)?, "Ascension Day", "Ascension Day"),
+            (
+                from_ymd_res(2032, 5, 15)?,
+                "Day of Customs and Traditions",
+                "Day of Customs and Traditions",
+            ),
+            (
+                from_ymd_res(2032, 8, 5)?,
+                "Independence Day",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 8, 15)?,
+                "Assumption Day",
+                "Assumption Day",
+            ),
+            (from_ymd_res(2032, 10, 31)?, "Martyrs' Day", "Martyrs' Day"),
+            (
+                from_ymd_res(2032, 11, 1)?,
+                "All Saints' Day",
+                "All Saints' Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 11)?,
+                "Proclamation of Independence Day",
+                "Proclamation of Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+        ],
+        &mut map,
+        Country::BF,
+        "Burkina Faso",
+    );
+
     Ok(map)
 }

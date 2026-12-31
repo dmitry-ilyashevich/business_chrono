@@ -1895,5 +1895,64 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Russia",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Новый год", "New Year's Day"),
+            (
+                from_ymd_res(2032, 1, 2)?,
+                "Новогодние каникулы",
+                "New Year holiday",
+            ),
+            (
+                from_ymd_res(2032, 1, 3)?,
+                "Новогодние каникулы",
+                "New Year holiday",
+            ),
+            (
+                from_ymd_res(2032, 1, 4)?,
+                "Новогодние каникулы",
+                "New Year holiday",
+            ),
+            (
+                from_ymd_res(2032, 1, 5)?,
+                "Новогодние каникулы",
+                "New Year holiday",
+            ),
+            (
+                from_ymd_res(2032, 1, 6)?,
+                "Новогодние каникулы",
+                "New Year holiday",
+            ),
+            (
+                from_ymd_res(2032, 1, 7)?,
+                "Рождество Христово",
+                "Christmas Day (Orthodox)",
+            ),
+            (
+                from_ymd_res(2032, 2, 23)?,
+                "День защитника Отечества",
+                "Defender of the Fatherland Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 8)?,
+                "Международный женский день",
+                "International Women's Day",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "День труда", "Labour Day"),
+            (from_ymd_res(2032, 5, 9)?, "День Победы", "Victory Day"),
+            (from_ymd_res(2032, 6, 12)?, "День России", "Russia Day"),
+            (
+                from_ymd_res(2032, 11, 4)?,
+                "День народного единства",
+                "Unity Day",
+            ),
+        ],
+        &mut map,
+        Country::RU,
+        "Russia",
+    );
+
     Ok(map)
 }

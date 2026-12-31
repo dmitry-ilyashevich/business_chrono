@@ -583,5 +583,23 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Switzerland",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Neujahr", "New Year's Day"),
+            (from_ymd_res(2032, 5, 6)?, "Auffahrt", "Ascension Day"),
+            (
+                from_ymd_res(2032, 8, 1)?,
+                "Bundesfeier",
+                "Swiss National Day",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Weihnachten", "Christmas Day"),
+        ],
+        &mut map,
+        Country::CH,
+        "Switzerland",
+    );
+
     Ok(map)
 }

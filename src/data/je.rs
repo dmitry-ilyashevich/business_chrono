@@ -1511,5 +1511,52 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Jersey",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (
+                from_ymd_res(2032, 5, 3)?,
+                "Early May Bank Holiday",
+                "Early May Bank Holiday",
+            ),
+            (
+                from_ymd_res(2032, 5, 9)?,
+                "Liberation Day",
+                "Liberation Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 31)?,
+                "Spring Bank Holiday",
+                "Spring Bank Holiday",
+            ),
+            (
+                from_ymd_res(2032, 8, 30)?,
+                "Summer Bank Holiday",
+                "Summer Bank Holiday",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "St. Stephen's Day",
+                "Boxing Day",
+            ),
+        ],
+        &mut map,
+        Country::JE,
+        "Jersey",
+    );
+
     Ok(map)
 }

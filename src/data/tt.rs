@@ -1735,5 +1735,59 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Trinidad and Tobago",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (
+                from_ymd_res(2032, 3, 30)?,
+                "Spiritual Baptist Shouter Liberation Day",
+                "Spiritual Baptist Shouter Liberation Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 27)?,
+                "Corpus Christi",
+                "Corpus Christi",
+            ),
+            (
+                from_ymd_res(2032, 5, 30)?,
+                "Indian Arrival Day",
+                "Indian Arrival Day",
+            ),
+            (from_ymd_res(2032, 6, 19)?, "Labour Day", "Labour Day"),
+            (
+                from_ymd_res(2032, 8, 1)?,
+                "Emancipation Day",
+                "Emancipation Day",
+            ),
+            (
+                from_ymd_res(2032, 8, 31)?,
+                "Independence Day",
+                "Independence Day",
+            ),
+            (from_ymd_res(2032, 9, 24)?, "Republic Day", "Republic Day"),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Boxing Day",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::TT,
+        "Trinidad and Tobago",
+    );
+
     Ok(map)
 }

@@ -1447,5 +1447,50 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Malawi",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 1, 15)?,
+                "John Chilembwe Day",
+                "John Chilembwe Day",
+            ),
+            (from_ymd_res(2032, 3, 3)?, "Martyrs' Day", "Martyrs' Day"),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (from_ymd_res(2032, 5, 3)?, "Labour Day", "Labour Day"),
+            (
+                from_ymd_res(2032, 5, 14)?,
+                "President Kamuzu Banda's Birthday",
+                "President Kamuzu Banda's Birthday",
+            ),
+            (
+                from_ymd_res(2032, 7, 6)?,
+                "Independence Day",
+                "Independence Day",
+            ),
+            (from_ymd_res(2032, 10, 15)?, "Mother's Day", "Mother's Day"),
+            (
+                from_ymd_res(2032, 12, 27)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 27)?,
+                "Boxing Day",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::MW,
+        "Malawi",
+    );
+
     Ok(map)
 }

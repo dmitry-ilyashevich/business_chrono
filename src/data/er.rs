@@ -1415,5 +1415,49 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Eritrea",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Amet ሓዲሽ ዓመት", "New Year's Day"),
+            (from_ymd_res(2032, 1, 7)?, "Lidet ልደት", "Orthodox Christmas"),
+            (
+                from_ymd_res(2032, 1, 19)?,
+                "Timket ጥምቀት",
+                "Orthodox Epiphany",
+            ),
+            (
+                from_ymd_res(2032, 3, 8)?,
+                "Maelti Anesti መዓልቲ ኣነስቲ",
+                "Women's Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 26)?,
+                "Arbi Siklet ዓርቢ ስቅለት",
+                "Good Friday",
+            ),
+            (from_ymd_res(2032, 3, 28)?, "Fasika ፋሲካ", "Easter Sunday"),
+            (from_ymd_res(2032, 5, 1)?, "May Day", "May Day"),
+            (
+                from_ymd_res(2032, 5, 24)?,
+                "Maelti Natsinet መዓልቲ ናጽነት",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 6, 20)?,
+                "Maelti Siwuat መዓልቲ ስውኣት",
+                "Martyrs' Day",
+            ),
+            (
+                from_ymd_res(2032, 9, 1)?,
+                "Bahti Meskerem ባሕቲ መስከረም",
+                "Revolution Day",
+            ),
+        ],
+        &mut map,
+        Country::ER,
+        "Eritrea",
+    );
+
     Ok(map)
 }

@@ -1093,5 +1093,38 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Mexico",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Año Nuevo", "New Year's Day"),
+            (
+                from_ymd_res(2032, 2, 2)?,
+                "Día de la Constitución",
+                "Constitution Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 15)?,
+                "Natalicio de Benito Juárez",
+                "Benito Juárez's birthday",
+            ),
+            (from_ymd_res(2032, 4, 30)?, "Día del Trabajo", "Labour Day"),
+            (
+                from_ymd_res(2032, 9, 16)?,
+                "Día de la Independencia",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 15)?,
+                "Día de la Revolución",
+                "Revolution Day",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Navidad", "Christmas Day"),
+        ],
+        &mut map,
+        Country::MX,
+        "Mexico",
+    );
+
     Ok(map)
 }

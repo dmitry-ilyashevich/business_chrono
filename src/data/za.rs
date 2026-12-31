@@ -1234,6 +1234,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "National Women's Day",
             ),
             (from_ymd_res(2026, 9, 24)?, "Heritage Day", "Heritage Day"),
+            (from_ymd_res(2026, 11, 4)?, "Election Day", "Election Day"),
             (
                 from_ymd_res(2026, 12, 16)?,
                 "Day of Reconciliation",
@@ -1476,6 +1477,52 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             ),
             (
                 from_ymd_res(2031, 12, 26)?,
+                "St. Stephen's Day",
+                "Day of Goodwill",
+            ),
+        ],
+        &mut map,
+        Country::ZA,
+        "South Africa",
+    );
+
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 22)?,
+                "Human Rights Day",
+                "Human Rights Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 3, 29)?, "Family Day", "Family Day"),
+            (from_ymd_res(2032, 4, 27)?, "Freedom Day", "Freedom Day"),
+            (from_ymd_res(2032, 5, 1)?, "Workers' Day", "Workers' Day"),
+            (from_ymd_res(2032, 6, 16)?, "Youth Day", "Youth Day"),
+            (
+                from_ymd_res(2032, 8, 9)?,
+                "National Women's Day",
+                "National Women's Day",
+            ),
+            (from_ymd_res(2032, 9, 24)?, "Heritage Day", "Heritage Day"),
+            (
+                from_ymd_res(2032, 12, 16)?,
+                "Day of Reconciliation",
+                "Day of Reconciliation",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 27)?,
                 "St. Stephen's Day",
                 "Day of Goodwill",
             ),

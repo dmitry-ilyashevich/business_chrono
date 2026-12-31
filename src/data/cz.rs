@@ -1895,5 +1895,64 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Czechia",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "Den obnovy samostatného českého státu; Nový rok",
+                "New Year's Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Velký pátek", "Good Friday"),
+            (
+                from_ymd_res(2032, 3, 29)?,
+                "Velikonoční pondělí",
+                "Easter Monday",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "Svátek práce", "Labour Day"),
+            (from_ymd_res(2032, 5, 8)?, "Den vítězství", "Liberation Day"),
+            (
+                from_ymd_res(2032, 7, 5)?,
+                "Den slovanských věrozvěstů Cyrila a Metoděje",
+                "Saints Cyril and Methodius Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 6)?,
+                "Den upálení mistra Jana Husa",
+                "Jan Hus Day",
+            ),
+            (
+                from_ymd_res(2032, 9, 28)?,
+                "Den české státnosti",
+                "St. Wenceslas Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 28)?,
+                "Den vzniku samostatného československého státu",
+                "Independent Czechoslovak State Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 17)?,
+                "Den boje za svobodu a demokracii a Mezinárodní den studentstva",
+                "Struggle for Freedom and Democracy Day",
+            ),
+            (from_ymd_res(2032, 12, 24)?, "Štědrý den", "Christmas Eve"),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "1. svátek vánoční",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "2. svátek vánoční",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::CZ,
+        "Czechia",
+    );
+
     Ok(map)
 }

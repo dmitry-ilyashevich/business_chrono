@@ -1501,5 +1501,52 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Falkland Islands",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (
+                from_ymd_res(2032, 6, 14)?,
+                "Liberation Day",
+                "Liberation Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 4)?,
+                "Peat Cutting Day",
+                "Peat Cutting Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 15)?,
+                "King's Birthday",
+                "King's Birthday",
+            ),
+            (from_ymd_res(2032, 12, 8)?, "Battle Day", "Battle Day"),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Boxing Day",
+                "St. Stephen's Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 27)?,
+                "Christmas Holiday",
+                "Christmas Holiday",
+            ),
+        ],
+        &mut map,
+        Country::FK,
+        "Falkland Islands",
+    );
+
     Ok(map)
 }

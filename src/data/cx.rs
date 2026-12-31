@@ -967,5 +967,35 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Christmas Island",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (from_ymd_res(2032, 1, 26)?, "Australia Day", "Australia Day"),
+            (from_ymd_res(2032, 3, 22)?, "Labour Day", "Labour Day"),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 4, 25)?, "Anzac Day", "Anzac Day"),
+            (from_ymd_res(2032, 10, 4)?, "Territory Day", "Territory Day"),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Boxing Day",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::CX,
+        "Christmas Island",
+    );
+
     Ok(map)
 }

@@ -1151,5 +1151,37 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Denmark",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Nytårsdag", "New Year's Day"),
+            (from_ymd_res(2032, 3, 25)?, "Skærtorsdag", "Maundy Thursday"),
+            (from_ymd_res(2032, 3, 26)?, "Langfredag", "Good Friday"),
+            (from_ymd_res(2032, 3, 28)?, "Påskedag", "Easter Sunday"),
+            (from_ymd_res(2032, 3, 29)?, "2. Påskedag", "Easter Monday"),
+            (
+                from_ymd_res(2032, 5, 6)?,
+                "Kristi Himmelfartsdag",
+                "Ascension Day",
+            ),
+            (from_ymd_res(2032, 5, 16)?, "Pinsedag", "Pentecost"),
+            (from_ymd_res(2032, 5, 17)?, "2. Pinsedag", "Whit Monday"),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Juledag / 1. juledag",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "2. juledag",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::DK,
+        "Denmark",
+    );
+
     Ok(map)
 }

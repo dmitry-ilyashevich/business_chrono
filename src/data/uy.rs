@@ -2343,5 +2343,78 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Uruguay",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Año Nuevo", "New Year's Day"),
+            (
+                from_ymd_res(2032, 1, 6)?,
+                "Día de los Niños",
+                "Children's Day",
+            ),
+            (from_ymd_res(2032, 2, 9)?, "Carnaval", "Carnival"),
+            (from_ymd_res(2032, 2, 10)?, "Carnaval", "Carnival"),
+            (
+                from_ymd_res(2032, 3, 25)?,
+                "Semana de Turismo",
+                "Maundy Thursday",
+            ),
+            (
+                from_ymd_res(2032, 3, 26)?,
+                "Semana de Turismo",
+                "Good Friday",
+            ),
+            (
+                from_ymd_res(2032, 4, 19)?,
+                "Desembarco de los 33 Orientales",
+                "Landing of the 33 Patriots Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Día de los Trabajadores",
+                "International Workers' Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 18)?,
+                "Batalla de las Piedras",
+                "Battle of Las Piedras",
+            ),
+            (
+                from_ymd_res(2032, 6, 19)?,
+                "Natalicio de Artigas y Día del Nunca Más",
+                "Birthday of José Gervasio Artigas and Never Again Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 18)?,
+                "Jura de la Constitución",
+                "Constitution Day",
+            ),
+            (
+                from_ymd_res(2032, 8, 25)?,
+                "Día de la Independencia",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 12)?,
+                "Día de la Raza",
+                "Day of the race",
+            ),
+            (
+                from_ymd_res(2032, 11, 2)?,
+                "Día de los Difuntos",
+                "Deceased ones day",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Día de la Familia",
+                "Christmas Day",
+            ),
+        ],
+        &mut map,
+        Country::UY,
+        "Uruguay",
+    );
+
     Ok(map)
 }

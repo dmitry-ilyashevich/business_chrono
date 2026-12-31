@@ -1287,5 +1287,45 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Belarus",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Новы год", "New Year's Day"),
+            (from_ymd_res(2032, 1, 2)?, "Новы год", "New Year's Day"),
+            (
+                from_ymd_res(2032, 1, 7)?,
+                "Каляды праваслаўныя",
+                "Christmas Day (Orthodox)",
+            ),
+            (
+                from_ymd_res(2032, 3, 8)?,
+                "Мiжнародны жаночы дзень",
+                "International Women's Day",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "Дзень працы", "Labour Day"),
+            (from_ymd_res(2032, 5, 9)?, "Дзень Перамогi", "Victory Day"),
+            (from_ymd_res(2032, 5, 11)?, "Радунiца", "Commemoration Day"),
+            (
+                from_ymd_res(2032, 7, 3)?,
+                "Дзень Незалежнасцi",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 7)?,
+                "Дзень Кастрычніцкай рэвалюцыі",
+                "October Revolution Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Каляды каталiцкiя",
+                "Catholic Christmas Day",
+            ),
+        ],
+        &mut map,
+        Country::BY,
+        "Belarus",
+    );
+
     Ok(map)
 }

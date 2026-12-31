@@ -1836,5 +1836,62 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Slovenia",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "novo leto", "New Year's Day"),
+            (from_ymd_res(2032, 1, 2)?, "novo leto", "New Year's Day"),
+            (from_ymd_res(2032, 2, 8)?, "Prešernov dan", "Prešeren Day"),
+            (
+                from_ymd_res(2032, 3, 28)?,
+                "velikonočna nedelja in ponedeljek",
+                "Easter Sunday",
+            ),
+            (
+                from_ymd_res(2032, 3, 29)?,
+                "velikonočna nedelja in ponedeljek",
+                "Easter Monday",
+            ),
+            (
+                from_ymd_res(2032, 4, 27)?,
+                "dan upora proti okupatorju",
+                "Day of Uprising Against Occupation",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "praznik dela", "Labour Day"),
+            (from_ymd_res(2032, 5, 2)?, "praznik dela", "Labour Day"),
+            (from_ymd_res(2032, 5, 16)?, "binkoštna nedelja", "Pentecost"),
+            (
+                from_ymd_res(2032, 6, 25)?,
+                "dan državnosti",
+                "Statehood Day",
+            ),
+            (
+                from_ymd_res(2032, 8, 15)?,
+                "Marijino vnebovzetje",
+                "Assumption Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 31)?,
+                "dan reformacije",
+                "Reformation Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 1)?,
+                "dan spomina na mrtve",
+                "Day of the Dead",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "božič", "Christmas Day"),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "dan samostojnosti in enotnosti",
+                "Independence and Unity Day",
+            ),
+        ],
+        &mut map,
+        Country::SI,
+        "Slovenia",
+    );
+
     Ok(map)
 }

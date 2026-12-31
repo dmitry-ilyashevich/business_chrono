@@ -1767,5 +1767,60 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "New Caledonia",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 5, 1)?, "Labour Day", "Labour Day"),
+            (from_ymd_res(2032, 5, 6)?, "Ascension Day", "Ascension Day"),
+            (from_ymd_res(2032, 5, 8)?, "Victory Day", "Victory Day"),
+            (from_ymd_res(2032, 5, 17)?, "Whit Monday", "Whit Monday"),
+            (
+                from_ymd_res(2032, 7, 14)?,
+                "French National Day",
+                "French National Day",
+            ),
+            (
+                from_ymd_res(2032, 8, 15)?,
+                "Assumption Day",
+                "Assumption Day",
+            ),
+            (
+                from_ymd_res(2032, 9, 24)?,
+                "New Caledonia Day",
+                "New Caledonia Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 1)?,
+                "All Saints' Day",
+                "All Saints' Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 11)?,
+                "Armistice Day",
+                "Armistice Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 31)?,
+                "New Year's Eve",
+                "New Year's Eve",
+            ),
+        ],
+        &mut map,
+        Country::NC,
+        "New Caledonia",
+    );
+
     Ok(map)
 }

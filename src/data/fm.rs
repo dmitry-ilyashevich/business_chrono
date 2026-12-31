@@ -1351,5 +1351,47 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Micronesia",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (from_ymd_res(2032, 3, 31)?, "Culture Day", "Culture Day"),
+            (
+                from_ymd_res(2032, 5, 10)?,
+                "Constitution Day",
+                "Constitution Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 25)?,
+                "United Nations Day",
+                "United Nations Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 3)?,
+                "Independence Day",
+                "Independence Day",
+            ),
+            (from_ymd_res(2032, 11, 11)?, "Veterans Day", "Veterans Day"),
+            (
+                from_ymd_res(2032, 11, 23)?,
+                "Presidents Day",
+                "Presidents Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 24)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+        ],
+        &mut map,
+        Country::FM,
+        "Micronesia",
+    );
+
     Ok(map)
 }

@@ -711,5 +711,27 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Bosnia and Herzegovina",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Nova Godina", "New Year's Day"),
+            (from_ymd_res(2032, 1, 2)?, "Nova Godina", "New Year's Day"),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Praznik rada",
+                "May Day / International Workers' Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 2)?,
+                "Praznik rada",
+                "May Day / International Workers' Day",
+            ),
+        ],
+        &mut map,
+        Country::BA,
+        "Bosnia and Herzegovina",
+    );
+
     Ok(map)
 }

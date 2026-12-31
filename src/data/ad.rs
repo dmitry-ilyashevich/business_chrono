@@ -1543,5 +1543,53 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Andorra",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Any nou", "New Year's Day"),
+            (from_ymd_res(2032, 1, 6)?, "Reis", "Epiphany"),
+            (from_ymd_res(2032, 2, 9)?, "Carnaval", "Carnival"),
+            (
+                from_ymd_res(2032, 3, 14)?,
+                "Dia de la Constitució",
+                "Constitution Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Divendres Sant", "Good Friday"),
+            (
+                from_ymd_res(2032, 3, 29)?,
+                "Dilluns de Pasqua",
+                "Easter Monday",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "Festa del Treball", "Labour Day"),
+            (
+                from_ymd_res(2032, 5, 17)?,
+                "Dilluns de Pentecosta",
+                "Whit Monday",
+            ),
+            (from_ymd_res(2032, 8, 15)?, "Assumpció", "Assumption Day"),
+            (
+                from_ymd_res(2032, 9, 8)?,
+                "Mare de Déu de Meritxell",
+                "National Holiday",
+            ),
+            (from_ymd_res(2032, 11, 1)?, "Tots Sants", "All Saints' Day"),
+            (
+                from_ymd_res(2032, 12, 8)?,
+                "Immaculada Concepció",
+                "Immaculate Conception",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Nadal", "Christmas Day"),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Sant Esteve",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::AD,
+        "Andorra",
+    );
+
     Ok(map)
 }

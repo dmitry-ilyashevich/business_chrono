@@ -2023,5 +2023,68 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Nauru",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 1, 31)?,
+                "Independence Day",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 8)?,
+                "International Women's Day",
+                "International Women's Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (
+                from_ymd_res(2032, 3, 30)?,
+                "Easter Tuesday",
+                "Easter Tuesday",
+            ),
+            (
+                from_ymd_res(2032, 5, 17)?,
+                "Constitution Day",
+                "Constitution Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 1)?,
+                "RONPhos Handover Day",
+                "RONPhos Handover Day",
+            ),
+            (
+                from_ymd_res(2032, 8, 19)?,
+                "Ibumin Earoeni Day",
+                "Ibumin Earoeni Day",
+            ),
+            (
+                from_ymd_res(2032, 9, 25)?,
+                "Sir Hammer DeRoburt Day",
+                "Sir Hammer DeRoburt Day",
+            ),
+            (from_ymd_res(2032, 10, 26)?, "Angam Day", "Angam Day"),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Boxing Day",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::NR,
+        "Nauru",
+    );
+
     Ok(map)
 }

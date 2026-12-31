@@ -1558,5 +1558,53 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Isle of Man",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (
+                from_ymd_res(2032, 5, 3)?,
+                "Early May Bank Holiday",
+                "Early May Bank Holiday",
+            ),
+            (
+                from_ymd_res(2032, 5, 31)?,
+                "Spring Bank Holiday",
+                "Spring Bank Holiday",
+            ),
+            (
+                from_ymd_res(2032, 6, 11)?,
+                "Senior Race Day",
+                "Senior Race Day",
+            ),
+            (from_ymd_res(2032, 7, 5)?, "Tynwald Day", "Tynwald Day"),
+            (
+                from_ymd_res(2032, 8, 30)?,
+                "Late Summer Bank Holiday",
+                "Late Summer Bank Holiday",
+            ),
+            (
+                from_ymd_res(2032, 12, 27)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 28)?,
+                "St. Stephen's Day",
+                "Boxing Day",
+            ),
+        ],
+        &mut map,
+        Country::IM,
+        "Isle of Man",
+    );
+
     Ok(map)
 }

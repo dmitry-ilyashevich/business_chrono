@@ -743,5 +743,28 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Libya",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 2, 17)?,
+                "يوم ثورة 17 فبراير",
+                "Revolution Day",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "عيد العمال", "Labour Day"),
+            (from_ymd_res(2032, 9, 16)?, "يوم الشهيد", "Martyrs' Day"),
+            (from_ymd_res(2032, 10, 23)?, "يوم التحرير", "Liberation Day"),
+            (
+                from_ymd_res(2032, 12, 24)?,
+                "عيد الاستقلال",
+                "Independence Day",
+            ),
+        ],
+        &mut map,
+        Country::LY,
+        "Libya",
+    );
+
     Ok(map)
 }

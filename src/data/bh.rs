@@ -615,5 +615,24 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Bahrain",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "رأس السنة الميلادية",
+                "New Year's Day",
+            ),
+            (from_ymd_res(2032, 2, 22)?, "اليوم الرياضي", "Sports Day"),
+            (from_ymd_res(2032, 5, 1)?, "يوم العمال", "Labour Day"),
+            (from_ymd_res(2032, 12, 16)?, "اليوم الوطني", "National Day"),
+            (from_ymd_res(2032, 12, 17)?, "اليوم الوطني", "National Day"),
+        ],
+        &mut map,
+        Country::BH,
+        "Bahrain",
+    );
+
     Ok(map)
 }

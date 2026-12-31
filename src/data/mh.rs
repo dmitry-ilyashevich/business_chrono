@@ -1575,5 +1575,54 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Marshall Islands",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 1)?,
+                "Remembrance Day",
+                "Remembrance Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Constitution Day",
+                "Constitution Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 2)?,
+                "Fishermen's Day",
+                "Fishermen's Day",
+            ),
+            (from_ymd_res(2032, 9, 3)?, "Labor Day", "Labour Day"),
+            (from_ymd_res(2032, 9, 24)?, "Manit Day", "Manit Day"),
+            (
+                from_ymd_res(2032, 11, 17)?,
+                "Presidents' Day",
+                "Presidents' Day",
+            ),
+            (from_ymd_res(2032, 12, 3)?, "Gospel Day", "Gospel Day"),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 31)?,
+                "New Year's Eve",
+                "New Year's Eve",
+            ),
+        ],
+        &mut map,
+        Country::MH,
+        "Marshall Islands",
+    );
+
     Ok(map)
 }

@@ -1438,5 +1438,53 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "United States",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 1, 19)?,
+                "Martin Luther King, Jr. Day",
+                "Martin Luther King, Jr. Day",
+            ),
+            (
+                from_ymd_res(2032, 2, 16)?,
+                "Washington's Birthday",
+                "Presidents Day",
+            ),
+            (from_ymd_res(2032, 5, 31)?, "Memorial Day", "Memorial Day"),
+            (
+                from_ymd_res(2032, 6, 18)?,
+                "Juneteenth National Independence Day",
+                "Juneteenth National Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 5)?,
+                "Independence Day",
+                "Independence Day",
+            ),
+            (from_ymd_res(2032, 9, 6)?, "Labor Day", "Labour Day"),
+            (from_ymd_res(2032, 11, 11)?, "Veterans Day", "Veterans Day"),
+            (
+                from_ymd_res(2032, 11, 25)?,
+                "Thanksgiving Day",
+                "Thanksgiving Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 24)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+        ],
+        &mut map,
+        Country::US,
+        "United States",
+    );
+
     Ok(map)
 }

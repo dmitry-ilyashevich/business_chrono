@@ -1959,5 +1959,67 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Cyprus",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Πρωτοχρονιά", "New Year's Day"),
+            (from_ymd_res(2032, 1, 6)?, "Θεοφάνεια", "Epiphany"),
+            (from_ymd_res(2032, 3, 15)?, "Καθαρή Δευτέρα", "Green Monday"),
+            (
+                from_ymd_res(2032, 3, 25)?,
+                "Επέτειος Ελληνικής Ανεξαρτησίας",
+                "Greek Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 4, 1)?,
+                "Κυπριακή Εθνική Επέτειος",
+                "Cyprus National Day",
+            ),
+            (
+                from_ymd_res(2032, 4, 30)?,
+                "Μεγάλη Παρασκευή",
+                "Good Friday",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "Πρωτομαγιά", "Labour Day"),
+            (
+                from_ymd_res(2032, 5, 3)?,
+                "Δευτέρα της Διακαινησίμου",
+                "Easter Monday",
+            ),
+            (from_ymd_res(2032, 6, 20)?, "Αγίου Πνεύματος", "Pentecost"),
+            (
+                from_ymd_res(2032, 6, 21)?,
+                "Δευτέρα Πεντηκοστής",
+                "Whit Monday",
+            ),
+            (
+                from_ymd_res(2032, 8, 15)?,
+                "Η Κοίμησις της Θεοτόκου",
+                "Assumption of the Virgin Mary",
+            ),
+            (
+                from_ymd_res(2032, 10, 1)?,
+                "Επέτειος Κυπριακής Ανεξαρτησίας",
+                "Cyprus Independence Day",
+            ),
+            (from_ymd_res(2032, 10, 28)?, "Το Όχι", "Ohi Day"),
+            (
+                from_ymd_res(2032, 12, 24)?,
+                "Παραμονή Χριστουγέννων",
+                "Christmas Eve",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Χριστούγεννα", "Christmas Day"),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Δεύτερη μέρα των Χριστουγέννων",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::CY,
+        "Cyprus",
+    );
+
     Ok(map)
 }

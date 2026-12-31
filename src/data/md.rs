@@ -2631,5 +2631,87 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Moldova",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 1, 7)?,
+                "Craciun pe stil Vechi (Orthodox Christmas)",
+                "Christmas Day (Orthodox)",
+            ),
+            (
+                from_ymd_res(2032, 1, 8)?,
+                "Craciun pe stil Vechi (Orthodox Christmas)",
+                "Christmas Day (Orthodox)",
+            ),
+            (
+                from_ymd_res(2032, 2, 23)?,
+                "Day of Veterans of the Armed Forces and Law Enforcement Agencies",
+                "Day of Veterans of the Armed Forces and Law Enforcement Agencies",
+            ),
+            (
+                from_ymd_res(2032, 3, 8)?,
+                "International Women's Day",
+                "International Women's Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Labour Day (Moldova)",
+                "Labour Day (Moldova)",
+            ),
+            (
+                from_ymd_res(2032, 5, 2)?,
+                "Orthodox Easter",
+                "Easter Sunday",
+            ),
+            (
+                from_ymd_res(2032, 5, 9)?,
+                "Victory and Commemoration Day",
+                "Victory and Commemoration Day",
+            ),
+            (from_ymd_res(2032, 5, 22)?, "Bălţi Day", "Bălţi Day"),
+            (
+                from_ymd_res(2032, 8, 27)?,
+                "Independence Day",
+                "Independence Day (Moldova)",
+            ),
+            (from_ymd_res(2032, 8, 30)?, "Memorial Day", "Memorial Day"),
+            (
+                from_ymd_res(2032, 8, 31)?,
+                "Limba Noastra",
+                "Limba Noastra (National Language Day)",
+            ),
+            (
+                from_ymd_res(2032, 9, 3)?,
+                "Day of the Moldovan National Army",
+                "Day of the Moldovan National Army",
+            ),
+            (
+                from_ymd_res(2032, 10, 14)?,
+                "Capital's Day",
+                "Capital's Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 21)?,
+                "South Capital's Day Cahul",
+                "South Capital's Day Cahul",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Craciun pe stil Nou (Western Christmas)",
+                "Christmas Day",
+            ),
+        ],
+        &mut map,
+        Country::MD,
+        "Moldova",
+    );
+
     Ok(map)
 }

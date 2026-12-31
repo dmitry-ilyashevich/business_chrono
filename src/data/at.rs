@@ -1703,5 +1703,58 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Austria",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Neujahr", "New Year's Day"),
+            (from_ymd_res(2032, 1, 6)?, "Heilige Drei Könige", "Epiphany"),
+            (from_ymd_res(2032, 3, 28)?, "Ostersonntag", "Easter Sunday"),
+            (from_ymd_res(2032, 3, 29)?, "Ostermontag", "Easter Monday"),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Staatsfeiertag",
+                "National Holiday",
+            ),
+            (
+                from_ymd_res(2032, 5, 6)?,
+                "Christi Himmelfahrt",
+                "Ascension Day",
+            ),
+            (from_ymd_res(2032, 5, 16)?, "Pfingstsonntag", "Pentecost"),
+            (from_ymd_res(2032, 5, 17)?, "Pfingstmontag", "Whit Monday"),
+            (from_ymd_res(2032, 5, 27)?, "Fronleichnam", "Corpus Christi"),
+            (
+                from_ymd_res(2032, 8, 15)?,
+                "Maria Himmelfahrt",
+                "Assumption Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 26)?,
+                "Nationalfeiertag",
+                "National Holiday",
+            ),
+            (
+                from_ymd_res(2032, 11, 1)?,
+                "Allerheiligen",
+                "All Saints' Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 8)?,
+                "Mariä Empfängnis",
+                "Immaculate Conception",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Weihnachten", "Christmas Day"),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Stefanitag",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::AT,
+        "Austria",
+    );
+
     Ok(map)
 }

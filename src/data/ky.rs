@@ -12,7 +12,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         2000,
         [
             (
-                from_ymd_res(2000, 1, 1)?,
+                from_ymd_res(2000, 1, 3)?,
                 "New Year's Day",
                 "New Year's Day",
             ),
@@ -24,12 +24,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2000, 3, 8)?, "Ash Wednesday", "Ash Wednesday"),
             (from_ymd_res(2000, 4, 21)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2000, 4, 24)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2000, 5, 1)?, "Discovery Day", "Discovery Day"),
-            (
-                from_ymd_res(2000, 5, 15)?,
-                "Emancipation Day",
-                "Emancipation Day",
-            ),
+            (from_ymd_res(2000, 5, 15)?, "Discovery Day", "Discovery Day"),
             (
                 from_ymd_res(2000, 7, 3)?,
                 "Constitution Day",
@@ -73,12 +68,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2001, 2, 28)?, "Ash Wednesday", "Ash Wednesday"),
             (from_ymd_res(2001, 4, 13)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2001, 4, 16)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2001, 5, 7)?, "Discovery Day", "Discovery Day"),
-            (
-                from_ymd_res(2001, 5, 21)?,
-                "Emancipation Day",
-                "Emancipation Day",
-            ),
+            (from_ymd_res(2001, 5, 21)?, "Discovery Day", "Discovery Day"),
             (
                 from_ymd_res(2001, 7, 2)?,
                 "Constitution Day",
@@ -122,12 +112,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2002, 2, 13)?, "Ash Wednesday", "Ash Wednesday"),
             (from_ymd_res(2002, 3, 29)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2002, 4, 1)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2002, 5, 6)?, "Discovery Day", "Discovery Day"),
-            (
-                from_ymd_res(2002, 5, 20)?,
-                "Emancipation Day",
-                "Emancipation Day",
-            ),
+            (from_ymd_res(2002, 5, 20)?, "Discovery Day", "Discovery Day"),
             (
                 from_ymd_res(2002, 7, 1)?,
                 "Constitution Day",
@@ -171,12 +156,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2003, 3, 5)?, "Ash Wednesday", "Ash Wednesday"),
             (from_ymd_res(2003, 4, 18)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2003, 4, 21)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2003, 5, 5)?, "Discovery Day", "Discovery Day"),
-            (
-                from_ymd_res(2003, 5, 19)?,
-                "Emancipation Day",
-                "Emancipation Day",
-            ),
+            (from_ymd_res(2003, 5, 19)?, "Discovery Day", "Discovery Day"),
             (
                 from_ymd_res(2003, 7, 7)?,
                 "Constitution Day",
@@ -220,19 +200,14 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2004, 2, 25)?, "Ash Wednesday", "Ash Wednesday"),
             (from_ymd_res(2004, 4, 9)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2004, 4, 12)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2004, 5, 3)?, "Discovery Day", "Discovery Day"),
-            (
-                from_ymd_res(2004, 5, 17)?,
-                "Emancipation Day",
-                "Emancipation Day",
-            ),
+            (from_ymd_res(2004, 5, 17)?, "Discovery Day", "Discovery Day"),
             (
                 from_ymd_res(2004, 7, 5)?,
                 "Constitution Day",
                 "Constitution Day",
             ),
             (
-                from_ymd_res(2004, 11, 8)?,
+                from_ymd_res(2004, 11, 15)?,
                 "Remembrance Day",
                 "Remembrance Day",
             ),
@@ -257,7 +232,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         2005,
         [
             (
-                from_ymd_res(2005, 1, 1)?,
+                from_ymd_res(2005, 1, 3)?,
                 "New Year's Day",
                 "New Year's Day",
             ),
@@ -269,12 +244,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2005, 2, 9)?, "Ash Wednesday", "Ash Wednesday"),
             (from_ymd_res(2005, 3, 25)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2005, 3, 28)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2005, 5, 2)?, "Discovery Day", "Discovery Day"),
-            (
-                from_ymd_res(2005, 5, 16)?,
-                "Emancipation Day",
-                "Emancipation Day",
-            ),
+            (from_ymd_res(2005, 5, 16)?, "Discovery Day", "Discovery Day"),
             (
                 from_ymd_res(2005, 7, 4)?,
                 "Constitution Day",
@@ -318,12 +288,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2006, 3, 1)?, "Ash Wednesday", "Ash Wednesday"),
             (from_ymd_res(2006, 4, 14)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2006, 4, 17)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2006, 5, 1)?, "Discovery Day", "Discovery Day"),
-            (
-                from_ymd_res(2006, 5, 15)?,
-                "Emancipation Day",
-                "Emancipation Day",
-            ),
+            (from_ymd_res(2006, 5, 15)?, "Discovery Day", "Discovery Day"),
             (
                 from_ymd_res(2006, 7, 3)?,
                 "Constitution Day",
@@ -367,12 +332,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2007, 2, 21)?, "Ash Wednesday", "Ash Wednesday"),
             (from_ymd_res(2007, 4, 6)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2007, 4, 9)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2007, 5, 7)?, "Discovery Day", "Discovery Day"),
-            (
-                from_ymd_res(2007, 5, 21)?,
-                "Emancipation Day",
-                "Emancipation Day",
-            ),
+            (from_ymd_res(2007, 5, 21)?, "Discovery Day", "Discovery Day"),
             (
                 from_ymd_res(2007, 7, 2)?,
                 "Constitution Day",
@@ -416,12 +376,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2008, 2, 6)?, "Ash Wednesday", "Ash Wednesday"),
             (from_ymd_res(2008, 3, 21)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2008, 3, 24)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2008, 5, 5)?, "Discovery Day", "Discovery Day"),
-            (
-                from_ymd_res(2008, 5, 19)?,
-                "Emancipation Day",
-                "Emancipation Day",
-            ),
+            (from_ymd_res(2008, 5, 19)?, "Discovery Day", "Discovery Day"),
             (
                 from_ymd_res(2008, 7, 7)?,
                 "Constitution Day",
@@ -465,12 +420,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2009, 2, 25)?, "Ash Wednesday", "Ash Wednesday"),
             (from_ymd_res(2009, 4, 10)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2009, 4, 13)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2009, 5, 4)?, "Discovery Day", "Discovery Day"),
-            (
-                from_ymd_res(2009, 5, 18)?,
-                "Emancipation Day",
-                "Emancipation Day",
-            ),
+            (from_ymd_res(2009, 5, 18)?, "Discovery Day", "Discovery Day"),
             (
                 from_ymd_res(2009, 7, 6)?,
                 "Constitution Day",
@@ -487,7 +437,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Christmas Day",
             ),
             (
-                from_ymd_res(2009, 12, 26)?,
+                from_ymd_res(2009, 12, 28)?,
                 "Boxing Day",
                 "St. Stephen's Day",
             ),
@@ -514,19 +464,14 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2010, 2, 17)?, "Ash Wednesday", "Ash Wednesday"),
             (from_ymd_res(2010, 4, 2)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2010, 4, 5)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2010, 5, 3)?, "Discovery Day", "Discovery Day"),
-            (
-                from_ymd_res(2010, 5, 17)?,
-                "Emancipation Day",
-                "Emancipation Day",
-            ),
+            (from_ymd_res(2010, 5, 17)?, "Discovery Day", "Discovery Day"),
             (
                 from_ymd_res(2010, 7, 5)?,
                 "Constitution Day",
                 "Constitution Day",
             ),
             (
-                from_ymd_res(2010, 11, 8)?,
+                from_ymd_res(2010, 11, 15)?,
                 "Remembrance Day",
                 "Remembrance Day",
             ),
@@ -551,7 +496,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         2011,
         [
             (
-                from_ymd_res(2011, 1, 1)?,
+                from_ymd_res(2011, 1, 3)?,
                 "New Year's Day",
                 "New Year's Day",
             ),
@@ -563,12 +508,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2011, 3, 9)?, "Ash Wednesday", "Ash Wednesday"),
             (from_ymd_res(2011, 4, 22)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2011, 4, 25)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2011, 5, 2)?, "Discovery Day", "Discovery Day"),
-            (
-                from_ymd_res(2011, 5, 16)?,
-                "Emancipation Day",
-                "Emancipation Day",
-            ),
+            (from_ymd_res(2011, 5, 16)?, "Discovery Day", "Discovery Day"),
             (
                 from_ymd_res(2011, 7, 4)?,
                 "Constitution Day",
@@ -612,12 +552,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2012, 2, 22)?, "Ash Wednesday", "Ash Wednesday"),
             (from_ymd_res(2012, 4, 6)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2012, 4, 9)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2012, 5, 7)?, "Discovery Day", "Discovery Day"),
-            (
-                from_ymd_res(2012, 5, 21)?,
-                "Emancipation Day",
-                "Emancipation Day",
-            ),
+            (from_ymd_res(2012, 5, 21)?, "Discovery Day", "Discovery Day"),
             (
                 from_ymd_res(2012, 7, 2)?,
                 "Constitution Day",
@@ -661,12 +596,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2013, 2, 13)?, "Ash Wednesday", "Ash Wednesday"),
             (from_ymd_res(2013, 3, 29)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2013, 4, 1)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2013, 5, 6)?, "Discovery Day", "Discovery Day"),
-            (
-                from_ymd_res(2013, 5, 20)?,
-                "Emancipation Day",
-                "Emancipation Day",
-            ),
+            (from_ymd_res(2013, 5, 20)?, "Discovery Day", "Discovery Day"),
             (
                 from_ymd_res(2013, 7, 1)?,
                 "Constitution Day",
@@ -710,12 +640,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2014, 3, 5)?, "Ash Wednesday", "Ash Wednesday"),
             (from_ymd_res(2014, 4, 18)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2014, 4, 21)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2014, 5, 5)?, "Discovery Day", "Discovery Day"),
-            (
-                from_ymd_res(2014, 5, 19)?,
-                "Emancipation Day",
-                "Emancipation Day",
-            ),
+            (from_ymd_res(2014, 5, 19)?, "Discovery Day", "Discovery Day"),
             (
                 from_ymd_res(2014, 7, 7)?,
                 "Constitution Day",
@@ -759,12 +684,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2015, 2, 18)?, "Ash Wednesday", "Ash Wednesday"),
             (from_ymd_res(2015, 4, 3)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2015, 4, 6)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2015, 5, 4)?, "Discovery Day", "Discovery Day"),
-            (
-                from_ymd_res(2015, 5, 18)?,
-                "Emancipation Day",
-                "Emancipation Day",
-            ),
+            (from_ymd_res(2015, 5, 18)?, "Discovery Day", "Discovery Day"),
             (
                 from_ymd_res(2015, 7, 6)?,
                 "Constitution Day",
@@ -781,7 +701,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Christmas Day",
             ),
             (
-                from_ymd_res(2015, 12, 26)?,
+                from_ymd_res(2015, 12, 28)?,
                 "Boxing Day",
                 "St. Stephen's Day",
             ),
@@ -808,12 +728,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2016, 2, 10)?, "Ash Wednesday", "Ash Wednesday"),
             (from_ymd_res(2016, 3, 25)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2016, 3, 28)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2016, 5, 2)?, "Discovery Day", "Discovery Day"),
-            (
-                from_ymd_res(2016, 5, 16)?,
-                "Emancipation Day",
-                "Emancipation Day",
-            ),
+            (from_ymd_res(2016, 5, 16)?, "Discovery Day", "Discovery Day"),
             (
                 from_ymd_res(2016, 7, 4)?,
                 "Constitution Day",
@@ -857,12 +772,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2017, 3, 1)?, "Ash Wednesday", "Ash Wednesday"),
             (from_ymd_res(2017, 4, 14)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2017, 4, 17)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2017, 5, 1)?, "Discovery Day", "Discovery Day"),
-            (
-                from_ymd_res(2017, 5, 15)?,
-                "Emancipation Day",
-                "Emancipation Day",
-            ),
+            (from_ymd_res(2017, 5, 15)?, "Discovery Day", "Discovery Day"),
             (
                 from_ymd_res(2017, 7, 3)?,
                 "Constitution Day",
@@ -906,12 +816,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2018, 2, 14)?, "Ash Wednesday", "Ash Wednesday"),
             (from_ymd_res(2018, 3, 30)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2018, 4, 2)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2018, 5, 7)?, "Discovery Day", "Discovery Day"),
-            (
-                from_ymd_res(2018, 5, 21)?,
-                "Emancipation Day",
-                "Emancipation Day",
-            ),
+            (from_ymd_res(2018, 5, 21)?, "Discovery Day", "Discovery Day"),
             (
                 from_ymd_res(2018, 7, 2)?,
                 "Constitution Day",
@@ -955,12 +860,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2019, 3, 6)?, "Ash Wednesday", "Ash Wednesday"),
             (from_ymd_res(2019, 4, 19)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2019, 4, 22)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2019, 5, 6)?, "Discovery Day", "Discovery Day"),
-            (
-                from_ymd_res(2019, 5, 20)?,
-                "Emancipation Day",
-                "Emancipation Day",
-            ),
+            (from_ymd_res(2019, 5, 20)?, "Discovery Day", "Discovery Day"),
             (
                 from_ymd_res(2019, 7, 1)?,
                 "Constitution Day",
@@ -1004,12 +904,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2020, 2, 26)?, "Ash Wednesday", "Ash Wednesday"),
             (from_ymd_res(2020, 4, 10)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2020, 4, 13)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2020, 5, 4)?, "Discovery Day", "Discovery Day"),
-            (
-                from_ymd_res(2020, 5, 18)?,
-                "Emancipation Day",
-                "Emancipation Day",
-            ),
+            (from_ymd_res(2020, 5, 18)?, "Discovery Day", "Discovery Day"),
             (
                 from_ymd_res(2020, 7, 6)?,
                 "Constitution Day",
@@ -1026,7 +921,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Christmas Day",
             ),
             (
-                from_ymd_res(2020, 12, 26)?,
+                from_ymd_res(2020, 12, 28)?,
                 "Boxing Day",
                 "St. Stephen's Day",
             ),
@@ -1053,11 +948,16 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2021, 2, 17)?, "Ash Wednesday", "Ash Wednesday"),
             (from_ymd_res(2021, 4, 2)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2021, 4, 5)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2021, 5, 3)?, "Discovery Day", "Discovery Day"),
             (
-                from_ymd_res(2021, 5, 17)?,
-                "Emancipation Day",
-                "Emancipation Day",
+                from_ymd_res(2021, 4, 14)?,
+                "General Election Day",
+                "General Election Day",
+            ),
+            (from_ymd_res(2021, 5, 17)?, "Discovery Day", "Discovery Day"),
+            (
+                from_ymd_res(2021, 6, 14)?,
+                "Queen's Birthday",
+                "Queen's Birthday",
             ),
             (
                 from_ymd_res(2021, 7, 5)?,
@@ -1065,7 +965,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Constitution Day",
             ),
             (
-                from_ymd_res(2021, 11, 8)?,
+                from_ymd_res(2021, 11, 15)?,
                 "Remembrance Day",
                 "Remembrance Day",
             ),
@@ -1090,7 +990,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         2022,
         [
             (
-                from_ymd_res(2022, 1, 1)?,
+                from_ymd_res(2022, 1, 3)?,
                 "New Year's Day",
                 "New Year's Day",
             ),
@@ -1102,11 +1002,16 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2022, 3, 2)?, "Ash Wednesday", "Ash Wednesday"),
             (from_ymd_res(2022, 4, 15)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2022, 4, 18)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2022, 5, 2)?, "Discovery Day", "Discovery Day"),
+            (from_ymd_res(2022, 5, 16)?, "Discovery Day", "Discovery Day"),
             (
-                from_ymd_res(2022, 5, 16)?,
-                "Emancipation Day",
-                "Emancipation Day",
+                from_ymd_res(2022, 6, 3)?,
+                "Queen's Platinum Jubilee",
+                "Queen's Platinum Jubilee",
+            ),
+            (
+                from_ymd_res(2022, 6, 6)?,
+                "Queen's Birthday",
+                "Queen's Birthday",
             ),
             (
                 from_ymd_res(2022, 7, 4)?,
@@ -1151,11 +1056,16 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2023, 2, 22)?, "Ash Wednesday", "Ash Wednesday"),
             (from_ymd_res(2023, 4, 7)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2023, 4, 10)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2023, 5, 1)?, "Discovery Day", "Discovery Day"),
             (
-                from_ymd_res(2023, 5, 15)?,
-                "Emancipation Day",
-                "Emancipation Day",
+                from_ymd_res(2023, 5, 8)?,
+                "Coronation of King Charles III",
+                "Coronation of King Charles III",
+            ),
+            (from_ymd_res(2023, 5, 15)?, "Discovery Day", "Discovery Day"),
+            (
+                from_ymd_res(2023, 6, 19)?,
+                "King's Birthday",
+                "King's Birthday",
             ),
             (
                 from_ymd_res(2023, 7, 3)?,
@@ -1207,6 +1117,11 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             ),
             (from_ymd_res(2024, 5, 20)?, "Discovery Day", "Discovery Day"),
             (
+                from_ymd_res(2024, 6, 17)?,
+                "King's Birthday",
+                "King's Birthday",
+            ),
+            (
                 from_ymd_res(2024, 7, 1)?,
                 "Constitution Day",
                 "Constitution Day",
@@ -1250,11 +1165,21 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2025, 4, 18)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2025, 4, 21)?, "Easter Monday", "Easter Monday"),
             (
+                from_ymd_res(2025, 4, 30)?,
+                "General Election and Referendum Day",
+                "General Election and Referendum Day",
+            ),
+            (
                 from_ymd_res(2025, 5, 5)?,
                 "Emancipation Day",
                 "Emancipation Day",
             ),
             (from_ymd_res(2025, 5, 19)?, "Discovery Day", "Discovery Day"),
+            (
+                from_ymd_res(2025, 6, 23)?,
+                "King's Birthday",
+                "King's Birthday",
+            ),
             (
                 from_ymd_res(2025, 7, 7)?,
                 "Constitution Day",
@@ -1305,6 +1230,11 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             ),
             (from_ymd_res(2026, 5, 18)?, "Discovery Day", "Discovery Day"),
             (
+                from_ymd_res(2026, 6, 15)?,
+                "King's Birthday",
+                "King's Birthday",
+            ),
+            (
                 from_ymd_res(2026, 7, 6)?,
                 "Constitution Day",
                 "Constitution Day",
@@ -1320,7 +1250,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Christmas Day",
             ),
             (
-                from_ymd_res(2026, 12, 26)?,
+                from_ymd_res(2026, 12, 28)?,
                 "Boxing Day",
                 "St. Stephen's Day",
             ),
@@ -1359,7 +1289,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Constitution Day",
             ),
             (
-                from_ymd_res(2027, 11, 8)?,
+                from_ymd_res(2027, 11, 15)?,
                 "Remembrance Day",
                 "Remembrance Day",
             ),
@@ -1384,7 +1314,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         2028,
         [
             (
-                from_ymd_res(2028, 1, 1)?,
+                from_ymd_res(2028, 1, 3)?,
                 "New Year's Day",
                 "New Year's Day",
             ),
@@ -1566,6 +1496,55 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             ),
             (
                 from_ymd_res(2031, 12, 26)?,
+                "Boxing Day",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::KY,
+        "Cayman Islands",
+    );
+
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 1, 26)?,
+                "National Heroes Day",
+                "National Heroes Day",
+            ),
+            (from_ymd_res(2032, 2, 11)?, "Ash Wednesday", "Ash Wednesday"),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (
+                from_ymd_res(2032, 5, 3)?,
+                "Emancipation Day",
+                "Emancipation Day",
+            ),
+            (from_ymd_res(2032, 5, 17)?, "Discovery Day", "Discovery Day"),
+            (
+                from_ymd_res(2032, 7, 5)?,
+                "Constitution Day",
+                "Constitution Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 15)?,
+                "Remembrance Day",
+                "Remembrance Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 27)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 28)?,
                 "Boxing Day",
                 "St. Stephen's Day",
             ),

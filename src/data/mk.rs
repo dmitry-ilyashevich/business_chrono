@@ -2247,5 +2247,75 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "North Macedonia",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "Нова Година, Nova Godina",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 1, 7)?,
+                "Прв ден Божик, Prv den Božik",
+                "Christmas Day (Orthodox)",
+            ),
+            (
+                from_ymd_res(2032, 4, 30)?,
+                "Велики Петок, Veliki Petok",
+                "Good Friday",
+            ),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Ден на трудот, Den na trudot",
+                "Labour Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 2)?,
+                "Прв ден Велигден, Prv den Veligden",
+                "Easter Sunday",
+            ),
+            (
+                from_ymd_res(2032, 5, 3)?,
+                "Втор ден Велигден, Vtor den Veligden",
+                "Easter Monday",
+            ),
+            (
+                from_ymd_res(2032, 5, 24)?,
+                "Св. Кирил и Методиј, Ден на сèсловенските просветители",
+                "Saints Cyril and Methodius Day",
+            ),
+            (
+                from_ymd_res(2032, 8, 2)?,
+                "Ден на Републиката, Den na Republikata",
+                "Day of the Republic",
+            ),
+            (
+                from_ymd_res(2032, 9, 8)?,
+                "Ден на независноста, Den na nezavisnosta",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 11)?,
+                "Ден на востанието, Den na vostanieto",
+                "Revolution Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 23)?,
+                "Ден на македонската револуционерна борба,Den na makedonskata revolucionarna borba",
+                "Day of the Macedonian Revolutionary Struggle",
+            ),
+            (
+                from_ymd_res(2032, 12, 8)?,
+                "Св. Климент Охридски, Sv. Kliment Ohridski",
+                "Saint Clement of Ohrid Day",
+            ),
+        ],
+        &mut map,
+        Country::MK,
+        "North Macedonia",
+    );
+
     Ok(map)
 }

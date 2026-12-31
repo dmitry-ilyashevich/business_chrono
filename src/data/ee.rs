@@ -1563,5 +1563,55 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Estonia",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "uusaasta", "New Year's Day"),
+            (
+                from_ymd_res(2032, 2, 24)?,
+                "iseseisvuspäev",
+                "Independence Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "suur reede", "Good Friday"),
+            (
+                from_ymd_res(2032, 3, 28)?,
+                "ülestõusmispühade 1. püha",
+                "Easter Sunday",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "kevadpüha", "Spring Day"),
+            (
+                from_ymd_res(2032, 5, 16)?,
+                "nelipühade 1. püha",
+                "Pentecost",
+            ),
+            (
+                from_ymd_res(2032, 6, 23)?,
+                "võidupüha and jaanilaupäev",
+                "Victory Day",
+            ),
+            (from_ymd_res(2032, 6, 24)?, "jaanipäev", "Midsummer Day"),
+            (
+                from_ymd_res(2032, 8, 20)?,
+                "taasiseseisvumispäev",
+                "Day of Restoration of Independence",
+            ),
+            (from_ymd_res(2032, 12, 24)?, "jõululaupäev", "Christmas Eve"),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "esimene jõulupüha",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "teine jõulupüha",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::EE,
+        "Estonia",
+    );
+
     Ok(map)
 }

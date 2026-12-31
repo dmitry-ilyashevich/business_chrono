@@ -584,6 +584,9 @@ pub mod us;
 #[cfg(feature = "uy")]
 pub mod uy;
 
+#[cfg(feature = "uz")]
+pub mod uz;
+
 #[cfg(feature = "va")]
 pub mod va;
 
@@ -1197,6 +1200,9 @@ pub fn build(country: Country, years: Option<&Range<Year>>) -> Result<HolidayPer
 
         #[cfg(feature = "uy")]
         Country::UY => uy::build(years),
+
+        #[cfg(feature = "uz")]
+        Country::UZ => uz::build(years),
 
         #[cfg(feature = "va")]
         Country::VA => va::build(years),

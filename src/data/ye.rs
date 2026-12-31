@@ -871,5 +871,32 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Yemen",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 2, 5)?,
+                "اليوم الوطني للجمهورية اليمنية",
+                "Unity Day",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "عيد العمال", "Labour Day"),
+            (
+                from_ymd_res(2032, 9, 26)?,
+                "ثورة 26 سبتمبر المجيدة",
+                "Revolution Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 14)?,
+                "ثورة 14 أكتوبر المجيدة",
+                "Liberation Day",
+            ),
+            (from_ymd_res(2032, 11, 30)?, "عيد الجلاء", "Independence Day"),
+        ],
+        &mut map,
+        Country::YE,
+        "Yemen",
+    );
+
     Ok(map)
 }

@@ -2367,5 +2367,80 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Faroe Islands",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Nýggjársdagur", "New Year's Day"),
+            (
+                from_ymd_res(2032, 3, 25)?,
+                "Skírhósdagur",
+                "Maundy Thursday",
+            ),
+            (
+                from_ymd_res(2032, 3, 26)?,
+                "Langifríggjadagur",
+                "Good Friday",
+            ),
+            (from_ymd_res(2032, 3, 28)?, "Páskadagur", "Easter Sunday"),
+            (from_ymd_res(2032, 3, 29)?, "2. Páskadagur", "Easter Monday"),
+            (
+                from_ymd_res(2032, 4, 23)?,
+                "Dýri biðidagur",
+                "General Prayer Day",
+            ),
+            (
+                from_ymd_res(2032, 4, 25)?,
+                "Flaggdagur",
+                "National Flag Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 6)?,
+                "Kristi himmalsferðar dagur",
+                "Ascension Day",
+            ),
+            (from_ymd_res(2032, 5, 16)?, "Hvítasunnudagur", "Pentecost"),
+            (
+                from_ymd_res(2032, 5, 17)?,
+                "2. Hvítasunnudagur",
+                "Whit Monday",
+            ),
+            (
+                from_ymd_res(2032, 6, 5)?,
+                "Grundlógardagur Danmarkar",
+                "Constitution Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 28)?,
+                "Ólavsøkuaftan",
+                "Saint Olav's Eve",
+            ),
+            (
+                from_ymd_res(2032, 7, 29)?,
+                "Ólavsøkudagur",
+                "Saint Olav's Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 24)?,
+                "Jólaaftanskvøld",
+                "Christmas Eve",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Jóladagur", "Christmas Day"),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "2. Jóladagur",
+                "St. Stephen's Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 31)?,
+                "Nýggjársaftan",
+                "New Year's Eve",
+            ),
+        ],
+        &mut map,
+        Country::FO,
+        "Faroe Islands",
+    );
+
     Ok(map)
 }

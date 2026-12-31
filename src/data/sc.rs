@@ -1995,5 +1995,68 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Seychelles",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 1, 2)?,
+                "New Year Holiday",
+                "New Year Holiday",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (
+                from_ymd_res(2032, 3, 27)?,
+                "Easter Saturday",
+                "Holy Saturday",
+            ),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (from_ymd_res(2032, 5, 1)?, "Labour Day", "Labour Day"),
+            (
+                from_ymd_res(2032, 5, 27)?,
+                "The Fete Dieu",
+                "Corpus Christi",
+            ),
+            (
+                from_ymd_res(2032, 6, 18)?,
+                "National Day",
+                "Constitution Day",
+            ),
+            (
+                from_ymd_res(2032, 6, 29)?,
+                "Independence Day",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 8, 15)?,
+                "Assumption of Mary",
+                "Assumption Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 1)?,
+                "All Saints' Day",
+                "All Saints' Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 8)?,
+                "The Feast of the Immaculate Conception",
+                "The Feast of the Immaculate Conception",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+        ],
+        &mut map,
+        Country::SC,
+        "Seychelles",
+    );
+
     Ok(map)
 }

@@ -1196,5 +1196,38 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Singapore",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 2, 11)?,
+                "Chinese New Year",
+                "Chinese New Year",
+            ),
+            (
+                from_ymd_res(2032, 2, 12)?,
+                "Chinese New Year",
+                "Chinese New Year",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 5, 1)?, "Labour Day", "Labour Day"),
+            (from_ymd_res(2032, 8, 9)?, "National Day", "National Day"),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+        ],
+        &mut map,
+        Country::SG,
+        "Singapore",
+    );
+
     Ok(map)
 }

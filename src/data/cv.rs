@@ -1511,5 +1511,52 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Cape Verde",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Ano Novo", "New Year's Day"),
+            (
+                from_ymd_res(2032, 1, 13)?,
+                "Dia da Democracia",
+                "Democracy Day",
+            ),
+            (
+                from_ymd_res(2032, 1, 20)?,
+                "Dia da Heróis Nacional",
+                "Heroes' Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Dia do Trabalhador",
+                "Labour Day",
+            ),
+            (
+                from_ymd_res(2032, 6, 1)?,
+                "Dia Mundial da Criança",
+                "Youth Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 5)?,
+                "Dia da Independência Nacional",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 8, 15)?,
+                "Dia da Assunção",
+                "Assumption Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 1)?,
+                "Dia de Todos os Santos",
+                "All Saints' Day",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Natal", "Christmas Day"),
+        ],
+        &mut map,
+        Country::CV,
+        "Cape Verde",
+    );
+
     Ok(map)
 }

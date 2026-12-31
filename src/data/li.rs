@@ -1607,5 +1607,55 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Liechtenstein",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Neujahr", "New Year's Day"),
+            (from_ymd_res(2032, 1, 6)?, "Heilige Drei Könige", "Epiphany"),
+            (from_ymd_res(2032, 2, 2)?, "Mariä Lichtmess", "Candlemas"),
+            (
+                from_ymd_res(2032, 3, 19)?,
+                "Josefstag",
+                "Saint Joseph's Day",
+            ),
+            (from_ymd_res(2032, 3, 29)?, "Ostermontag", "Easter Monday"),
+            (from_ymd_res(2032, 5, 1)?, "Tag der Arbeit", "Labour Day"),
+            (from_ymd_res(2032, 5, 6)?, "Auffahrt", "Ascension Day"),
+            (from_ymd_res(2032, 5, 16)?, "Pfingstsonntag", "Pentecost"),
+            (from_ymd_res(2032, 5, 17)?, "Pfingstmontag", "Whit Monday"),
+            (from_ymd_res(2032, 5, 27)?, "Fronleichnam", "Corpus Christi"),
+            (
+                from_ymd_res(2032, 8, 15)?,
+                "Staatsfeiertag",
+                "National Holiday",
+            ),
+            (
+                from_ymd_res(2032, 9, 8)?,
+                "Maria Geburt",
+                "Nativity of Our Lady",
+            ),
+            (
+                from_ymd_res(2032, 11, 1)?,
+                "Allerheiligen",
+                "All Saints Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 8)?,
+                "Mariä Empfängnis",
+                "Immaculate Conception",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Weihnachten", "Christmas Day"),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Stephanstag",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::LI,
+        "Liechtenstein",
+    );
+
     Ok(map)
 }

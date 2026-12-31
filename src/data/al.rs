@@ -2183,5 +2183,73 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Albania",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Viti i Ri", "New Year's Day"),
+            (from_ymd_res(2032, 1, 2)?, "Viti i Ri", "New Year's Day"),
+            (from_ymd_res(2032, 3, 15)?, "Dita e Verës", "Summer Day"),
+            (
+                from_ymd_res(2032, 3, 22)?,
+                "Dita e Sulltan Nevruzit",
+                "Nowruz",
+            ),
+            (
+                from_ymd_res(2032, 3, 28)?,
+                "Pashkët Katolike",
+                "Easter Sunday",
+            ),
+            (
+                from_ymd_res(2032, 3, 29)?,
+                "E hëna e Pashkëve Katolike",
+                "Easter Monday",
+            ),
+            (
+                from_ymd_res(2032, 5, 3)?,
+                "Dita Ndërkombëtare e Punonjësve",
+                "May Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 2)?,
+                "Pashkët Ortodokse",
+                "Easter Sunday",
+            ),
+            (
+                from_ymd_res(2032, 5, 3)?,
+                "E hëna e Pashkëve Ortodokse",
+                "Easter Monday",
+            ),
+            (
+                from_ymd_res(2032, 9, 6)?,
+                "Dita e Nënë Terezës",
+                "Mother Teresa Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 29)?,
+                "Dita e Pavarësisë",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 29)?,
+                "Dita e Çlirimit",
+                "Liberation Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 8)?,
+                "Dita Kombëtare e Rinisë",
+                "Youth Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 27)?,
+                "Krishtlindjet",
+                "Christmas Day",
+            ),
+        ],
+        &mut map,
+        Country::AL,
+        "Albania",
+    );
+
     Ok(map)
 }

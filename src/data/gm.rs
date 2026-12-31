@@ -689,11 +689,6 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2017, 5, 1)?, "Labour Day", "Labour Day"),
             (from_ymd_res(2017, 5, 25)?, "Africa Day", "Africa Day"),
             (
-                from_ymd_res(2017, 7, 22)?,
-                "Revolution Day",
-                "Revolution Day",
-            ),
-            (
                 from_ymd_res(2017, 8, 15)?,
                 "Assumption Day",
                 "Assumption Day",
@@ -728,11 +723,6 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2018, 5, 1)?, "Labour Day", "Labour Day"),
             (from_ymd_res(2018, 5, 25)?, "Africa Day", "Africa Day"),
             (
-                from_ymd_res(2018, 7, 22)?,
-                "Revolution Day",
-                "Revolution Day",
-            ),
-            (
                 from_ymd_res(2018, 8, 15)?,
                 "Assumption Day",
                 "Assumption Day",
@@ -741,6 +731,11 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 from_ymd_res(2018, 12, 25)?,
                 "Christmas Day",
                 "Christmas Day",
+            ),
+            (
+                from_ymd_res(2018, 12, 26)?,
+                "Boxing Day",
+                "St. Stephen's Day",
             ),
         ],
         &mut map,
@@ -767,11 +762,6 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2019, 5, 1)?, "Labour Day", "Labour Day"),
             (from_ymd_res(2019, 5, 25)?, "Africa Day", "Africa Day"),
             (
-                from_ymd_res(2019, 7, 22)?,
-                "Revolution Day",
-                "Revolution Day",
-            ),
-            (
                 from_ymd_res(2019, 8, 15)?,
                 "Assumption Day",
                 "Assumption Day",
@@ -780,6 +770,11 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 from_ymd_res(2019, 12, 25)?,
                 "Christmas Day",
                 "Christmas Day",
+            ),
+            (
+                from_ymd_res(2019, 12, 26)?,
+                "Boxing Day",
+                "St. Stephen's Day",
             ),
         ],
         &mut map,
@@ -806,11 +801,6 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2020, 5, 1)?, "Labour Day", "Labour Day"),
             (from_ymd_res(2020, 5, 25)?, "Africa Day", "Africa Day"),
             (
-                from_ymd_res(2020, 7, 22)?,
-                "Revolution Day",
-                "Revolution Day",
-            ),
-            (
                 from_ymd_res(2020, 8, 15)?,
                 "Assumption Day",
                 "Assumption Day",
@@ -819,6 +809,11 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 from_ymd_res(2020, 12, 25)?,
                 "Christmas Day",
                 "Christmas Day",
+            ),
+            (
+                from_ymd_res(2020, 12, 26)?,
+                "Boxing Day",
+                "St. Stephen's Day",
             ),
         ],
         &mut map,
@@ -842,22 +837,22 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             ),
             (from_ymd_res(2021, 4, 2)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2021, 4, 5)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2021, 5, 1)?, "Labour Day", "Labour Day"),
+            (from_ymd_res(2021, 5, 3)?, "Labour Day", "Labour Day"),
             (from_ymd_res(2021, 5, 25)?, "Africa Day", "Africa Day"),
             (
-                from_ymd_res(2021, 7, 22)?,
-                "Revolution Day",
-                "Revolution Day",
-            ),
-            (
-                from_ymd_res(2021, 8, 15)?,
+                from_ymd_res(2021, 8, 16)?,
                 "Assumption Day",
                 "Assumption Day",
             ),
             (
-                from_ymd_res(2021, 12, 25)?,
+                from_ymd_res(2021, 12, 27)?,
                 "Christmas Day",
                 "Christmas Day",
+            ),
+            (
+                from_ymd_res(2021, 12, 27)?,
+                "Boxing Day",
+                "St. Stephen's Day",
             ),
         ],
         &mut map,
@@ -870,7 +865,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         2022,
         [
             (
-                from_ymd_res(2022, 1, 1)?,
+                from_ymd_res(2022, 1, 3)?,
                 "New Year's Day",
                 "New Year's Day",
             ),
@@ -881,13 +876,8 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             ),
             (from_ymd_res(2022, 4, 15)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2022, 4, 18)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2022, 5, 1)?, "Labour Day", "Labour Day"),
+            (from_ymd_res(2022, 5, 2)?, "Labour Day", "Labour Day"),
             (from_ymd_res(2022, 5, 25)?, "Africa Day", "Africa Day"),
-            (
-                from_ymd_res(2022, 7, 22)?,
-                "Revolution Day",
-                "Revolution Day",
-            ),
             (
                 from_ymd_res(2022, 8, 15)?,
                 "Assumption Day",
@@ -897,6 +887,11 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 from_ymd_res(2022, 12, 25)?,
                 "Christmas Day",
                 "Christmas Day",
+            ),
+            (
+                from_ymd_res(2022, 12, 26)?,
+                "Boxing Day",
+                "St. Stephen's Day",
             ),
         ],
         &mut map,
@@ -909,12 +904,12 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         2023,
         [
             (
-                from_ymd_res(2023, 1, 1)?,
+                from_ymd_res(2023, 1, 2)?,
                 "New Year's Day",
                 "New Year's Day",
             ),
             (
-                from_ymd_res(2023, 2, 18)?,
+                from_ymd_res(2023, 2, 20)?,
                 "Independence Day",
                 "Independence Day",
             ),
@@ -922,11 +917,6 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2023, 4, 10)?, "Easter Monday", "Easter Monday"),
             (from_ymd_res(2023, 5, 1)?, "Labour Day", "Labour Day"),
             (from_ymd_res(2023, 5, 25)?, "Africa Day", "Africa Day"),
-            (
-                from_ymd_res(2023, 7, 22)?,
-                "Revolution Day",
-                "Revolution Day",
-            ),
             (
                 from_ymd_res(2023, 8, 15)?,
                 "Assumption Day",
@@ -936,6 +926,11 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 from_ymd_res(2023, 12, 25)?,
                 "Christmas Day",
                 "Christmas Day",
+            ),
+            (
+                from_ymd_res(2023, 12, 26)?,
+                "Boxing Day",
+                "St. Stephen's Day",
             ),
         ],
         &mut map,
@@ -953,19 +948,14 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "New Year's Day",
             ),
             (
-                from_ymd_res(2024, 2, 18)?,
+                from_ymd_res(2024, 2, 19)?,
                 "Independence Day",
                 "Independence Day",
             ),
             (from_ymd_res(2024, 3, 29)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2024, 4, 1)?, "Easter Monday", "Easter Monday"),
             (from_ymd_res(2024, 5, 1)?, "Labour Day", "Labour Day"),
-            (from_ymd_res(2024, 5, 25)?, "Africa Day", "Africa Day"),
-            (
-                from_ymd_res(2024, 7, 22)?,
-                "Revolution Day",
-                "Revolution Day",
-            ),
+            (from_ymd_res(2024, 5, 27)?, "Africa Day", "Africa Day"),
             (
                 from_ymd_res(2024, 8, 15)?,
                 "Assumption Day",
@@ -975,6 +965,11 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 from_ymd_res(2024, 12, 25)?,
                 "Christmas Day",
                 "Christmas Day",
+            ),
+            (
+                from_ymd_res(2024, 12, 26)?,
+                "Boxing Day",
+                "St. Stephen's Day",
             ),
         ],
         &mut map,
@@ -999,12 +994,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2025, 4, 18)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2025, 4, 21)?, "Easter Monday", "Easter Monday"),
             (from_ymd_res(2025, 5, 1)?, "Labour Day", "Labour Day"),
-            (from_ymd_res(2025, 5, 25)?, "Africa Day", "Africa Day"),
-            (
-                from_ymd_res(2025, 7, 22)?,
-                "Revolution Day",
-                "Revolution Day",
-            ),
+            (from_ymd_res(2025, 5, 26)?, "Africa Day", "Africa Day"),
             (
                 from_ymd_res(2025, 8, 15)?,
                 "Assumption Day",
@@ -1014,6 +1004,11 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 from_ymd_res(2025, 12, 25)?,
                 "Christmas Day",
                 "Christmas Day",
+            ),
+            (
+                from_ymd_res(2025, 12, 26)?,
+                "Boxing Day",
+                "St. Stephen's Day",
             ),
         ],
         &mut map,
@@ -1040,12 +1035,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2026, 5, 1)?, "Labour Day", "Labour Day"),
             (from_ymd_res(2026, 5, 25)?, "Africa Day", "Africa Day"),
             (
-                from_ymd_res(2026, 7, 22)?,
-                "Revolution Day",
-                "Revolution Day",
-            ),
-            (
-                from_ymd_res(2026, 8, 15)?,
+                from_ymd_res(2026, 8, 17)?,
                 "Assumption Day",
                 "Assumption Day",
             ),
@@ -1053,6 +1043,11 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 from_ymd_res(2026, 12, 25)?,
                 "Christmas Day",
                 "Christmas Day",
+            ),
+            (
+                from_ymd_res(2026, 12, 28)?,
+                "Boxing Day",
+                "St. Stephen's Day",
             ),
         ],
         &mut map,
@@ -1076,22 +1071,22 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             ),
             (from_ymd_res(2027, 3, 26)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2027, 3, 29)?, "Easter Monday", "Easter Monday"),
-            (from_ymd_res(2027, 5, 1)?, "Labour Day", "Labour Day"),
+            (from_ymd_res(2027, 5, 3)?, "Labour Day", "Labour Day"),
             (from_ymd_res(2027, 5, 25)?, "Africa Day", "Africa Day"),
             (
-                from_ymd_res(2027, 7, 22)?,
-                "Revolution Day",
-                "Revolution Day",
-            ),
-            (
-                from_ymd_res(2027, 8, 15)?,
+                from_ymd_res(2027, 8, 16)?,
                 "Assumption Day",
                 "Assumption Day",
             ),
             (
-                from_ymd_res(2027, 12, 25)?,
+                from_ymd_res(2027, 12, 27)?,
                 "Christmas Day",
                 "Christmas Day",
+            ),
+            (
+                from_ymd_res(2027, 12, 27)?,
+                "Boxing Day",
+                "St. Stephen's Day",
             ),
         ],
         &mut map,
@@ -1104,7 +1099,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         2028,
         [
             (
-                from_ymd_res(2028, 1, 1)?,
+                from_ymd_res(2028, 1, 3)?,
                 "New Year's Day",
                 "New Year's Day",
             ),
@@ -1118,11 +1113,6 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2028, 5, 1)?, "Labour Day", "Labour Day"),
             (from_ymd_res(2028, 5, 25)?, "Africa Day", "Africa Day"),
             (
-                from_ymd_res(2028, 7, 22)?,
-                "Revolution Day",
-                "Revolution Day",
-            ),
-            (
                 from_ymd_res(2028, 8, 15)?,
                 "Assumption Day",
                 "Assumption Day",
@@ -1131,6 +1121,11 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 from_ymd_res(2028, 12, 25)?,
                 "Christmas Day",
                 "Christmas Day",
+            ),
+            (
+                from_ymd_res(2028, 12, 26)?,
+                "Boxing Day",
+                "St. Stephen's Day",
             ),
         ],
         &mut map,
@@ -1148,7 +1143,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "New Year's Day",
             ),
             (
-                from_ymd_res(2029, 2, 18)?,
+                from_ymd_res(2029, 2, 19)?,
                 "Independence Day",
                 "Independence Day",
             ),
@@ -1156,11 +1151,6 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2029, 4, 2)?, "Easter Monday", "Easter Monday"),
             (from_ymd_res(2029, 5, 1)?, "Labour Day", "Labour Day"),
             (from_ymd_res(2029, 5, 25)?, "Africa Day", "Africa Day"),
-            (
-                from_ymd_res(2029, 7, 22)?,
-                "Revolution Day",
-                "Revolution Day",
-            ),
             (
                 from_ymd_res(2029, 8, 15)?,
                 "Assumption Day",
@@ -1170,6 +1160,11 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 from_ymd_res(2029, 12, 25)?,
                 "Christmas Day",
                 "Christmas Day",
+            ),
+            (
+                from_ymd_res(2029, 12, 26)?,
+                "Boxing Day",
+                "St. Stephen's Day",
             ),
         ],
         &mut map,
@@ -1194,12 +1189,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2030, 4, 19)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2030, 4, 22)?, "Easter Monday", "Easter Monday"),
             (from_ymd_res(2030, 5, 1)?, "Labour Day", "Labour Day"),
-            (from_ymd_res(2030, 5, 25)?, "Africa Day", "Africa Day"),
-            (
-                from_ymd_res(2030, 7, 22)?,
-                "Revolution Day",
-                "Revolution Day",
-            ),
+            (from_ymd_res(2030, 5, 27)?, "Africa Day", "Africa Day"),
             (
                 from_ymd_res(2030, 8, 15)?,
                 "Assumption Day",
@@ -1209,6 +1199,11 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 from_ymd_res(2030, 12, 25)?,
                 "Christmas Day",
                 "Christmas Day",
+            ),
+            (
+                from_ymd_res(2030, 12, 26)?,
+                "Boxing Day",
+                "St. Stephen's Day",
             ),
         ],
         &mut map,
@@ -1233,12 +1228,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             (from_ymd_res(2031, 4, 11)?, "Good Friday", "Good Friday"),
             (from_ymd_res(2031, 4, 14)?, "Easter Monday", "Easter Monday"),
             (from_ymd_res(2031, 5, 1)?, "Labour Day", "Labour Day"),
-            (from_ymd_res(2031, 5, 25)?, "Africa Day", "Africa Day"),
-            (
-                from_ymd_res(2031, 7, 22)?,
-                "Revolution Day",
-                "Revolution Day",
-            ),
+            (from_ymd_res(2031, 5, 26)?, "Africa Day", "Africa Day"),
             (
                 from_ymd_res(2031, 8, 15)?,
                 "Assumption Day",
@@ -1248,6 +1238,50 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 from_ymd_res(2031, 12, 25)?,
                 "Christmas Day",
                 "Christmas Day",
+            ),
+            (
+                from_ymd_res(2031, 12, 26)?,
+                "Boxing Day",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::GM,
+        "Gambia",
+    );
+
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 2, 18)?,
+                "Independence Day",
+                "Independence Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (from_ymd_res(2032, 5, 3)?, "Labour Day", "Labour Day"),
+            (from_ymd_res(2032, 5, 25)?, "Africa Day", "Africa Day"),
+            (
+                from_ymd_res(2032, 8, 16)?,
+                "Assumption Day",
+                "Assumption Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 27)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 27)?,
+                "Boxing Day",
+                "St. Stephen's Day",
             ),
         ],
         &mut map,

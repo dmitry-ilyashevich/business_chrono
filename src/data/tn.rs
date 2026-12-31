@@ -923,5 +923,31 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Tunisia",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "رأس السنة الميلادية",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 20)?,
+                "عيد الاستقلال",
+                "Independence Day",
+            ),
+            (from_ymd_res(2032, 4, 9)?, "عيد الشهداء", "Martyrs' Day"),
+            (from_ymd_res(2032, 5, 1)?, "عيد الشغل", "Labour Day"),
+            (from_ymd_res(2032, 7, 25)?, "عيد الجمهورية", "Republic Day"),
+            (from_ymd_res(2032, 8, 13)?, "عيد المرأة", "Women's Day"),
+            (from_ymd_res(2032, 10, 15)?, "عيد الجلاء", "Evacuation Day"),
+            (from_ymd_res(2032, 12, 17)?, "عيد الثورة", "Revolution Day"),
+        ],
+        &mut map,
+        Country::TN,
+        "Tunisia",
+    );
+
     Ok(map)
 }

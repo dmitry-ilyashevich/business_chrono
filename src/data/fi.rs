@@ -1335,5 +1335,46 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Finland",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "Uudenvuodenpäivä",
+                "New Year's Day",
+            ),
+            (from_ymd_res(2032, 1, 6)?, "Loppiainen", "Epiphany"),
+            (from_ymd_res(2032, 3, 26)?, "Pitkäperjantai", "Good Friday"),
+            (from_ymd_res(2032, 3, 28)?, "Pääsiäispäivä", "Easter Sunday"),
+            (
+                from_ymd_res(2032, 3, 29)?,
+                "Toinen pääsiäispäivä",
+                "Easter Monday",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "Vappu", "May Day"),
+            (from_ymd_res(2032, 5, 6)?, "Helatorstai", "Ascension Day"),
+            (from_ymd_res(2032, 5, 16)?, "Helluntaipäivä", "Pentecost"),
+            (from_ymd_res(2032, 6, 25)?, "Juhannusaatto", "Midsummer Eve"),
+            (from_ymd_res(2032, 6, 26)?, "Juhannuspäivä", "Midsummer Day"),
+            (from_ymd_res(2032, 11, 6)?, "Pyhäinpäivä", "All Saints' Day"),
+            (
+                from_ymd_res(2032, 12, 6)?,
+                "Itsenäisyyspäivä",
+                "Independence Day",
+            ),
+            (from_ymd_res(2032, 12, 24)?, "Jouluaatto", "Christmas Eve"),
+            (from_ymd_res(2032, 12, 25)?, "Joulupäivä", "Christmas Day"),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Tapaninpäivä",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::FI,
+        "Finland",
+    );
+
     Ok(map)
 }

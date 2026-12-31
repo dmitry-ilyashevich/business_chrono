@@ -1012,6 +1012,7 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Inmaculada Concepción",
                 "Immaculate Conception",
             ),
+            (from_ymd_res(2022, 12, 25)?, "Navidad", "Christmas Day"),
         ],
         &mut map,
         Country::ES,
@@ -1408,6 +1409,50 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Immaculate Conception",
             ),
             (from_ymd_res(2031, 12, 25)?, "Navidad", "Christmas Day"),
+        ],
+        &mut map,
+        Country::ES,
+        "Spain",
+    );
+
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Año Nuevo", "New Year's Day"),
+            (
+                from_ymd_res(2032, 1, 6)?,
+                "Día de Reyes / Epifanía del Señor",
+                "Epiphany",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Viernes Santo", "Good Friday"),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Fiesta del trabajo",
+                "Labour Day",
+            ),
+            (from_ymd_res(2032, 8, 15)?, "Asunción", "Assumption"),
+            (
+                from_ymd_res(2032, 10, 12)?,
+                "Fiesta Nacional de España",
+                "National Day of Spain",
+            ),
+            (
+                from_ymd_res(2032, 11, 1)?,
+                "Día de todos los Santos",
+                "All Saints Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 6)?,
+                "Día de la Constitución",
+                "Constitution Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 8)?,
+                "Inmaculada Concepción",
+                "Immaculate Conception",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Navidad", "Christmas Day"),
         ],
         &mut map,
         Country::ES,

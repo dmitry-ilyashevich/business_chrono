@@ -1725,6 +1725,11 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Saint Andrew the First-Called Day",
             ),
             (
+                from_ymd_res(2024, 5, 17)?,
+                "ოჯახის სიწმინდისა და მშობლების პატივისცემის დღე",
+                "Day of Family Sanctity and Respect for Parents",
+            ),
+            (
                 from_ymd_res(2024, 5, 26)?,
                 "დამოუკიდებლობის დღე",
                 "Independence Day",
@@ -1794,6 +1799,11 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 from_ymd_res(2025, 5, 12)?,
                 "წმინდა მოციქულის ანდრია პირველწოდებულის საქართველოში შემოსვლის დღე",
                 "Saint Andrew the First-Called Day",
+            ),
+            (
+                from_ymd_res(2025, 5, 17)?,
+                "ოჯახის სიწმინდისა და მშობლების პატივისცემის დღე",
+                "Day of Family Sanctity and Respect for Parents",
             ),
             (
                 from_ymd_res(2025, 5, 26)?,
@@ -1867,6 +1877,11 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Saint Andrew the First-Called Day",
             ),
             (
+                from_ymd_res(2026, 5, 17)?,
+                "ოჯახის სიწმინდისა და მშობლების პატივისცემის დღე",
+                "Day of Family Sanctity and Respect for Parents",
+            ),
+            (
                 from_ymd_res(2026, 5, 26)?,
                 "დამოუკიდებლობის დღე",
                 "Independence Day",
@@ -1932,6 +1947,11 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 from_ymd_res(2027, 5, 12)?,
                 "წმინდა მოციქულის ანდრია პირველწოდებულის საქართველოში შემოსვლის დღე",
                 "Saint Andrew the First-Called Day",
+            ),
+            (
+                from_ymd_res(2027, 5, 17)?,
+                "ოჯახის სიწმინდისა და მშობლების პატივისცემის დღე",
+                "Day of Family Sanctity and Respect for Parents",
             ),
             (
                 from_ymd_res(2027, 5, 26)?,
@@ -2005,6 +2025,11 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Saint Andrew the First-Called Day",
             ),
             (
+                from_ymd_res(2028, 5, 17)?,
+                "ოჯახის სიწმინდისა და მშობლების პატივისცემის დღე",
+                "Day of Family Sanctity and Respect for Parents",
+            ),
+            (
                 from_ymd_res(2028, 5, 26)?,
                 "დამოუკიდებლობის დღე",
                 "Independence Day",
@@ -2070,6 +2095,11 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 from_ymd_res(2029, 5, 12)?,
                 "წმინდა მოციქულის ანდრია პირველწოდებულის საქართველოში შემოსვლის დღე",
                 "Saint Andrew the First-Called Day",
+            ),
+            (
+                from_ymd_res(2029, 5, 17)?,
+                "ოჯახის სიწმინდისა და მშობლების პატივისცემის დღე",
+                "Day of Family Sanctity and Respect for Parents",
             ),
             (
                 from_ymd_res(2029, 5, 26)?,
@@ -2143,6 +2173,11 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Saint Andrew the First-Called Day",
             ),
             (
+                from_ymd_res(2030, 5, 17)?,
+                "ოჯახის სიწმინდისა და მშობლების პატივისცემის დღე",
+                "Day of Family Sanctity and Respect for Parents",
+            ),
+            (
                 from_ymd_res(2030, 5, 26)?,
                 "დამოუკიდებლობის დღე",
                 "Independence Day",
@@ -2214,6 +2249,11 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Saint Andrew the First-Called Day",
             ),
             (
+                from_ymd_res(2031, 5, 17)?,
+                "ოჯახის სიწმინდისა და მშობლების პატივისცემის დღე",
+                "Day of Family Sanctity and Respect for Parents",
+            ),
+            (
                 from_ymd_res(2031, 5, 26)?,
                 "დამოუკიდებლობის დღე",
                 "Independence Day",
@@ -2226,6 +2266,78 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             ),
             (
                 from_ymd_res(2031, 11, 23)?,
+                "გიორგობა",
+                "Saint George's Day",
+            ),
+        ],
+        &mut map,
+        Country::GE,
+        "Georgia",
+    );
+
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "ახალი წელი", "New Year's Day"),
+            (from_ymd_res(2032, 1, 2)?, "ახალი წელი", "New Year's Day"),
+            (
+                from_ymd_res(2032, 1, 7)?,
+                "ქრისტეშობა",
+                "Christmas Day (Orthodox)",
+            ),
+            (
+                from_ymd_res(2032, 1, 19)?,
+                "ნათლისღება",
+                "Epiphany (Orthodox)",
+            ),
+            (from_ymd_res(2032, 3, 3)?, "დედის დღე", "Mother's Day"),
+            (
+                from_ymd_res(2032, 3, 8)?,
+                "ქალთა საერთაშორისო დღე",
+                "International Women's Day",
+            ),
+            (
+                from_ymd_res(2032, 4, 9)?,
+                "ეროვნული ერთიანობის დღე",
+                "National Unity Day",
+            ),
+            (from_ymd_res(2032, 4, 30)?, "ძველი პარასკევი", "Good Friday"),
+            (from_ymd_res(2032, 5, 1)?, "დიდი შაბათი", "Holy Saturday"),
+            (from_ymd_res(2032, 5, 2)?, "აღდგომის კვირა", "Easter Sunday"),
+            (
+                from_ymd_res(2032, 5, 3)?,
+                "აღდგომის ორშაბათი",
+                "Easter Monday",
+            ),
+            (
+                from_ymd_res(2032, 5, 9)?,
+                "ფაშიზმზე გამარჯვების დღე",
+                "Day of Victory over Fascism",
+            ),
+            (
+                from_ymd_res(2032, 5, 12)?,
+                "წმინდა მოციქულის ანდრია პირველწოდებულის საქართველოში შემოსვლის დღე",
+                "Saint Andrew the First-Called Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 17)?,
+                "ოჯახის სიწმინდისა და მშობლების პატივისცემის დღე",
+                "Day of Family Sanctity and Respect for Parents",
+            ),
+            (
+                from_ymd_res(2032, 5, 26)?,
+                "დამოუკიდებლობის დღე",
+                "Independence Day",
+            ),
+            (from_ymd_res(2032, 8, 28)?, "მარიამობა", "Saint Mary's Day"),
+            (
+                from_ymd_res(2032, 10, 14)?,
+                "სვეტიცხოვლობა",
+                "Day of Svetitskhoveli Cathedra",
+            ),
+            (
+                from_ymd_res(2032, 11, 23)?,
                 "გიორგობა",
                 "Saint George's Day",
             ),

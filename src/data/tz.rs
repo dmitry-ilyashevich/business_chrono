@@ -1639,5 +1639,56 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Tanzania",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Mwaka mpya", "New Year's Day"),
+            (
+                from_ymd_res(2032, 1, 12)?,
+                "Sikukuu ya Mapinduzi ya Zanzibar",
+                "Zanzibar Revolution Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Ijumaa Kuu", "Good Friday"),
+            (
+                from_ymd_res(2032, 3, 29)?,
+                "Jumatatu ya Pasaka",
+                "Easter Monday",
+            ),
+            (from_ymd_res(2032, 4, 7)?, "Siku ya Karume", "Karume Day"),
+            (
+                from_ymd_res(2032, 4, 26)?,
+                "Sikukuu ya Muungano",
+                "Union Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Sikukuu ya Wafanyakazi",
+                "International Workers' Day",
+            ),
+            (from_ymd_res(2032, 7, 7)?, "Saba Saba", "Saba Saba Day"),
+            (from_ymd_res(2032, 8, 8)?, "Nane Nane", "Nane Nane Day"),
+            (
+                from_ymd_res(2032, 10, 14)?,
+                "Siku ya Nyerere",
+                "Nyerere Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 9)?,
+                "Siku ya Uhuru",
+                "Independence Day",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Krismasi", "Christmas Day"),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Siku ya kufungua Zawadi",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::TZ,
+        "Tanzania",
+    );
+
     Ok(map)
 }

@@ -2206,5 +2206,77 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "United States Virgin Islands",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (from_ymd_res(2032, 1, 6)?, "Three Kings Day", "Epiphany"),
+            (
+                from_ymd_res(2032, 1, 19)?,
+                "Martin Luther King, Jr. Day",
+                "Martin Luther King, Jr. Day",
+            ),
+            (
+                from_ymd_res(2032, 2, 16)?,
+                "President's Day",
+                "Presidents Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 25)?,
+                "Holy Thursday",
+                "Maundy Thursday",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (from_ymd_res(2032, 3, 31)?, "Transfer Day", "Transfer Day"),
+            (from_ymd_res(2032, 5, 31)?, "Memorial Day", "Memorial Day"),
+            (
+                from_ymd_res(2032, 6, 18)?,
+                "Juneteenth National Independence Day",
+                "Juneteenth National Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 3)?,
+                "Emancipation Day",
+                "Emancipation Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 5)?,
+                "Independence Day",
+                "Independence Day",
+            ),
+            (from_ymd_res(2032, 9, 6)?, "Labor Day", "Labour Day"),
+            (
+                from_ymd_res(2032, 10, 11)?,
+                "Virgin Islands–Puerto Rico Friendship Day & Columbus Day",
+                "Columbus Day",
+            ),
+            (from_ymd_res(2032, 11, 11)?, "Veterans Day", "Veterans Day"),
+            (
+                from_ymd_res(2032, 11, 25)?,
+                "Thanksgiving Day",
+                "Thanksgiving Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 24)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Second Day of Christmas",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::VI,
+        "United States Virgin Islands",
+    );
+
     Ok(map)
 }

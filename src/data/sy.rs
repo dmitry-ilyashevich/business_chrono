@@ -1287,5 +1287,45 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Syria",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "عيد رأس السنة الميلادية",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 18)?,
+                "عيد الثورة السورية",
+                "Syrian Revolution Day",
+            ),
+            (from_ymd_res(2032, 3, 21)?, "عيد النوروز", "Newroz"),
+            (from_ymd_res(2032, 3, 21)?, "عيد الأم", "Mother's Day"),
+            (
+                from_ymd_res(2032, 3, 28)?,
+                "عيد الفصح غريغوري",
+                "Easter Sunday",
+            ),
+            (from_ymd_res(2032, 4, 17)?, "عيد الجلاء", "Independence Day"),
+            (from_ymd_res(2032, 5, 1)?, "عيد العمال", "Labour Day"),
+            (
+                from_ymd_res(2032, 5, 2)?,
+                "عيد الفصح اليوليوسي",
+                "Easter Sunday",
+            ),
+            (from_ymd_res(2032, 12, 8)?, "يوم التحرير", "Liberation Day"),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "عيد الميلاد المجيد",
+                "Christmas Day",
+            ),
+        ],
+        &mut map,
+        Country::SY,
+        "Syria",
+    );
+
     Ok(map)
 }

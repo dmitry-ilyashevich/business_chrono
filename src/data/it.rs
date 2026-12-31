@@ -1765,5 +1765,64 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Italy",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Capodanno", "New Year's Day"),
+            (from_ymd_res(2032, 1, 6)?, "Epifania", "Epiphany"),
+            (from_ymd_res(2032, 3, 28)?, "Pasqua", "Easter Sunday"),
+            (
+                from_ymd_res(2032, 3, 29)?,
+                "Lunedì dell'Angelo",
+                "Easter Monday",
+            ),
+            (
+                from_ymd_res(2032, 4, 25)?,
+                "Festa della Liberazione",
+                "Liberation Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Festa del Lavoro",
+                "International Workers Day",
+            ),
+            (
+                from_ymd_res(2032, 6, 2)?,
+                "Festa della Repubblica",
+                "Republic Day",
+            ),
+            (
+                from_ymd_res(2032, 8, 15)?,
+                "Ferragosto o Assunzione",
+                "Assumption Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 4)?,
+                "San Francesco d'Assisi",
+                "St. Francis of Assisi's Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 1)?,
+                "Tutti i Santi",
+                "All Saints Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 8)?,
+                "Immacolata Concezione",
+                "Immaculate Conception",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Natale", "Christmas Day"),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Santo Stefano",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::IT,
+        "Italy",
+    );
+
     Ok(map)
 }

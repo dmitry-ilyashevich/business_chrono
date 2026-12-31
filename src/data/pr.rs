@@ -3175,5 +3175,104 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Puerto Rico",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "Día de Año Nuevo",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 1, 6)?,
+                "Día de Reyes",
+                "Three Kings Day / Epiphany",
+            ),
+            (
+                from_ymd_res(2032, 1, 12)?,
+                "Natalicio de Eugenio María de Hostos",
+                "Birthday of Eugenio María de Hostos",
+            ),
+            (
+                from_ymd_res(2032, 1, 19)?,
+                "Natalicio de Martin Luther King, Jr.",
+                "Martin Luther King, Jr. Day",
+            ),
+            (
+                from_ymd_res(2032, 2, 16)?,
+                "Día de los Presidentes",
+                "Presidents' Day",
+            ),
+            (
+                from_ymd_res(2032, 2, 18)?,
+                "Natalicio de Luis Muñoz Marín",
+                "Birthday of Luis Muñoz Marín",
+            ),
+            (
+                from_ymd_res(2032, 3, 22)?,
+                "Día de la Abolición de Esclavitud",
+                "Emancipation Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Viernes Santo", "Good Friday"),
+            (
+                from_ymd_res(2032, 4, 19)?,
+                "Natalicio de José de Diego",
+                "Birthday of José de Diego",
+            ),
+            (
+                from_ymd_res(2032, 5, 31)?,
+                "Recordación de los Muertos de la Guerra",
+                "Memorial Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 5)?,
+                "Día de la Independencia de los Estados Unidos",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 19)?,
+                "Natalicio de Don Luis Muñoz Rivera",
+                "Birthday of Don Luis Muñoz Rivera",
+            ),
+            (
+                from_ymd_res(2032, 7, 25)?,
+                "Constitución de Puerto Rico",
+                "Puerto Rico Constitution Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 27)?,
+                "Natalicio de Dr. José Celso Barbosa",
+                "Birthday of Dr. José Celso Barbosa",
+            ),
+            (from_ymd_res(2032, 9, 6)?, "Día del Trabajo", "Labour Day"),
+            (
+                from_ymd_res(2032, 10, 11)?,
+                "Día de la Raza / Descubrimiento de América",
+                "Columbus Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 11)?,
+                "Día del Veterano / Día del Armisticio",
+                "Veterans Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 19)?,
+                "Día del Descubrimiento de Puerto Rico",
+                "Discovery of Puerto Rico",
+            ),
+            (
+                from_ymd_res(2032, 11, 25)?,
+                "Día de Acción de Gracias",
+                "Thanksgiving Day",
+            ),
+            (from_ymd_res(2032, 12, 24)?, "Noche Buena", "Christmas Eve"),
+            (from_ymd_res(2032, 12, 25)?, "Navidad", "Christmas Day"),
+        ],
+        &mut map,
+        Country::PR,
+        "Puerto Rico",
+    );
+
     Ok(map)
 }

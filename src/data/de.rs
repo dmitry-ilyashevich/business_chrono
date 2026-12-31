@@ -1132,5 +1132,40 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Germany",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Neujahr", "New Year's Day"),
+            (from_ymd_res(2032, 3, 26)?, "Karfreitag", "Good Friday"),
+            (from_ymd_res(2032, 3, 29)?, "Ostermontag", "Easter Monday"),
+            (from_ymd_res(2032, 5, 1)?, "Tag der Arbeit", "Labour Day"),
+            (
+                from_ymd_res(2032, 5, 6)?,
+                "Christi Himmelfahrt",
+                "Ascension Day",
+            ),
+            (from_ymd_res(2032, 5, 17)?, "Pfingstmontag", "Whit Monday"),
+            (
+                from_ymd_res(2032, 10, 3)?,
+                "Tag der Deutschen Einheit",
+                "German Unity Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Erster Weihnachtstag",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Zweiter Weihnachtstag",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::DE,
+        "Germany",
+    );
+
     Ok(map)
 }

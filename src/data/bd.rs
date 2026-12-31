@@ -810,5 +810,34 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Bangladesh",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 2, 21)?,
+                "শহিদ দিবস ও আন্তর্জাতিক মাতৃভাষা দিবস",
+                "International Mother Language Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 26)?,
+                "স্বাধীনতা ও জাতীয় দিবস",
+                "Independence and National Day",
+            ),
+            (from_ymd_res(2032, 4, 14)?, "নববর্ষ", "Bengali New Year"),
+            (from_ymd_res(2032, 5, 1)?, "মে দিবস", "Labour Day"),
+            (
+                from_ymd_res(2032, 8, 5)?,
+                "জুলাই গণঅভ্যুত্থান দিবস",
+                "July Mass Uprising Day",
+            ),
+            (from_ymd_res(2032, 12, 16)?, "বিজয় দিবস", "Victory Day"),
+            (from_ymd_res(2032, 12, 25)?, "বড়দিন", "Christmas Day"),
+        ],
+        &mut map,
+        Country::BD,
+        "Bangladesh",
+    );
+
     Ok(map)
 }

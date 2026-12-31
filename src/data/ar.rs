@@ -2247,5 +2247,75 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Argentina",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Año Nuevo", "New Year's Day"),
+            (from_ymd_res(2032, 2, 9)?, "Carnaval", "Carnival"),
+            (from_ymd_res(2032, 2, 10)?, "Carnaval", "Carnival"),
+            (
+                from_ymd_res(2032, 3, 24)?,
+                "Día Nacional de la Memoria por la Verdad y la Justicia",
+                "Day of Remembrance for Truth and Justice",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Viernes Santo", "Good Friday"),
+            (
+                from_ymd_res(2032, 4, 2)?,
+                "Día del Veterano y de los Caídos en la Guerra de Malvinas",
+                "Day of the Veterans and Fallen of the Malvinas War",
+            ),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Día del Trabajador",
+                "Labour Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 25)?,
+                "Día de la Revolución de Mayo",
+                "May Revolution",
+            ),
+            (
+                from_ymd_res(2032, 6, 21)?,
+                "Paso a la Inmortalidad del General Martín Miguel de Güemes",
+                "Anniversary of the Passing of General Martín Miguel de Güemes",
+            ),
+            (
+                from_ymd_res(2032, 6, 20)?,
+                "Paso a la Inmortalidad del General Manuel Belgrano",
+                "General Manuel Belgrano Memorial Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 9)?,
+                "Día de la Independencia",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 8, 16)?,
+                "Paso a la Inmortalidad del General José de San Martín",
+                "General José de San Martín Memorial Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 11)?,
+                "Día del Respeto a la Diversidad Cultural",
+                "Day of Respect for Cultural Diversity",
+            ),
+            (
+                from_ymd_res(2032, 11, 20)?,
+                "Día de la Soberanía Nacional",
+                "National Sovereignty Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 8)?,
+                "Día de la Inmaculada Concepción de María",
+                "Immaculate Conception Day",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Navidad", "Christmas Day"),
+        ],
+        &mut map,
+        Country::AR,
+        "Argentina",
+    );
+
     Ok(map)
 }

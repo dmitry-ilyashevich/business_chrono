@@ -1543,5 +1543,53 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Bermuda",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 5, 28)?, "Bermuda Day", "Bermuda Day"),
+            (
+                from_ymd_res(2032, 6, 21)?,
+                "National Heroes Day",
+                "National Heroes Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 29)?,
+                "Emancipation Day",
+                "Emancipation Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 30)?,
+                "Mary Prince Day",
+                "Mary Prince Day",
+            ),
+            (from_ymd_res(2032, 9, 6)?, "Labour Day", "Labour Day"),
+            (
+                from_ymd_res(2032, 11, 11)?,
+                "Remembrance Day",
+                "Remembrance Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 27)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 27)?,
+                "Boxing Day",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::BM,
+        "Bermuda",
+    );
+
     Ok(map)
 }

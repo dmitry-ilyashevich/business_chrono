@@ -1679,5 +1679,61 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Poland",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Nowy Rok", "New Year's Day"),
+            (from_ymd_res(2032, 1, 6)?, "Święto Trzech Króli", "Epiphany"),
+            (from_ymd_res(2032, 3, 28)?, "Wielkanoc", "Easter Sunday"),
+            (
+                from_ymd_res(2032, 3, 29)?,
+                "Drugi Dzień Wielkanocy",
+                "Easter Monday",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "Święto Pracy", "May Day"),
+            (
+                from_ymd_res(2032, 5, 3)?,
+                "Święto Konstytucji 3 Maja",
+                "Constitution Day",
+            ),
+            (from_ymd_res(2032, 5, 16)?, "Zielone Świątki", "Pentecost"),
+            (from_ymd_res(2032, 5, 27)?, "Boże Ciało", "Corpus Christi"),
+            (
+                from_ymd_res(2032, 8, 15)?,
+                "Wniebowzięcie Najświętszej Maryi Panny",
+                "Assumption Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 1)?,
+                "Wszystkich Świętych",
+                "All Saints' Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 11)?,
+                "Narodowe Święto Niepodległości",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 24)?,
+                "Wigilia Bożego Narodzenia",
+                "Christmas Eve",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Boże Narodzenie",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Drugi Dzień Bożego Narodzenia",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::PL,
+        "Poland",
+    );
+
     Ok(map)
 }

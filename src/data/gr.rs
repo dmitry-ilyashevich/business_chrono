@@ -1927,5 +1927,66 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Greece",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Πρωτοχρονιά", "New Year's Day"),
+            (from_ymd_res(2032, 1, 6)?, "Θεοφάνεια", "Epiphany"),
+            (from_ymd_res(2032, 3, 15)?, "Καθαρά Δευτέρα", "Clean Monday"),
+            (
+                from_ymd_res(2032, 3, 25)?,
+                "Ευαγγελισμός της Θεοτόκου",
+                "Annunciation",
+            ),
+            (
+                from_ymd_res(2032, 3, 25)?,
+                "Εικοστή Πέμπτη Μαρτίου",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 4, 30)?,
+                "Μεγάλη Παρασκευή",
+                "Good Friday",
+            ),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Εργατική Πρωτομαγιά",
+                "Labour Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 2)?,
+                "Κυριακή του Πάσχα",
+                "Easter Sunday",
+            ),
+            (
+                from_ymd_res(2032, 5, 3)?,
+                "Δευτέρα του Πάσχα",
+                "Easter Monday",
+            ),
+            (from_ymd_res(2032, 6, 20)?, "Πεντηκοστή", "Pentecost"),
+            (
+                from_ymd_res(2032, 6, 21)?,
+                "Δευτέρα Πεντηκοστής",
+                "Whit Monday",
+            ),
+            (
+                from_ymd_res(2032, 8, 15)?,
+                "Κοίμηση της Θεοτόκου",
+                "Assumption Day",
+            ),
+            (from_ymd_res(2032, 10, 28)?, "Το Όχι", "Ochi Day"),
+            (from_ymd_res(2032, 12, 25)?, "Χριστούγεννα", "Christmas Day"),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Σύναξις Υπεραγίας Θεοτόκου Μαρίας",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::GR,
+        "Greece",
+    );
+
     Ok(map)
 }

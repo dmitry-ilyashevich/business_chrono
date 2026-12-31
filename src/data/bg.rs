@@ -1937,5 +1937,65 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Bulgaria",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Нова година", "New Year's Day"),
+            (
+                from_ymd_res(2032, 3, 3)?,
+                "Ден на oсвобождението на България от Oсманско робство",
+                "Liberation Day",
+            ),
+            (from_ymd_res(2032, 4, 30)?, "Разпети петък", "Good Friday"),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Ден на труда и на международната работническа солидарност",
+                "International Workers' Day",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "Велика събота", "Holy Saturday"),
+            (from_ymd_res(2032, 5, 2)?, "Великден", "Easter Sunday"),
+            (
+                from_ymd_res(2032, 5, 3)?,
+                "Велики понеделник",
+                "Easter Monday",
+            ),
+            (
+                from_ymd_res(2032, 5, 6)?,
+                "Гергьовден, ден на храбростта и Българската армия",
+                "Saint George's Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 24)?,
+                "Ден на Българската просвета и култура и на славянската писменост",
+                "Saints Cyril and Methodius Day",
+            ),
+            (
+                from_ymd_res(2032, 9, 6)?,
+                "Ден на съединението",
+                "Unification Day",
+            ),
+            (
+                from_ymd_res(2032, 9, 22)?,
+                "Ден на независимостта на България",
+                "Independence Day",
+            ),
+            (from_ymd_res(2032, 12, 24)?, "Бъдни вечер", "Christmas Eve"),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Рождество Христово",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 27)?,
+                "Рождество Христово",
+                "Second day of Christmas",
+            ),
+        ],
+        &mut map,
+        Country::BG,
+        "Bulgaria",
+    );
+
     Ok(map)
 }

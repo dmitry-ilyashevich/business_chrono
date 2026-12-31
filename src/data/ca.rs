@@ -967,5 +967,35 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Canada",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 5, 24)?, "Victoria Day", "Victoria Day"),
+            (from_ymd_res(2032, 7, 1)?, "Canada Day", "Canada Day"),
+            (from_ymd_res(2032, 9, 6)?, "Labour Day", "Labour Day"),
+            (
+                from_ymd_res(2032, 9, 30)?,
+                "National Day for Truth and Reconciliation",
+                "National Day for Truth and Reconciliation",
+            ),
+            (from_ymd_res(2032, 10, 11)?, "Thanksgiving", "Thanksgiving"),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+        ],
+        &mut map,
+        Country::CA,
+        "Canada",
+    );
+
     Ok(map)
 }

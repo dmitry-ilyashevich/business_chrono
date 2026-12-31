@@ -1554,5 +1554,51 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Japan",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "元日", "New Year's Day"),
+            (from_ymd_res(2032, 1, 12)?, "成人の日", "Coming of Age Day"),
+            (from_ymd_res(2032, 2, 11)?, "建国記念の日", "Foundation Day"),
+            (
+                from_ymd_res(2032, 2, 23)?,
+                "天皇誕生日",
+                "The Emperor's Birthday",
+            ),
+            (from_ymd_res(2032, 3, 20)?, "春分の日", "Vernal Equinox Day"),
+            (from_ymd_res(2032, 4, 29)?, "昭和の日", "Shōwa Day"),
+            (
+                from_ymd_res(2032, 5, 3)?,
+                "憲法記念日",
+                "Constitution Memorial Day",
+            ),
+            (from_ymd_res(2032, 5, 4)?, "みどりの日", "Greenery Day"),
+            (from_ymd_res(2032, 5, 5)?, "こどもの日", "Children's Day"),
+            (from_ymd_res(2032, 7, 19)?, "海の日", "Marine Day"),
+            (from_ymd_res(2032, 8, 11)?, "山の日", "Mountain Day"),
+            (
+                from_ymd_res(2032, 9, 20)?,
+                "敬老の日",
+                "Respect for the Aged Day",
+            ),
+            (
+                from_ymd_res(2032, 9, 22)?,
+                "秋分の日",
+                "Autumnal Equinox Day",
+            ),
+            (from_ymd_res(2032, 10, 11)?, "スポーツの日", "Sports Day"),
+            (from_ymd_res(2032, 11, 3)?, "文化の日", "Culture Day"),
+            (
+                from_ymd_res(2032, 11, 23)?,
+                "勤労感謝の日",
+                "Labour Thanksgiving Day",
+            ),
+        ],
+        &mut map,
+        Country::JP,
+        "Japan",
+    );
+
     Ok(map)
 }

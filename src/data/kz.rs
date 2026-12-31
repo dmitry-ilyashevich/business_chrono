@@ -2023,5 +2023,68 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Kazakhstan",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Жаңа жыл", "New Year's Day"),
+            (from_ymd_res(2032, 1, 2)?, "Жаңа жыл", "New Year's Day"),
+            (
+                from_ymd_res(2032, 3, 8)?,
+                "Халықаралық әйелдер күні",
+                "International Women's Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 21)?,
+                "Наурыз мейрамы",
+                "Nauryz Meyramy",
+            ),
+            (
+                from_ymd_res(2032, 3, 22)?,
+                "Наурыз мейрамы",
+                "Nauryz Meyramy",
+            ),
+            (
+                from_ymd_res(2032, 3, 23)?,
+                "Наурыз мейрамы",
+                "Nauryz Meyramy",
+            ),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Қазақстан халқының",
+                "Kazakhstan People's Unity Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 7)?,
+                "Отан Қорғаушы күні",
+                "Defender of the Fatherland Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 9)?,
+                "Жеңіс күні",
+                "Great Patriotic War Against Fascism Victory Day",
+            ),
+            (from_ymd_res(2032, 7, 6)?, "Астана күні", "Capital City Day"),
+            (
+                from_ymd_res(2032, 8, 30)?,
+                "Конституция күні",
+                "Constitution Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 25)?,
+                "Республика күні",
+                "Republic Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 16)?,
+                "Тәуелсіздік күні",
+                "Independence Day",
+            ),
+        ],
+        &mut map,
+        Country::KZ,
+        "Kazakhstan",
+    );
+
     Ok(map)
 }

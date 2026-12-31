@@ -2653,5 +2653,90 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Colombia",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Año Nuevo", "New Year's Day"),
+            (
+                from_ymd_res(2032, 1, 12)?,
+                "Día de los Reyes Magos",
+                "Epiphany",
+            ),
+            (
+                from_ymd_res(2032, 3, 22)?,
+                "Día de San José",
+                "Saint Joseph's Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 25)?,
+                "Jueves Santo",
+                "Maundy Thursday",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Viernes Santo", "Good Friday"),
+            (from_ymd_res(2032, 5, 1)?, "Primero de Mayo", "Labour Day"),
+            (
+                from_ymd_res(2032, 5, 10)?,
+                "Ascensión del señor",
+                "Ascension Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 31)?,
+                "Corpus Christi",
+                "Corpus Christi",
+            ),
+            (from_ymd_res(2032, 6, 7)?, "Sagrado Corazón", "Sacred Heart"),
+            (
+                from_ymd_res(2032, 7, 5)?,
+                "San Pedro y San Pablo",
+                "Saint Peter and Saint Paul",
+            ),
+            (
+                from_ymd_res(2032, 7, 12)?,
+                "Día de la Virgen de Chiquinquirá",
+                "Our Lady of Chiquinquirá Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 20)?,
+                "Declaracion de la Independencia de Colombia",
+                "Declaration of Independence",
+            ),
+            (
+                from_ymd_res(2032, 8, 7)?,
+                "Batalla de Boyacá",
+                "Battle of Boyacá",
+            ),
+            (
+                from_ymd_res(2032, 8, 16)?,
+                "La Asunción",
+                "Assumption of Mary",
+            ),
+            (
+                from_ymd_res(2032, 10, 18)?,
+                "Día de la Raza",
+                "Columbus Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 1)?,
+                "Dia de los Santos",
+                "All Saints’ Day",
+            ),
+            (
+                from_ymd_res(2032, 11, 15)?,
+                "Independencia de Cartagena",
+                "Independence of Cartagena",
+            ),
+            (
+                from_ymd_res(2032, 12, 8)?,
+                "La Inmaculada Concepción",
+                "Immaculate Conception",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Navidad", "Christmas Day"),
+        ],
+        &mut map,
+        Country::CO,
+        "Colombia",
+    );
+
     Ok(map)
 }

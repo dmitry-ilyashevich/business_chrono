@@ -1863,5 +1863,63 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Kiribati",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 8)?,
+                "International Women's Day",
+                "International Women's Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (from_ymd_res(2032, 4, 7)?, "Health Day", "Health Day"),
+            (from_ymd_res(2032, 5, 1)?, "Labour Day", "Labour Day"),
+            (from_ymd_res(2032, 6, 20)?, "Police Day", "Police Day"),
+            (from_ymd_res(2032, 7, 10)?, "Gospel Day", "Gospel Day"),
+            (
+                from_ymd_res(2032, 7, 11)?,
+                "National Culture and Senior Citizens Day",
+                "National Culture and Senior Citizens Day",
+            ),
+            (from_ymd_res(2032, 7, 12)?, "National Day", "National Day"),
+            (from_ymd_res(2032, 7, 13)?, "Special Day", "Special Day"),
+            (
+                from_ymd_res(2032, 8, 6)?,
+                "National Youth Dayy",
+                "National Youth Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 5)?,
+                "World Teachers' Day",
+                "World Teachers' Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 10)?,
+                "Human Rights and Peace Day",
+                "Human Rights and Peace Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 26)?,
+                "Boxing Day",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::KI,
+        "Kiribati",
+    );
+
     Ok(map)
 }

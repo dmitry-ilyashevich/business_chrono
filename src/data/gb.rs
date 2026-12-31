@@ -1014,5 +1014,36 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "United Kingdom",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (
+                from_ymd_res(2032, 5, 3)?,
+                "Early May Bank Holiday",
+                "Early May Bank Holiday",
+            ),
+            (
+                from_ymd_res(2032, 5, 31)?,
+                "Spring Bank Holiday",
+                "Spring Bank Holiday",
+            ),
+            (
+                from_ymd_res(2032, 12, 27)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 28)?,
+                "Boxing Day",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::GB,
+        "United Kingdom",
+    );
+
     Ok(map)
 }

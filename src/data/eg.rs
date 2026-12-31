@@ -1589,5 +1589,47 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Egypt",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 7)?,
+                "عيد الميلاد المجيد",
+                "Christmas Day (Orthodox)",
+            ),
+            (
+                from_ymd_res(2032, 1, 25)?,
+                "عيد الثورة 25 يناير",
+                "Revolution Day 2011 / National Police Day",
+            ),
+            (
+                from_ymd_res(2032, 4, 25)?,
+                "عيد تحرير سيناء",
+                "Sinai Liberation Day",
+            ),
+            (from_ymd_res(2032, 5, 1)?, "عيد العمال", "Labour Day"),
+            (from_ymd_res(2032, 5, 3)?, "Sham El-Nessim", "Easter Monday"),
+            (
+                from_ymd_res(2032, 7, 1)?,
+                "ثورة 30 يونيو",
+                "June 30 Revolution",
+            ),
+            (
+                from_ymd_res(2032, 7, 23)?,
+                "عيد ثورة 23 يوليو",
+                "Revolution Day",
+            ),
+            (
+                from_ymd_res(2032, 10, 6)?,
+                "عيد القوات المسلحة",
+                "Armed Forces Day",
+            ),
+        ],
+        &mut map,
+        Country::EG,
+        "Egypt",
+    );
+
     Ok(map)
 }

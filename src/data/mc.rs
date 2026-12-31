@@ -1479,5 +1479,51 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Monaco",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "Le jour de l’An",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 1, 27)?,
+                "La Sainte Dévote",
+                "Saint Devota's Day",
+            ),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (from_ymd_res(2032, 5, 1)?, "Le 1er mai", "May Day"),
+            (from_ymd_res(2032, 5, 6)?, "L’Ascension", "Ascension Day"),
+            (
+                from_ymd_res(2032, 5, 17)?,
+                "Le lundi de Pentecôte",
+                "Whit Monday",
+            ),
+            (from_ymd_res(2032, 5, 27)?, "La Fête Dieu", "Corpus Christi"),
+            (
+                from_ymd_res(2032, 8, 15)?,
+                "L'Assomption de Marie",
+                "Assumption Day",
+            ),
+            (from_ymd_res(2032, 11, 1)?, "La Toussaint", "All Saints Day"),
+            (
+                from_ymd_res(2032, 11, 19)?,
+                "La Fête du Prince",
+                "National Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 8)?,
+                "L’Immaculée Conception",
+                "The Immaculate Conception",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Noël", "Christmas Day"),
+        ],
+        &mut map,
+        Country::MC,
+        "Monaco",
+    );
+
     Ok(map)
 }

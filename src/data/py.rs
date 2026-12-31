@@ -2079,5 +2079,71 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Paraguay",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 1)?,
+                "Dia de los héroes",
+                "Heroes' day",
+            ),
+            (
+                from_ymd_res(2032, 3, 25)?,
+                "Jueves Santo",
+                "Maundy Thursday",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Viernes Santo", "Good Friday"),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Día de los Trabajadores",
+                "Labour Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 14)?,
+                "Independencia",
+                "Paraguayan Independence",
+            ),
+            (
+                from_ymd_res(2032, 5, 15)?,
+                "Independencia",
+                "Paraguayan Independence",
+            ),
+            (
+                from_ymd_res(2032, 6, 12)?,
+                "Dia de la Paz del Chaco",
+                "Chaco Armistice",
+            ),
+            (
+                from_ymd_res(2032, 8, 15)?,
+                "Fundación de Asunción",
+                "Founding of Asunción",
+            ),
+            (
+                from_ymd_res(2032, 9, 29)?,
+                "Victoria de Boquerón",
+                "Boqueron Battle Victory Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 8)?,
+                "Virgen de Caacupé",
+                "Virgin of Caacupe",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Día de Navidad",
+                "Christmas Day",
+            ),
+        ],
+        &mut map,
+        Country::PY,
+        "Paraguay",
+    );
+
     Ok(map)
 }

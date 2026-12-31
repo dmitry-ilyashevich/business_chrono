@@ -1351,5 +1351,47 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "São Tomé and Príncipe",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (from_ymd_res(2032, 1, 1)?, "Ano Novo", "New Year's Day"),
+            (
+                from_ymd_res(2032, 2, 3)?,
+                "Dia dos Mártires",
+                "Martyrs' Day",
+            ),
+            (
+                from_ymd_res(2032, 5, 1)?,
+                "Dia do trabalhador",
+                "Labour Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 12)?,
+                "Dia da Independência",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 9, 6)?,
+                "Dia das Forças Armadas",
+                "Armed Forces Day",
+            ),
+            (
+                from_ymd_res(2032, 9, 30)?,
+                "Dia da Reforma Agrária",
+                "Agricultural Reform Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 21)?,
+                "Dia de São Tomé",
+                "São Tomé Day",
+            ),
+            (from_ymd_res(2032, 12, 25)?, "Natal", "Christmas Day"),
+        ],
+        &mut map,
+        Country::ST,
+        "São Tomé and Príncipe",
+    );
+
     Ok(map)
 }

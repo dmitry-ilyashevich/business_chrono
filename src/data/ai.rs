@@ -1749,5 +1749,61 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
         "Anguilla",
     );
 
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 2)?,
+                "James Ronald Webster Day",
+                "James Ronald Webster Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (from_ymd_res(2032, 5, 3)?, "Labour Day", "Labour Day"),
+            (from_ymd_res(2032, 5, 17)?, "Whit Monday", "Whit Monday"),
+            (from_ymd_res(2032, 5, 31)?, "Anguilla Day", "Anguilla Day"),
+            (
+                from_ymd_res(2032, 6, 14)?,
+                "Sovereignty Day",
+                "Sovereignty Day",
+            ),
+            (from_ymd_res(2032, 8, 2)?, "August Monday", "August Monday"),
+            (
+                from_ymd_res(2032, 8, 5)?,
+                "August Thursday",
+                "August Thursday",
+            ),
+            (
+                from_ymd_res(2032, 8, 6)?,
+                "Constitution Day",
+                "Constitution Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 20)?,
+                "National Heroes' Day",
+                "National Heroes' Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 27)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 27)?,
+                "Boxing Day",
+                "St. Stephen's Day",
+            ),
+        ],
+        &mut map,
+        Country::AI,
+        "Anguilla",
+    );
+
     Ok(map)
 }

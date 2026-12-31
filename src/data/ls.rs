@@ -1119,6 +1119,16 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 "Independence Day",
             ),
             (
+                from_ymd_res(2022, 10, 7)?,
+                "General Election Day",
+                "General Election Day",
+            ),
+            (
+                from_ymd_res(2022, 12, 16)?,
+                "Public Holiday",
+                "Public Holiday",
+            ),
+            (
                 from_ymd_res(2022, 12, 25)?,
                 "Christmas Day",
                 "Christmas Day",
@@ -1161,6 +1171,11 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
                 from_ymd_res(2023, 7, 17)?,
                 "King Letsie III's Birthday",
                 "King Letsie III's Birthday",
+            ),
+            (
+                from_ymd_res(2023, 9, 29)?,
+                "Local Government Election Day",
+                "Local Government Election Day",
             ),
             (
                 from_ymd_res(2023, 10, 4)?,
@@ -1566,6 +1581,55 @@ pub fn build(years: Option<&Range<Year>>) -> Result<HolidayPerYearMap> {
             ),
             (
                 from_ymd_res(2031, 12, 26)?,
+                "St. Stephen's Day",
+                "Boxing Day",
+            ),
+        ],
+        &mut map,
+        Country::LS,
+        "Lesotho",
+    );
+
+    build_year(
+        years,
+        2032,
+        [
+            (
+                from_ymd_res(2032, 1, 1)?,
+                "New Year's Day",
+                "New Year's Day",
+            ),
+            (
+                from_ymd_res(2032, 3, 11)?,
+                "Moshoeshoe Day",
+                "Moshoeshoe Day",
+            ),
+            (from_ymd_res(2032, 3, 26)?, "Good Friday", "Good Friday"),
+            (from_ymd_res(2032, 3, 29)?, "Easter Monday", "Easter Monday"),
+            (from_ymd_res(2032, 5, 1)?, "Workers' Day", "Workers' Day"),
+            (from_ymd_res(2032, 5, 6)?, "Ascension Day", "Ascension Day"),
+            (
+                from_ymd_res(2032, 5, 25)?,
+                "Africa Day/ Heroes' Day",
+                "Africa Day/ Heroes' Day",
+            ),
+            (
+                from_ymd_res(2032, 7, 17)?,
+                "King Letsie III's Birthday",
+                "King Letsie III's Birthday",
+            ),
+            (
+                from_ymd_res(2032, 10, 4)?,
+                "Independence Day",
+                "Independence Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 25)?,
+                "Christmas Day",
+                "Christmas Day",
+            ),
+            (
+                from_ymd_res(2032, 12, 26)?,
                 "St. Stephen's Day",
                 "Boxing Day",
             ),
